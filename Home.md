@@ -39,8 +39,8 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 # fMRI processing
 
 * [Preprocessing tutorial (beta)](https://github.com/prestonlab/fat/wiki/Tutorial)
-* [fMRI Preprocessing Pipelines](https://github.com/prestonlab/fat/wiki/fMRI-Preprocessing)
-* [Anatomical ROIs](https://github.com/prestonlab/fat/wiki/Anatomical-ROIs)
-* [Temporal filtering and spatial smoothing](https://github.com/prestonlab/fat/wiki/Filtering-Smoothing)
-* [*Multivariate analysis](https://github.com/prestonlab/fat/wiki/MVPA)
-* [Image transformation tools and file formats](https://github.com/prestonlab/fat/wiki/Image-transformation-file-formats)
+* [fMRI Preprocessing Pipelines](https://github.com/prestonlab/wiki/wiki/fMRI-Preprocessing)
+* [Anatomical ROIs](https://github.com/prestonlab/wiki/wiki/Anatomical-ROIs)
+* [Temporal filtering and spatial smoothing](https://github.com/prestonlab/wiki/wiki/Filtering-Smoothing)
+* [*Multivariate analysis](https://github.com/prestonlab/wiki/wiki/MVPA)
+* [Image transformation tools and file formats](https://github.com/prestonlab/wiki/wiki/Image-transformation-file-formats)
