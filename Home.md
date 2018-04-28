@@ -10,7 +10,7 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 * [Bash](https://github.com/prestonlab/wiki/wiki/Learning-Bash)
 * [*Python](https://github.com/prestonlab/wiki/wiki/Python)
 * [*R](https://github.com/prestonlab/wiki/wiki/R)
-* [GitHub](https://github.com/prestonlab/wiki/wiki/GitHub)
+* [GitHub](https://github.com/prestonlab/fat/wiki/GitHub)
 * [VPN](https://github.com/prestonlab/wiki/wiki/VPN)
 
 # Running Experiments
