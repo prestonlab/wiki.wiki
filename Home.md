@@ -6,35 +6,35 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 
 # Software
 
-* [MATLAB](https://github.com/prestonlab/fat/wiki/MATLAB)
-* [Bash](https://github.com/prestonlab/fat/wiki/Learning-Bash)
-* [*Python](https://github.com/prestonlab/fat/wiki/Python)
-* [*R](https://github.com/prestonlab/fat/wiki/R)
-* [GitHub](https://github.com/prestonlab/fat/wiki/GitHub)
-* [VPN](https://github.com/prestonlab/fat/wiki/VPN)
+* [MATLAB](https://github.com/prestonlab/wiki/wiki/MATLAB)
+* [Bash](https://github.com/prestonlab/wiki/wiki/Learning-Bash)
+* [*Python](https://github.com/prestonlab/wiki/wiki/Python)
+* [*R](https://github.com/prestonlab/wiki/wiki/R)
+* [GitHub](https://github.com/prestonlab/wiki/wiki/GitHub)
+* [VPN](https://github.com/prestonlab/wiki/wiki/VPN)
 
 # Running Experiments
 
-* [*Recruitment](https://github.com/prestonlab/fat/wiki/Recruitment)
-* [*Participant Payment](https://github.com/prestonlab/fat/wiki/Participant-Payment)
-* [*Scheduling](https://github.com/prestonlab/fat/wiki/Scheduling)
-* [*Sona](https://github.com/prestonlab/fat/wiki/Sona)
-* [*Individual Studies](https://github.com/prestonlab/fat/wiki/Studies)
+* [*Recruitment](https://github.com/prestonlab/wiki/wiki/Recruitment)
+* [*Participant Payment](https://github.com/prestonlab/wiki/wiki/Participant-Payment)
+* [*Scheduling](https://github.com/prestonlab/wiki/wiki/Scheduling)
+* [*Sona](https://github.com/prestonlab/wiki/wiki/Sona)
+* [*Individual Studies](https://github.com/prestonlab/wiki/wiki/Studies)
 
 # Presentations
 
-* [*Writing Tips](https://github.com/prestonlab/fat/wiki/Writing-Tips)
-* [*Color Selection](https://github.com/prestonlab/fat/wiki/Color-Selection)
+* [*Writing Tips](https://github.com/prestonlab/wiki/wiki/Writing-Tips)
+* [*Color Selection](https://github.com/prestonlab/wiki/wiki/Color-Selection)
 
 # Statistics and Analysis
 
-* [*Basic Statistics](https://github.com/prestonlab/fat/wiki/Basic-Statistics)
+* [*Basic Statistics](https://github.com/prestonlab/wiki/wiki/Basic-Statistics)
 
 # TACC
 
-* [Learning your way around TACC](https://github.com/prestonlab/fat/wiki/TACC-startup)
-* [Installing lab software](https://github.com/prestonlab/fat/wiki/Installation)
-* [Submitting jobs to the cluster](https://github.com/prestonlab/fat/wiki/Running-Scripts)
+* [Learning your way around TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup)
+* [Installing lab software](https://github.com/prestonlab/wiki/wiki/Installation)
+* [Submitting jobs to the cluster](https://github.com/prestonlab/wiki/wiki/Running-Scripts)
 
 # fMRI processing
 
