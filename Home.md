@@ -33,8 +33,8 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 # TACC
 
 * [Learning your way around TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup)
-* [Installing lab software](https://github.com/prestonlab/wiki/wiki/Installation)
-* [Submitting jobs to the cluster](https://github.com/prestonlab/wiki/wiki/Running-Scripts)
+* [Installing lab software](https://github.com/prestonlab/fat/wiki/Installation)
+* [Submitting jobs to the cluster](https://github.com/prestonlab/fat/wiki/Running-Scripts)
 
 # fMRI processing
 
