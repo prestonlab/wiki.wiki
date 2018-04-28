@@ -8,7 +8,7 @@ This wiki will guide you through the process of setting up a connection with UT 
 * The next step is to download the Murus Firewall configuration file:
 >> https://github.com/prestonlab/wiki/blob/master/murus_config_21May
 * At the page on GitHub for the config file, right click on the Raw button and select Download Linked File to download the file.
-* Alternatively, you can clone the Wiki repository from github onto your desktop or download the manuals repository using the green "clone or download" button 
+* Alternatively, you can clone the Wiki repository from github onto your desktop or download the wiki repository using the green "clone or download" button 
 >> https://github.com/prestonlab/wiki/
 * The next step is to install Murus Firewall by following this guide:
 >> https://github.com/prestonlab/wiki/blob/master/Murus_tutorial.pdf
