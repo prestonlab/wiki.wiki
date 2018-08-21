@@ -1,5 +1,11 @@
 # Estimating a betaseries image
 
+First, read this paper, which describes the technique we use to estimate activation to individual trials/stimuli:
+
+Mumford, J. A., Turner, B. O., Ashby, F. G., & Poldrack, R. A. (2012). Deconvolving BOLD activation in event-related designs for multivoxel pattern classification analyses, 59(3), 2636–2643. http://doi.org/10.1016/j.neuroimage.2011.08.076
+
+The lab has generally used the LS-S approach. We have a script, betaseries.py, based on code that Jeanette Mumford wrote, which implements that technique.
+
 ## Modeling one run
 
 The first step is to set up FEAT to model one run. The important things to set are the regressors, including confound regressors, and highpass temporal filtering. For your functional data, use smooth_susan to do any smoothing of the functional data and apply the same temporal filtering specified in the model; then indicate that smoothed and filtered image as your input data.
