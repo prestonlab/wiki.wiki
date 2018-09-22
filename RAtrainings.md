@@ -1,6 +1,6 @@
 ## FID and CITI Trainings
 
-# There are two steps you need to complete before you can start working at the Preston lab.
+### There are two steps you need to complete before you can start working at the Preston lab.
 
 The first is to complete human subjects training through some online courses.
 
