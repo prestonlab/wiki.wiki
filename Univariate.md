@@ -15,9 +15,9 @@ Below is some general advice for modeling individual runs (in FSL parlance, mode
  * If you used the FAT pipeline for preprocessing, generally you should use unfiltered and unsmoothed functional data in the `BOLD/antsreg/data` directory.
  * A good choice for output directory is: `[STUDYDIR]/[SUBJID]/model/[model]/[RUNID]`.
  * Turn off most optional steps (including registration), but use filtering and smoothing.
- * Add the confound file from the QA directory for that run.
+ * Add the `confound.txt` file from the QA directory for that run.
  * Check the design matrix.
- * Save the design in a temp directory.
+ * Save the design to an FSF file. This file will be used to generate FSF for each subject/run combination that you need to model.
 
 ### Running the Level 1 GLMs
 * Create a custom FSF file for each subject and run (e.g. `prep_level1.sh ~/analysis/bender/model/test_cond_level1.fsf test_cond "$TESTRUNS"`).
