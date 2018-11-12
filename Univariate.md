@@ -20,7 +20,10 @@ Below is some general advice for modeling individual runs (in FSL parlance, mode
  * Save the design to an FSF file. This file will be used to generate FSF for each subject/run combination that you need to model.
 
 ### Running the Level 1 GLMs
-* Create a custom FSF file for each subject and run (e.g. `prep_level1.sh ~/analysis/bender/model/test_cond_level1.fsf test_cond "$TESTRUNS"`).
+* Create a custom FSF file for each subject and run. For example:
+```bash
+prep_level1.sh
+```
 * Run Feat on each run. To create a file with commands to execute feat for all runs, do e.g. `run_runs.sh -n "run_level1.sh test_evidence {s} {r}" $TESTRUNS $SUBJNOS > test_evidence_level1.sh`
 
 #### Level 1 transformation
