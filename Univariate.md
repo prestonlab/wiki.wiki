@@ -1,0 +1,48 @@
+# Univariate Analysis
+
+FEAT can do basic preprocessing, as well as fit a general linear model (GLM) to the resulting data. Alternatively, you can do the basic preprocessing outside of feat (as in the [tutorial](https://github.com/prestonlab/fat/wiki/Tutorial)), and then use FEAT to run a GLM.
+
+#### Level 1 Steps
+
+* Generate onset files for each condition of interest (e.g. `run_subjs.sh 'test_onsets.py {}'`).
+* Use Feat to create an FSF file for one subject, one run.
+ * Add the onset files created previously in three-column format. Add regressors in alphabetical order (except for regressors of no interest, which should be at the end). Apply filtering, and generally include derivative regressors. Do not make regressors orthogonal.
+ * Use unfiltered and unsmoothed functional data in the `BOLD/antsreg/data` directory.
+ * Set the output directory to `[STUDYDIR]/[SUBJID]/model/[model]/[RUNID]`.
+ * Turn off most optional steps (including registration), but use filtering and smoothing.
+ * Add the confound file from the QA directory for that run.
+ * Check the design matrix.
+ * Save the design in a temp directory.
+* Use e.g. `bender_create_template.py bender_01 orig/test_class_bender_01.fsf test_class_level1.fsf -r test_1` to create a template. Add to GitHub.
+* Create a custom FSF file for each subject and run (e.g. `prep_level1.sh ~/analysis/bender/model/test_cond_level1.fsf test_cond "$TESTRUNS"`).
+* For test phase models, need to have a different model for when there were no incorrect responses in a run. Use `bender_prep_test_class.sh` instead of `prep_level1.sh`; this will pull from different templates for each run depending on whether the incorrect responses onset file is empty
+* Run Feat on each run. To create a file with commands to execute feat for all runs, do e.g. `run_runs.sh -n "run_level1.sh test_evidence {s} {r}" $TESTRUNS $SUBJNOS > test_evidence_level1.sh`
+
+#### Level 1 transformation
+
+* Higher-level FEAT expects there to be registration information in the level 1 directory. But if you don't run registration through FEAT, by default there will be no information about how to put the data in standard space. Registration information is necessary even if you're running a level 2 model in native space. This is probably because FEAT also handles functional-structural registration (and inter-run registration?), which is necessary for session analysis also
+* To keep in native space (if only interested in individual-subject effects), run e.g.: `run_subjs.sh "identity_level1.py {} loc_cond" $SUBJNOS`
+* To transform to MNI space (must have created a template and run bender_anat2template.py previously), e.g.: `submit_subj_job.sh "bender_transform_level1.py {} loc_cond $template" $SUBJNOS`
+
+#### Level 2 Steps
+
+* Use Feat to create an FSF file for one subject.
+ * Select each of the run `.feat` directories.
+ * Set the output directory to `[STUDYDIR]/[SUBJID]/model/[model]/level2`.
+ * Use Fixed effects.
+ * Set the weights for EV1 to have a 1 for each input. This will just average over the inputs, separately for each contrast set up in level 1.
+ * Save the design in the repo under bender/model/orig.
+* Prepare the reg directory of each `.feat` directory going into the level 2 analysis. See above for details.
+* Prep FSF files and submit a job to run level 2: `bender_run_level2.sh ~/analysis/bender/model/fsf/orig/test_evidence_zcat_bender_02.fsf test_evidence_zcat bender_02`
+
+#### Level 3 Steps
+
+* Use Feat to create an FSF file for one contrast.
+ * Select the `level2.gfeat/cope1.feat` directory for each subject.
+ * Set the output directory to `[STUDYDIR]/batch/glm/[model]/level3/cope1`.
+ * Set one EV with a weight of 1 for all inputs. Set two contrasts: EV
+   1 and EV -1. This should allow looking at positive and negative effects
+ * Set the pre-threshold mask to the correct MNI brain mask in
+   `$FSLDIR/data/standard`.
+ * Save as `[model]_level3_cope1.fsf`.
+* Prep FSF files and submit a job to run level 3: `bender_run_level3.sh ~/analysis/bender/model/fsf/orig/test_evidence_zcat_cope1.fsf test_evidence_zcat 1 3`
