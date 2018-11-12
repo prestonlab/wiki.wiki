@@ -1,3 +1,15 @@
+# Example
+
+Doing just filtering and smoothing using FEAT requires defining a FEAT .fsf file, then making a custom version of the .fsf file for each run, then finally running FEAT for each run. This can instead be done using smooth_susan, which mimics the temporal filtering and smoothing done within FEAT, but can be run more simply by just running the script. For example, to filter a BOLD file called loc_1.nii.gz with a 128 s FWHM temporal filter and apply 4 mm FWHM spatial smoothing within a mask, mask.nii.gz, and write a new file called loc_1_hpfsm.nii.gz:
+
+```bash
+smooth_susan -f 32 loc_1 mask 4.0 loc_1_sm
+```
+
+Here, the filter is -f 32, which indicates sigma of the filter in volumes. Internally, when doing temporal filtering, FSL uses 2 as the conversion factor between FWHM and sigma. For these scans, TR=2, so to get 128 s FWHM, we use: 128 s FWHM / 2 s / 2 FWHM/sigma = 32 vol sigma.
+
+Note that the file extension can generally be omitted when calling smooth_susan. This is true for tools from FSL, and also this script, because it uses FSL utilities that use a global setting for image type (default is .nii.gz). This can be nice to make code a little more readable, but you can also specify the full filename (e.g., mask.nii.gz). However, this does not work with ANTs scripts like antsRegistration; for them, you must always give the full filename including extension.
+
 # Filtering
 
 Filtering is confusing in FSL, because sometimes width is given as sigma, and sometimes as FWHM, and sometimes in volumes and other times in seconds; and often documentation of which should be specified is unclear. Below are notes on how cutoff frequency is represented at various stages. Generally, high-level interfaces use FWHM in s, while low-level functions use sigma in volumes.
