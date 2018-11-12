@@ -2,7 +2,7 @@
 
 FEAT can do basic preprocessing, as well as fit a general linear model (GLM) to the resulting data. Alternatively, you can do the basic preprocessing outside of feat (as in the [tutorial](https://github.com/prestonlab/fat/wiki/Tutorial)), and then use FEAT to run a GLM.
 
-Below gives some basic notes on how to run a GLM using FEAT. See the [FEAT guide](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT) for details.
+Below gives some basic notes on how to run a GLM using FEAT. The sample code snippets have not been tested extensively and may contain errors. See the [FEAT guide](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT) for details on running FEAT.
 
 ## Level 1 Steps
 
