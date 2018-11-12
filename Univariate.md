@@ -40,8 +40,10 @@ The best launch options will depend a lot on how many runs you're processing, ho
 ### Level 1 transformation
 
 * Higher-level FEAT expects there to be registration information in the level 1 directory. But if you don't run registration through FEAT, by default there will be no information about how to put the data in standard space. Registration information is necessary even if you're running a level 2 model in native space. This is probably because FEAT also handles functional-structural registration (and inter-run registration?), which is necessary for session analysis also
-* To keep in native space (if only interested in individual-subject effects), run e.g.: `run_subjs.sh "identity_level1.py {} loc_cond" $SUBJNOS`
-* To transform to MNI space (must have created a template and run bender_anat2template.py previously), e.g.: `submit_subj_job.sh "bender_transform_level1.py {} loc_cond $template" $SUBJNOS`
+* To keep in native space (if only interested in individual-subject effects), run e.g.: `slaunch "identity_level1.py {s} $STUDYDIR/{s}/model/loc_roi/{r}.feat" $SUBJIDS $RUNS [launch options]`
+* To transform to MNI space (must have created a template and run reg_anat2mni.py previously), e.g.: `slaunch "transform_level1.py {s} $STUDYDIR/{s}/model/loc_roi/{r}.feat [path/to/template] -i Linear -a [reference anatomical number]" $SUBJNOS $RUNS [launch options]`
+  * If you have only one anatomical image per subject, the -a flag is not required.
+  * You can use any type of interpolation supported by ANTS, but generally Linear interpolation seems to work well for this.
 
 ## Level 2
 
