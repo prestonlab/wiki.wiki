@@ -20,19 +20,30 @@ Below is some general advice for modeling individual runs (in FSL parlance, mode
  * Save the design to an FSF file. This file will be used to generate FSF for each subject/run combination that you need to model.
 
 ### Running the Level 1 GLMs
-* Create a custom FSF file for each subject and run. For example:
-```bash
-prep_level1.sh
-```
-* Run Feat on each run. To create a file with commands to execute feat for all runs, do e.g. `run_runs.sh -n "run_level1.sh test_evidence {s} {r}" $TESTRUNS $SUBJNOS > test_evidence_level1.sh`
 
-#### Level 1 transformation
+Create a custom FSF file for each subject and run. For example, say my sample FSF is saved as `loc_roi_bender_02_loc_1.fsf`. The name of the model is loc_roi, the sample subject is bender_02, and the sample run is loc_1. I've previously defined environment variables with a colon-separated list of all my subjects in $SUBJIDS, and a list of all runs to model in $RUNS. Then, to generate all FSF files and save them in $STUDYDIR/batch/glm/loc_roi/fsf:
+
+```bash
+prep_level1.sh loc_roi_bender_02.fsf $STUDYDIR/batch/glm/loc_roi/fsf loc_roi bender_02 loc_1 $SUBJIDS $RUNS
+```
+
+Check to make sure that each custom file looks correct.
+
+Finally, run Feat on each run. For example, using [rlaunch](https://github.com/prestonlab/fat/wiki/Running-Scripts#using-rlaunch) to run estimation on all runs in parallel:
+
+```bash
+rlaunch "run_level1.sh loc_roi {s} {r}" $SUBJIDS $RUNS [launch options...]
+```
+
+The best launch options will depend a lot on how many runs you're processing, how big each run is, etc. For longer runs, Lonestar may not have enough memory on each node to process more than one at a time.
+
+### Level 1 transformation
 
 * Higher-level FEAT expects there to be registration information in the level 1 directory. But if you don't run registration through FEAT, by default there will be no information about how to put the data in standard space. Registration information is necessary even if you're running a level 2 model in native space. This is probably because FEAT also handles functional-structural registration (and inter-run registration?), which is necessary for session analysis also
 * To keep in native space (if only interested in individual-subject effects), run e.g.: `run_subjs.sh "identity_level1.py {} loc_cond" $SUBJNOS`
 * To transform to MNI space (must have created a template and run bender_anat2template.py previously), e.g.: `submit_subj_job.sh "bender_transform_level1.py {} loc_cond $template" $SUBJNOS`
 
-#### Level 2 Steps
+## Level 2
 
 * Use Feat to create an FSF file for one subject.
  * Select each of the run `.feat` directories.
@@ -43,7 +54,7 @@ prep_level1.sh
 * Prepare the reg directory of each `.feat` directory going into the level 2 analysis. See above for details.
 * Prep FSF files and submit a job to run level 2: `bender_run_level2.sh ~/analysis/bender/model/fsf/orig/test_evidence_zcat_bender_02.fsf test_evidence_zcat bender_02`
 
-#### Level 3 Steps
+## Level 3
 
 * Use Feat to create an FSF file for one contrast.
  * Select the `level2.gfeat/cope1.feat` directory for each subject.
