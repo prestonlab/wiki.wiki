@@ -6,7 +6,7 @@ Below gives some basic notes on how to run a GLM using FEAT. See the [FEAT guide
 
 ## Level 1 Steps
 
-Below is some general advice for modeling individual runs (in FSL parlance, this is called a "level 1" model because it is modeling timeseries data).
+Below is some general advice for modeling individual runs (in FSL parlance, models of individual timeseries are referred to as "level 1" models).
 
 ### Setting up the Model
 * Generate onset files for each condition of interest, for each subject and run to be modeled. Generally, you'll want to use the three-column format described in the FEAT documentation.
