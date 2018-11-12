@@ -2,20 +2,25 @@
 
 FEAT can do basic preprocessing, as well as fit a general linear model (GLM) to the resulting data. Alternatively, you can do the basic preprocessing outside of feat (as in the [tutorial](https://github.com/prestonlab/fat/wiki/Tutorial)), and then use FEAT to run a GLM.
 
-#### Level 1 Steps
+Below gives some basic notes on how to run a GLM using FEAT. See the [FEAT guide](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT) for details.
 
-* Generate onset files for each condition of interest (e.g. `run_subjs.sh 'test_onsets.py {}'`).
-* Use Feat to create an FSF file for one subject, one run.
- * Add the onset files created previously in three-column format. Add regressors in alphabetical order (except for regressors of no interest, which should be at the end). Apply filtering, and generally include derivative regressors. Do not make regressors orthogonal.
- * Use unfiltered and unsmoothed functional data in the `BOLD/antsreg/data` directory.
- * Set the output directory to `[STUDYDIR]/[SUBJID]/model/[model]/[RUNID]`.
+## Level 1 Steps
+
+Below is some general advice for modeling individual runs (in FSL parlance, this is called a "level 1" model because it is modeling timeseries data).
+
+### Setting up the Model
+* Generate onset files for each condition of interest, for each subject and run to be modeled. Generally, you'll want to use the three-column format described in the FEAT documentation.
+* Use the Feat GUI (`Feat &` on the virtual login node, or on an idev session)) to create an FSF file for one subject, one run.
+ * Add the onset files created previously in three-column format. Generally, you should add onsets to model anything going on in the task during that run, that might explain some of the observed fMRI data. Apply filtering, and generally include derivative regressors (this allows for small differences in timing, such as those due to slice timing). Do not make regressors orthogonal.
+ * If you used the FAT pipeline for preprocessing, generally you should use unfiltered and unsmoothed functional data in the `BOLD/antsreg/data` directory.
+ * A good choice for output directory is: `[STUDYDIR]/[SUBJID]/model/[model]/[RUNID]`.
  * Turn off most optional steps (including registration), but use filtering and smoothing.
  * Add the confound file from the QA directory for that run.
  * Check the design matrix.
  * Save the design in a temp directory.
-* Use e.g. `bender_create_template.py bender_01 orig/test_class_bender_01.fsf test_class_level1.fsf -r test_1` to create a template. Add to GitHub.
+
+### Running the Level 1 GLMs
 * Create a custom FSF file for each subject and run (e.g. `prep_level1.sh ~/analysis/bender/model/test_cond_level1.fsf test_cond "$TESTRUNS"`).
-* For test phase models, need to have a different model for when there were no incorrect responses in a run. Use `bender_prep_test_class.sh` instead of `prep_level1.sh`; this will pull from different templates for each run depending on whether the incorrect responses onset file is empty
 * Run Feat on each run. To create a file with commands to execute feat for all runs, do e.g. `run_runs.sh -n "run_level1.sh test_evidence {s} {r}" $TESTRUNS $SUBJNOS > test_evidence_level1.sh`
 
 #### Level 1 transformation
