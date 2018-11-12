@@ -55,21 +55,34 @@ slaunch "transform_level1.py {s} $STUDYDIR/{s}/model/loc_roi/{r}.feat [path/to/t
 
 * Use Feat to create an FSF file for one subject.
  * Select each of the run `.feat` directories.
- * Set the output directory to `[STUDYDIR]/[SUBJID]/model/[model]/level2`.
+ * A good choice of output directory is: `[STUDYDIR]/[SUBJID]/model/[model]/level2`.
  * Use Fixed effects.
  * Set the weights for EV1 to have a 1 for each input. This will just average over the inputs, separately for each contrast set up in level 1.
- * Save the design in the repo under bender/model/orig.
+ * Save the design to an FSF file.
 * Prepare the reg directory of each `.feat` directory going into the level 2 analysis. See above for details.
-* Prep FSF files and submit a job to run level 2: `bender_run_level2.sh ~/analysis/bender/model/fsf/orig/test_evidence_zcat_bender_02.fsf test_evidence_zcat bender_02`
+* Prep an FSF file for each subject. Assuming that the sample FSF file is saved as `loc_roi_bender_02.fsf`, the model is named loc_roi, the sample subject is bender_02, and $SUBJIDS is a colon-separated list of subject IDs:
+```bash
+prep_level2.sh loc_roi_bender_02.fsf $STUDYDIR/batch/glm/loc_roi/fsf loc_roi bender_02 $SUBJIDS
+```
+
+Run the GLM on all subjects:
+```bash
+slaunch "run_level2.sh loc_roi {}" $SUBJIDS [launch options]
+```
 
 ## Level 3
 
 * Use Feat to create an FSF file for one contrast.
  * Select the `level2.gfeat/cope1.feat` directory for each subject.
- * Set the output directory to `[STUDYDIR]/batch/glm/[model]/level3/cope1`.
+ * A good choice of output directory is: `[STUDYDIR]/batch/glm/[model]/level3/cope1`.
  * Set one EV with a weight of 1 for all inputs. Set two contrasts: EV
    1 and EV -1. This should allow looking at positive and negative effects
- * Set the pre-threshold mask to the correct MNI brain mask in
-   `$FSLDIR/data/standard`.
- * Save as `[model]_level3_cope1.fsf`.
-* Prep FSF files and submit a job to run level 3: `bender_run_level3.sh ~/analysis/bender/model/fsf/orig/test_evidence_zcat_cope1.fsf test_evidence_zcat 1 3`
+* Prepare FSF files for each contrast (COPE). For example, if the sample file is is loc_roi_cope1.fsf, the sample cope is 1, and there are eight contrasts:
+```bash
+prep_level3.sh loc_roi_cope1.fsf loc_roi 8
+```
+
+To run the level 3 analysis on all contrasts:
+```bash
+slaunch "run_level3.sh loc_roi {}" $(seq -s : 1 8) [launch options]
+```
