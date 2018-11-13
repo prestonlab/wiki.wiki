@@ -55,6 +55,8 @@ slaunch "transform_level1.py {s} $STUDYDIR/{s}/model/loc_roi/{r}.feat [path/to/t
 
 ## Level 2
 
+Level 2 analysis generally just involves taking contrasts that were estimated for each run, and averaging across runs. If different runs correspond to different conditions, you can also estimate within-subject contrasts here.
+
 * Use Feat to create an FSF file for one subject.
  * Select each of the run `.feat` directories.
  * A good choice of output directory is: `[STUDYDIR]/[SUBJID]/model/[model]/level2`.
@@ -73,6 +75,8 @@ slaunch "run_level2.sh loc_roi {}" $SUBJIDS [launch options]
 ```
 
 ## Level 3
+
+Level 3 analysis is used to test for group-level effects across subjects.
 
 * Use Feat to create an FSF file for one contrast.
  * Select the `level2.gfeat/cope1.feat` directory for each subject.
