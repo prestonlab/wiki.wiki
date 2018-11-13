@@ -39,12 +39,14 @@ The best launch options will depend a lot on how many runs you're processing, ho
 
 ### Level 1 transformation
 
-* Higher-level FEAT expects there to be registration information in the level 1 directory. But if you don't run registration through FEAT, by default there will be no information about how to put the data in standard space. Registration information is necessary even if you're running a level 2 model in native space.
-* To keep in native space (if only interested in individual-subject effects), run e.g.:
+Higher-level FEAT analysis expects there to be registration information in the level 1 directory. But if you don't run registration through FEAT, by default there will be no information about how to put the data in standard space. Registration information is necessary even if you're running a level 2 model in native space.
+
+To keep in native space (if only interested in individual-subject effects), run e.g.:
 ```bash
 slaunch "identity_level1.py {s} $STUDYDIR/{s}/model/loc_roi/{r}.feat" $SUBJIDS $RUNS [launch options]
 ```
-* To transform to MNI space (must have created a template and run reg_anat2mni.py previously), e.g.: 
+
+To transform to MNI space (must have created a template and run reg_anat2mni.py previously), e.g.: 
 ```bash
 slaunch "transform_level1.py {s} $STUDYDIR/{s}/model/loc_roi/{r}.feat [path/to/template] -i Linear -a [reference anatomical number]" $SUBJNOS $RUNS [launch options]
 ```
