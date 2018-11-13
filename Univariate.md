@@ -4,7 +4,7 @@ FEAT can do basic preprocessing, as well as fit a general linear model (GLM) to 
 
 Below gives some basic notes on how to run a GLM using FEAT. The sample code snippets have not been tested extensively and may contain errors. See the [FEAT guide](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT) for details on running FEAT.
 
-## Level 1 Steps
+## Level 1
 
 Below is some general advice for modeling individual runs (in FSL parlance, models of individual timeseries are referred to as "level 1" models).
 
