@@ -31,3 +31,11 @@ This will prevent the module commands from running when you submit a job.
 Problem: various errors involving MPI, when running python scripts?
 
 Partial solution: unload the hdf5 module.
+
+# Changes
+
+You can now easily install python packages to your home directory. Any package that's on the Python Package Index (PyPI) should be installable using pip.
+
+```bash
+pip install --user [package name]
+```
