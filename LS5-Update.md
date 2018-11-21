@@ -4,11 +4,13 @@
 * freesurfer
 * hdf5
 
-# python2
+# Other problems
+
+## python2
 
 What was the python module is now called python2. You'll probably need to change that in your .bashrc.
 
-# module loading problems
+## module loading problems
 
 Problem: When running jobs, get errors that say the module command does not exist.
 
@@ -19,7 +21,7 @@ if [ -z "$__BASHRC_SOURCED__" ] && $(shopt -q login_shell); then
   export __BASHRC_SOURCED__=1
 ```
 
-# MPI errors
+## MPI errors
 
 Problem: various errors involving MPI, when running python scripts?
 
