@@ -1,3 +1,13 @@
+# modules with known problems
+
+* swr
+* freesurfer
+* hdf5
+
+# python2
+
+What was the python module is now called python2. You'll probably need to change that in your .bashrc.
+
 # module loading problems
 
 Problem: When running jobs, get errors that say the module command does not exist.
