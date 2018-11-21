@@ -20,6 +20,7 @@ Solution: At the top of the block that loads modules, change the if statement to
 if [ -z "$__BASHRC_SOURCED__" ] && $(shopt -q login_shell); then
   export __BASHRC_SOURCED__=1
 ```
+This will prevent the module commands from running when you submit a job.
 
 ## MPI errors
 
