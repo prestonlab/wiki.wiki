@@ -6,6 +6,21 @@
 
 # Other problems
 
+## fmriqa.py
+
+First, update your copy of the fmriqa project:
+```bash
+cd ~/analysis/fmriqa # or wherever your copy is
+git pull
+```
+
+Put the following lines in your .bashrc:
+
+```bash
+module use /work/IRC/ls5/opt/local/modules
+module load neuropy
+```
+
 ## FreeSurfer
 
 Chad is attempting to recompile, starting with 5.3.0.
