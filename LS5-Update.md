@@ -6,6 +6,10 @@
 
 # Other problems
 
+## FreeSurfer
+
+Chad is attempting to recompile, starting with 5.3.0.
+
 ## python2
 
 What was the `python` module is now called `python2`. You'll probably need to change that in your .bashrc.
