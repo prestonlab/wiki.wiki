@@ -8,7 +8,7 @@
 
 ## python2
 
-What was the python module is now called python2. You'll probably need to change that in your .bashrc.
+What was the `python` module is now called `python2`. You'll probably need to change that in your .bashrc.
 
 ## module loading problems
 
