@@ -4,6 +4,8 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 
 "*" - page to be developed
 
+[Lonestar 5 Update](https://github.com/prestonlab/wiki/wiki/LS5-Update)
+
 # Software
 
 * [MATLAB](https://github.com/prestonlab/wiki/wiki/MATLAB)
