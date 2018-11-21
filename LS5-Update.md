@@ -45,7 +45,7 @@ This will prevent the module commands from running when you submit a job.
 
 Problem: various errors involving MPI, when running python scripts?
 
-Partial solution: unload the hdf5 module.
+Partial solution: unload the hdf5 module. Comment it out in your .bashrc so it won't load by default. This means that we can't save pymvpa datasets to disk, but that isn't used much in lab scripts.
 
 # Changes
 
