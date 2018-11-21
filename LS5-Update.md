@@ -13,4 +13,4 @@ if [ -z "$__BASHRC_SOURCED__" ] && $(shopt -q login_shell); then
 
 Problem: various errors involving MPI, when running python scripts?
 
-Partial solution: unload the hdf5 package.
+Partial solution: unload the hdf5 module.
