@@ -43,7 +43,16 @@ This will prevent the module commands from running when you submit a job.
 
 ## MPI errors
 
-Problem: various errors involving MPI, when running python scripts?
+Problem: various errors involving MPI, when running some scripts. For example, when running prep_bold_run.sh:
+
+```bash
+MPIR_Init_thread(537):
+MPID_Init(246).......: channel initialization failed
+MPID_Init(638).......: PMI init failed: 1
+Aborting job:
+Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+[more output]
+```
 
 Partial solution: unload the hdf5 module. Comment it out in your .bashrc so it won't load by default. This means that we can't save pymvpa datasets to disk, but that isn't used much in lab scripts.
 
