@@ -23,7 +23,9 @@ module load neuropy
 
 ## FreeSurfer
 
-Chad is attempting to recompile, starting with 5.3.0.
+There is a problem with 5.3.0. FreeSurfer requires a license file to run. Getting a license file is free, so obtaining one isn't an issue. However, after the update, licenses are incorrectly identified as being invalid. This seems to have something to do with an update to the libcrypt library, which apparently broke the method that FreeSurfer uses to verify licenses. Currently, there is no workaround for 5.3.0.
+
+FreeSurfer 6.0.0 is still being evaluated. If you've observed problems, please open a ticket by clicking on the Issues tab above.
 
 ## python2
 
