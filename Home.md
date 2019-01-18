@@ -25,6 +25,7 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 * [*Scheduling](https://github.com/prestonlab/wiki/wiki/Scheduling)
 * [*Sona](https://github.com/prestonlab/wiki/wiki/Sona)
 * [*Individual Studies](https://github.com/prestonlab/wiki/wiki/Studies)
+* [Eye Tracking](https://github.com/prestonlab/wiki/wiki/Eye-Tracking)
 
 # Presentations
 
