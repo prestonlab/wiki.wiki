@@ -1,6 +1,6 @@
 The websites below contain guides for setup and installation, as well as user manuals along with FAQ. To kick-start your eye tracking journey, we encourage you to visit the following links as well: 
-[Tobii Pro Onboarding Program](https://www.tobiipro.com/learn-and-support/learn/tobii-pro-onboarding/)
-[Participant Management & Recruitment Guidelines](http://www.tobiipro.com/learn-and-support/learn/steps-in-an-eye-tracking-study/design/participant-management-and-recruitment/)
+* [Tobii Pro Onboarding Program](https://www.tobiipro.com/learn-and-support/learn/tobii-pro-onboarding/)
+* [Participant Management & Recruitment Guidelines](http://www.tobiipro.com/learn-and-support/learn/steps-in-an-eye-tracking-study/design/participant-management-and-recruitment/)
 
 Also, if you require technical assistance, Tobii Pro Support can be reached via our [Customer Portal](https://connect.tobiipro.com/).  Here you will be able to:
 * Find FAQs, courses and other resources specific to Tobii Pro products 
