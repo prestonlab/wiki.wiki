@@ -9,10 +9,10 @@ Also, if you require technical assistance, Tobii Pro Support can be reached via 
 * Follow up on the progress of repairs and support cases
 * Check your contracts or warranty validity
 
+Some helpful links:
 * [Tobii Pro Spectrum Installation Video](https://tobii.23video.com/tobii-pro-spectrum-installation-video)
 * [Tobii Pro Lab starter information](http://www.tobiipro.com/product-listing/tobii_pro_glasses_analyzer/#LearnSupport)
 * [Tobii Pro Lab – Software Download](https://www.tobiipro.com/learn-and-support/downloads-pro/)
 * [Eye Tracker Manager](http://go.pardot.com/e/151161/-eye-tracker-manager--Download/lpbkr/94156474)
- 
 * [Webinar: Understanding The Screen (Best Practices for Study Design and AOI Creation)](https://www.youtube.com/watch?v=cA1T13jigXg&t=)
 * [Tobii Pro SDK - Download](https://www.tobiipro.com/product-listing/tobii-pro-sdk/)
