@@ -4,8 +4,6 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 
 "*" - page to be developed
 
-[Lonestar 5 Update](https://github.com/prestonlab/wiki/wiki/LS5-Update)
-
 # Software
 
 * [MATLAB](https://github.com/prestonlab/wiki/wiki/MATLAB)
@@ -39,6 +37,7 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 
 # TACC
 
+* [Lonestar 5 Update](https://github.com/prestonlab/wiki/wiki/LS5-Update)
 * [Learning your way around TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup)
 * [Installing lab software](https://github.com/prestonlab/fat/wiki/Installation)
 * [Submitting jobs to the cluster](https://github.com/prestonlab/fat/wiki/Running-Scripts)
