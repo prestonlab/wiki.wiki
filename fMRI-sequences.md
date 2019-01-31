@@ -1,0 +1,1 @@
+[Tips on functional imaging of the medial temporal lobe](https://github.com/prestonlab/wiki/blob/master/epi_guide.pdf)
