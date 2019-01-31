@@ -20,6 +20,7 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 
 # Running Experiments
 
+* [Developing fMRI scans](https://github.com/prestonlab/wiki/wiki/fMRI-Sequences)
 * [*Recruitment](https://github.com/prestonlab/wiki/wiki/Recruitment)
 * [*Participant Payment](https://github.com/prestonlab/wiki/wiki/Participant-Payment)
 * [*Scheduling](https://github.com/prestonlab/wiki/wiki/Scheduling)
