@@ -29,7 +29,7 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 # Presentations
 
 * [*Writing Tips](https://github.com/prestonlab/wiki/wiki/Writing-Tips)
-* [*Color Selection](https://github.com/prestonlab/wiki/wiki/Color-Selection)
+* [Color Selection](https://github.com/prestonlab/wiki/wiki/Color-Selection)
 
 # Statistics and Analysis
 
