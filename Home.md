@@ -42,9 +42,6 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 * [Installing lab software](https://github.com/prestonlab/fat/wiki/Installation)
 * [Submitting jobs to the cluster](https://github.com/prestonlab/fat/wiki/Running-Scripts)
 
-# fMRI scans
-* [Sequence development](https://github.com/prestonlab/fat/wiki/Sequence-Development)
-
 # fMRI processing
 
 * [Preprocessing tutorial (beta)](https://github.com/prestonlab/fat/wiki/Tutorial)
