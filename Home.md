@@ -43,7 +43,7 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 * [Submitting jobs to the cluster](https://github.com/prestonlab/fat/wiki/Running-Scripts)
 
 # fMRI scan methods
-* [Sequence development]
+* [Sequence development](https://github.com/prestonlab/wiki/wiki/Sequence-Development)
 
 # fMRI processing
 
