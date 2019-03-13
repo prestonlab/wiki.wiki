@@ -1,3 +1,12 @@
+# Fundamentals
+
+Data can be lost a few different ways:
+* drive failure
+* accidental deletion
+* being misplaced
+
+All of these can be avoiding with the right organization.
+
 # Backup Locations
 
 ## BIC
