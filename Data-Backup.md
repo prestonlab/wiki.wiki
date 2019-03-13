@@ -5,7 +5,7 @@ Data can be lost a few different ways:
 * accidental deletion
 * being misplaced
 
-All of these can be avoiding with the right organization.
+All of these can be avoided with the right organization.
 
 # Backup Locations
 
