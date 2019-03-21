@@ -1,3 +1,24 @@
+# Instructions
+
+All raw data from all experiment types (behavioral, fMRI, ECoG) should be stored on Corral.
+
+## fMRI data
+
+If the data are already being analyzed on corral, to back up one subject of fMRI data:
+
+```bash
+backup_raw.sh subject_dicom_dir studytype study subject
+```
+
+Todo:
+* make a module that will make backup_raw.sh available independently of everything else.
+* allow for backup of other data types (option to remove check for DICOM files)
+* GUI to allow for local-to-Corral backup
+
+## Behavioral data
+
+TBD
+
 # Fundamentals
 
 Data can be lost a few different ways:
@@ -25,6 +46,8 @@ In the future, we will transition to using BIDS format to store raw experiment d
 
 ## BIC
 
+Raw data are backed up after a scan at the BIC, but this is only for a limited time. Data may be on the scanner computer for up to about a week; then data are moved to BIC servers for up to about 6 months, depending on usage. You can't rely on BIC copies for more than a few months, so make sure to backup your data before then.
+
 ## Corral
 
 Archive files created on Corral in /corral-repl/utexas/prestonlab/raw are part of the Preston Lab data repository and will be kept backed up on Ranch. Files on Corral are mirrored, so there is protection from drive failure, but there is no protection from accidental file deletion. If a file on Corral is deleted, it will immediately also be deleted in the mirrored copy of Corral. Therefore, it is important to keep another copy of data on Ranch.
@@ -38,4 +61,8 @@ tar -tf archive_file.tar.gz # list all files in an archive
 
 ## Ranch
 
+Ranch has a huge amount of storage, but is harder to use. To make backup up there easier, the lab has a designated data manager to handle copying data from Corral to Ranch. Only data in the `/corral-repl/utexas/prestonlab/raw` directory will be backed up.
+
 ## Psychology Department Server
+
+The psychology department server is useful for sharing things like stimulus sets, experiment code not on GitHub, etc. However, as a long-term data storage solution, it has disadvantages compared to the Corral/Ranch setup, which stores all data in a single place that's easier to track. Going forward, make sure that all experiment data, including behavior-only experiments, is on Corral.
