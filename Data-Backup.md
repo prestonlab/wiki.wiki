@@ -12,7 +12,6 @@ backup_raw.sh subject_dicom_dir studytype study subject
 
 Todo:
 * make a module that will make backup_raw.sh available independently of everything else.
-* allow for backup of other data types (option to remove check for DICOM files)
 * GUI to allow for local-to-Corral backup
 
 ## Behavioral data
