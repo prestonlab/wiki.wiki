@@ -1,4 +1,4 @@
-# Experiments
+# Methods/analysis code
 
 Code for published or in prep manuscripts:
 * Morton, Zippi, & Preston (submitted). Memory reactivation and suppression modulate integration of the semantic features of related memories in hippocampus. [Methods.](https://github.com/prestonlab/bender/wiki/Methods-for-Reactigrate-paper)
