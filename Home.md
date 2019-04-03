@@ -6,7 +6,7 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 
 # Manuscripts
 
-* [Manuscript information](https://github.com/prestonlab/wiki/wiki/Manuscripts) - links to articles, code, etc. for individual manuscripts
+* [Manuscript information](https://github.com/prestonlab/wiki/wiki/Manuscripts) - links to articles, code, etc. for lab manuscripts
 
 # Software
 
