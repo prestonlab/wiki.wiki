@@ -4,6 +4,10 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 
 "*" - page to be developed
 
+# Manuscripts
+
+* [Manuscript information](https://github.com/prestonlab/wiki/wiki/Manuscripts)
+
 # Software
 
 * [MATLAB](https://github.com/prestonlab/wiki/wiki/MATLAB)
@@ -35,7 +39,6 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 # Statistics and Analysis
 
 * [*Basic Statistics](https://github.com/prestonlab/wiki/wiki/Basic-Statistics)
-* [Analysis Code](https://github.com/prestonlab/wiki/wiki/Analysis-Code)
 
 # TACC
 
