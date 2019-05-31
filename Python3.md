@@ -2,7 +2,7 @@
 
 There are modules available on TACC to set up python 2 and python 3 environments with a number of important packages for neuroimaging.
 
-Many packages are dropping support for python 2 in 2020, and going forward will only support python 3. These [slides](https://github.com/prestonlab/wiki/blob/master/python3.pdf) give an overview of the changeover from python 2 to 3.
+Many packages are dropping support for python 2 in 2020, and going forward will only support python 3. These [slides](https://www.dropbox.com/s/6avo1pm6o71289h/python3.pdf?dl=0) give an overview of the changeover from python 2 to 3.
 
 ## Initializing environments
 
