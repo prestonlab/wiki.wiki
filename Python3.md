@@ -2,6 +2,8 @@
 
 There are modules available on TACC to set up python 2 and python 3 environments with a number of important packages for neuroimaging.
 
+These [slides](https://github.com/prestonlab/wiki/blob/master/python3.pdf) give an overview of the changeover.
+
 ## Initializing environments
 
 Python 2:
