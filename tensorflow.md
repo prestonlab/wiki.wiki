@@ -6,7 +6,7 @@ This page will compile different resources relating to learning the programming 
 
 ## **Online Tutorials** 
 
-[a bunch of tutorial notebooks](https://mybinder.org/v2/gh/jdwittenauer/ipython-notebooks/master)
-[tensorflow's own official tutorial series](https://www.tensorflow.org/tutorials/)
+*[a bunch of tutorial notebooks](https://mybinder.org/v2/gh/jdwittenauer/ipython-notebooks/master)
+*[tensorflow's own official tutorial series](https://www.tensorflow.org/tutorials/)
 
 
