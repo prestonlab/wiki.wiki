@@ -16,6 +16,7 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 * [*R](https://github.com/prestonlab/wiki/wiki/R)
 * [GitHub](https://github.com/prestonlab/fat/wiki/GitHub)
 * [VPN](https://github.com/prestonlab/wiki/wiki/VPN)
+* [*Tensorflow](https://github.com/prestonlab/wiki/wiki/tensorflow)
 
 # New RA 
 * [FID and CITI Trainings](https://github.com/prestonlab/wiki/wiki/RAtrainings)
