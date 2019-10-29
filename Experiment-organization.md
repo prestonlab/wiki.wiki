@@ -40,3 +40,4 @@ Questions:
   * Version tag first (v1.0, v2.0, etc. at the top level) - this makes it easier to move around whole versions of the experiment, including data, code, and documentation, together.
 * How strongly should we require BIDS compliance? If everything is required to be BIDS-compatible, then things will be easier to organize later.
 * Where should the data be stored? Could make a "bids" directory on both the server and on Corral, and have only standardized data stored there.
+* Does BIDS have a standard way to deal with multiple experiment versions?
