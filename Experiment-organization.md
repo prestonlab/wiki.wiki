@@ -33,6 +33,7 @@ Guidelines:
 * The doc subdirectory should contain, at a minimum, a document with instructions for the participant and a document with instructions for the experimenter.
 * The data directory for each version should be organized according to [BIDS format](https://bids-specification.readthedocs.io/en/stable/).
 * The whole directory structure for the study should be on the server and on Corral.
+* The `pub` directory is optional, and just gives a standard place to store posters and manuscripts reporting on the study if available.
 
 Questions:
 * What is the best way to organize the directory?
