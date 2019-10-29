@@ -26,7 +26,7 @@ Guidelines:
 * The full source code needed to run each version of the experiment should be in the code directory. This should also contain any necessary stimulus files. The README.txt should contain installation instructions and information about dependencies (e.g., "tested on MATLAB R2019a using PsychToolbox 3.0.15" or "requires python packages scipy, numpy, and pandas").
 * The README.txt file should also contain a section for each version of the code, indicating what has changed since the previous version, and what data were collected using that version of the study.
 * The doc subdirectory should contain, at a minimum, a document with instructions for the participant and a document with instructions for the experimenter.
-* The data directory should be organized according to BIDS format.
+* The data directory for each version should be organized according to [BIDS format](https://bids-specification.readthedocs.io/en/stable/).
 
 Questions:
 * What is the best way to organize the directory?
