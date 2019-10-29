@@ -18,6 +18,9 @@ study_name/
         v1.0/
             sub-001/
             sub-002/
+    pub/
+        posters/
+        manuscripts/
 ```
 
 Guidelines:
