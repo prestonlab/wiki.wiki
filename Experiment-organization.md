@@ -1,0 +1,34 @@
+# Introduction
+
+We want to have a basic standard for experiment code, data, and documentation to make them easier to find and archive.
+
+# Draft standard
+
+Example directory structure for data:
+
+```bash
+study_name/
+    README.txt
+    code/
+        v1.0/
+        v2.0/
+    doc/
+        v1.0/
+    data/
+        v1.0/
+            sub-001/
+            sub-002/
+```
+
+Guidelines:
+* The study_name shouldn't have any spaces in it. Underscores and dashes are allowed.
+* Data should be stored under a version tag (e.g., v1.0). This makes it clear what versions of the code were used to collect which data. The specific version tags used are flexible, but a sensible organization would be to use v0.1, v0.2, etc. for piloting, then start with v1.0 for the first version used for actual data collection.
+* The full source code needed to run each version of the experiment should be in the code directory. This should also contain any necessary stimulus files. The README.txt should contain installation instructions and information about dependencies (e.g., "tested on MATLAB R2019a using PsychToolbox 3.0.15" or "requires python packages scipy, numpy, and pandas").
+* The README.txt file should also contain a section for each version of the code, indicating what has changed since the previous version, and what data were collected using that version of the study.
+* The doc subdirectory should contain, at a minimum, a document with instructions for the participant and a document with instructions for the experimenter.
+* The data directory should be organized according to BIDS format.
+
+Questions:
+* What is the best way to organize the directory?
+  * Type of information first (code, data, and doc at the top level) - this makes different aspects of the study easier to share, as you may want to, for example, share just the code or just the documentation.
+  * Version tag first (v1.0, v2.0, etc. at the top level) - this makes it easier to move around whole versions of the experiment, including data, code, and documentation, together.
