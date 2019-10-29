@@ -14,7 +14,7 @@ study_name/
         v2.0/
     doc/
         v1.0/
-        v1.0/
+        v2.0/
     data/
         v1.0/
             sub-001/
