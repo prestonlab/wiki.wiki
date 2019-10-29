@@ -4,7 +4,7 @@ We want to have a basic standard for experiment code, data, and documentation to
 
 # Draft standard
 
-Example directory structure for data:
+Example directory structure for a study:
 
 ```bash
 study_name/
@@ -30,8 +30,11 @@ Guidelines:
 * The README.txt file should also contain a section for each version of the code, indicating what has changed since the previous version, and what data were collected using that version of the study.
 * The doc subdirectory should contain, at a minimum, a document with instructions for the participant and a document with instructions for the experimenter.
 * The data directory for each version should be organized according to [BIDS format](https://bids-specification.readthedocs.io/en/stable/).
+* The whole directory structure for the study should be on the server and on Corral.
 
 Questions:
 * What is the best way to organize the directory?
   * Type of information first (code, data, and doc at the top level) - this makes different aspects of the study easier to share, as you may want to, for example, share just the code or just the documentation.
   * Version tag first (v1.0, v2.0, etc. at the top level) - this makes it easier to move around whole versions of the experiment, including data, code, and documentation, together.
+* How strongly should we require BIDS compliance? If everything is required to be BIDS-compatible, then things will be easier to organize later.
+* Where should the data be stored? Could make a "bids" directory on both the server and on Corral, and have only standardized data stored there.
