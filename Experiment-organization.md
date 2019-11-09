@@ -26,7 +26,7 @@ study_name/
 ```
 
 Guidelines:
-* The `study_name` shouldn't have any spaces in it. Underscores and dashes are allowed.
+* The `study_name` shouldn't have any spaces in it. Underscores are allowed.
 * Data should be stored under a version tag (e.g., v1.0). This makes it clear what versions of the code were used to collect which data. The specific version tags used are flexible, but a sensible organization would be to use v0.1, v0.2, etc. for piloting, then start with v1.0 for the first version used for actual data collection.
 * Subject codes can be whatever makes sense for the study, but generally should be zero-padded numbers (e.g., "002" instead of "2") so that there is a consistent number of digits (this also makes sure that sorting is consistent). Subject directories should be named `sub-[subject code]` (e.g., `sub-002`) to match the BIDS standard.
 * The full source code needed to run each version of the experiment should be in the code directory. This should also contain any necessary stimulus files. The README.txt should contain installation instructions and information about dependencies (e.g., "tested on MATLAB R2019a using PsychToolbox 3.0.15" or "requires python packages scipy, numpy, and pandas").
