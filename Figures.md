@@ -22,7 +22,7 @@ pdf.fonttype: 42
 ps.fonttype: 42
 ```
 
-These settings are designed to match the Preston Lab house style. The way MPL sets font weights is a little wonky, so it doesn't play well with the many options available for Helvetica Neue LT Com. The easiest way to make sure the right one gets used is to only install HelveticaNeueLTCom-Lt.ttf using Font Book; to remove the other weights, right click on one of the fonts in Font Book, and select "Show in Finder". Then move the other fonts out of that directory. After installing the font, in the Terminal run:
+These settings are designed to match the Preston Lab house style, and to play well with Illustrator (the fonttype=42 setting makes sure the fonts are editable in Illustrator). The way MPL sets font weights is a little wonky, so it doesn't play well with the many options available for Helvetica Neue LT Com. The easiest way to make sure the right one gets used is to only install HelveticaNeueLTCom-Lt.ttf using Font Book; to remove the other weights, right click on one of the fonts in Font Book, and select "Show in Finder". Then move the other fonts out of that directory. After installing the font, in the Terminal run:
 
 ```bash
 sudo fc-cache -fv
