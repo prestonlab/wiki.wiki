@@ -39,7 +39,7 @@ plt.plot(range(10), range(10))
 plt.savefig('test.pdf')
 ```
 
-If you open test.pdf in Illustrator, the text should be editable, and the font should be Helvetica Neue Lt Com, 45 Light.
+If you open test.pdf in Illustrator, the text should be editable; that is, if you select one of the text labels it should be an actual text object rather than just a shape. The font should be Helvetica Neue Lt Com, 45 Light.
 
 ### Seaborn
 Seaborn is a python package that is built on top of the matplotlib package. If you don't have either package installed in your python environment you can use the command `pip install seaborn matplotlib`  
