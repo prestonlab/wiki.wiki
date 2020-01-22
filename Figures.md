@@ -1,6 +1,46 @@
 # Resources for making figures
 This wiki page will have posted examples of code for different figures along with general tips for lab figures.
 
+## Matplotlib
+
+You can set defaults for all the plots you make using Matplotlib in Python. You can change the default settings by defining options in `~/.matplotlib/matplotlibrc`. Here are some good defaults to put in that file, which have been used to make publication-ready figures:
+
+```bash
+figure.autolayout : True
+axes.labelsize : large
+axes.spines.top : False
+axes.spines.right : False
+lines.linewidth : 1
+xtick.labelsize : small
+ytick.labelsize : small
+font.sans-serif : Helvetica Neue LT Com
+font.weight : 100
+font.size : 18
+savefig.bbox : tight
+savefig.pad_inches : 0
+pdf.fonttype: 42
+ps.fonttype: 42
+```
+
+These settings are designed to match the Preston Lab house style. The way MPL sets font weights is a little wonky, so it doesn't play well with the many options available for Helvetica Neue LT Com. The easiest way to make sure the right one gets used is to only install HelveticaNeueLTCom-Lt.ttf using Font Book; to remove the other weights, right click on one of the fonts in Font Book, and select "Show in Finder". Then move the other fonts out of that directory. After installing the font, in the Terminal run:
+
+```bash
+sudo fc-cache -fv
+cd ~/.matplotlib
+mkdir bak
+mv font* bak
+```
+
+Restart ipython or Jupyter if you have a session running, and then make a test plot to make sure the settings are correct:
+
+```python
+import matplotlib.pyplot as plt
+plt.plot(range(10), range(10))
+plt.savefig('test.pdf')
+```
+
+If you open test.pdf in Illustrator, the text should be editable, and the font should be Helvetica Neue Lt Com, 45 Light.
+
 ### Seaborn
 Seaborn is a python package that is built on top of the matplotlib package. If you don't have either package installed in your python environment you can use the command `pip install seaborn matplotlib`  
 The easiest way to use seaborn is with pandas!  
