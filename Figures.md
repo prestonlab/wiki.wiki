@@ -41,6 +41,8 @@ plt.savefig('test.pdf')
 
 If you open test.pdf in Illustrator, the text should be editable; that is, if you select one of the text labels it should be an actual text object rather than just a shape. The font should be Helvetica Neue Lt Com, 45 Light.
 
+Finally, move the other versions of Helvetica Neue LT Com back into the fonts directory. This should allow other programs to see all available weights, even though Matplotlib only sees one.
+
 ### Seaborn
 Seaborn is a python package that is built on top of the matplotlib package. If you don't have either package installed in your python environment you can use the command `pip install seaborn matplotlib`  
 The easiest way to use seaborn is with pandas!  
