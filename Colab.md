@@ -5,3 +5,5 @@ Colab runs Jupyter Notebooks in the cloud, allowing people to share and collabor
 ## Making data available in a notebook
 
 ## Installing new packages
+
+## Limitations
