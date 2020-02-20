@@ -2,8 +2,16 @@ Colab runs Jupyter Notebooks in the cloud, allowing people to share and collabor
 
 ## Creating and sharing a notebook
 
+Can multiple people run code on the same network? How does it work if multiple people access a notebook at the same time?
+
 ## Making data available in a notebook
+
+There are a few ways to upload files. Using Google Drive seems easiest for collaboration, but what is the easiest way to read in a spreadsheet in an actual notebook?
 
 ## Installing new packages
 
+What packages are installed by default? Can you install additional packages?
+
 ## Limitations
+
+Any sticking points getting things running? How much computing power do you have access to? Is there a paid tier, and if so, what do you get from that?
