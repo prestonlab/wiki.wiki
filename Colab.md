@@ -2,7 +2,7 @@ Colab runs Jupyter Notebooks in the cloud, allowing people to share and collabor
 
 ## Creating and sharing a notebook
 
-Can multiple people run code on the same network? How does it work if multiple people access a notebook at the same time?
+In order to allow for multiple people to edit and access the notebook, first, create a shared directory that gives editing access to everyone. 
 
 ## Making data available in a notebook
 
