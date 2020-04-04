@@ -65,3 +65,20 @@ Ranch has a huge amount of storage, but is harder to use. To make backup up ther
 ## Psychology Department Server
 
 The psychology department server is useful for sharing things like stimulus sets, experiment code not on GitHub, etc. However, as a long-term data storage solution, it has disadvantages compared to the Corral/Ranch setup, which stores all data in a single place that's easier to track. Going forward, make sure that all experiment data, including behavior-only experiments, is on Corral.
+
+## UT Box
+
+UT Box comes with unlimited storage, which can be accessed using a desktop app, the website, or through FTP. Using FTP requires initial setup: see [instructions](https://wikis.utexas.edu/display/utbox/UTBox+FAQ#UTBoxFAQ-CanIuploadverylargefilesviaafastermechanism?). 
+
+* You need to set up a password first, as FTP doesn't support single sign on. This can be done in your UT Box account through the web interface.
+* Get a program that can run FTPS (not to be confused with FTP or SFTP). 
+  * For transferring files from a desktop computer, you can use the free program FileZilla.
+  * For transferring files from a TACC account, can use [LFTP](http://lftp.yar.ru/desc.html).
+
+LFTP allows syncing a local directory with a remote directory:
+
+```bash
+lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R [local directory] [destination directory]"
+```
+
+Every time that command is run, it will check for updates to each file and push them to Box as needed.
