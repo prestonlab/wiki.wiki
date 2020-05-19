@@ -1,9 +1,23 @@
+# Overview
 
+The lab uses multiple resources through [TACC](https://portal.tacc.utexas.edu/):
 
-## User manual
+* [Corral](https://portal.tacc.utexas.edu/user-guides/corral) - data storage
+* [Lonestar](https://portal.tacc.utexas.edu/user-guides/lonestar5) - computing cluster used for data analysis
+* [Stampede](https://portal.tacc.utexas.edu/user-guides/stampede2) - another computing cluster
+* Stockyard - shorter-term data storage for running analyses on Lonestar or Stampede
+* [Ranch](https://portal.tacc.utexas.edu/user-guides/ranch) - data archiving
 
-There are user manuals 
+Take a look at the user manual for whatever resources you will be using before you start (see above for links). For the computing clusters, there will be a lot of information you likely won't need, for example on compiling MPI jobs, but it's useful at take a quick look to know what's there. If you will be running analyses, make sure to read "Citizenship on Lonestar5" and the sections on managing data and submitting jobs.
 
 ## Data storage
 
-There are three 
+Every account comes with 1T storage on Stockyard, which is accessed in the $WORK directory. Raw data should be stored on Corral in the raw directory, using this [script](https://github.com/prestonlab/fat/blob/master/utils/backup_raw.sh). Temporary files generated from data analysis may be stored in $SCRATCH if they aren't needed for long (files in this filesystem are deleted periodically to save space) or $WORK. If you have used up all of your space on $WORK and cannot use $SCRATCH, you may use Corral to store files generated from analyses, but try to limit using Corral for this purpose as much as possible. We have a lot of space on Corral, but with multiple people analyzing large neuroimaging studies this space can become filled quickly. The lab pays an annual fee for this space.
+
+## Running jobs
+
+The lab has an allocation on TACC called ANTS. This allocation comes with access to service units (SUs). SUs are granted based on need for compute time. The lab's TACC Delegate (currently Neal Morton) can request additional SUs by submitting a ticket with a justification of what we'll do with those SUs. The Delegate periodically submits requests as needed to meet need.
+
+Information about SUs is displayed upon logging into a cluster. Before submitting a job, calculate the number of SUs it would require at maximum. This is the number of hours times the number of nodes requested. If a user submits a job that could take up all of the remaining SUs, this will block job submission for everyone else. Never submit a job with more SUs than are currently left on the allocation.
+
+The lab starts each year with 21000 SUs on Lonestar. If you will be using more than 1000 SUs in a given month, contact the Delegate to make sure we will have enough SUs (more can always be requested) and to check whether the your jobs can be made more efficient.
