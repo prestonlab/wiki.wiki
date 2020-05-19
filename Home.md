@@ -47,6 +47,7 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 
 # TACC
 
+* [Lab TACC Policies](https://github.com/prestonlab/wiki/wiki/Lab-TACC-Policies)
 * [Python 2 to 3](https://github.com/prestonlab/wiki/wiki/Python3)
 * [Lonestar 5 Update](https://github.com/prestonlab/wiki/wiki/LS5-Update)
 * [Learning your way around TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup)
