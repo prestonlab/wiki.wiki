@@ -2,16 +2,28 @@ Colab runs Jupyter Notebooks in the cloud, allowing people to share and collabor
 
 ## Creating and sharing a notebook
 
-In order to allow for multiple people to edit and access the notebook, first, create a shared directory that gives editing access to everyone. 
+Colab notebooks are stored in Google Drive and are shared like a regular file on the platform. In order to allow for multiple people to edit and access the notebook, first, create a shared directory that gives editing access to everyone. 
 
 ## Making data available in a notebook
 
-There are a few ways to upload files. Using Google Drive seems easiest for collaboration, but what is the easiest way to read in a spreadsheet in an actual notebook?
+Upload your spreadsheet into your Google Drive. 
+`from google.colab import auth
+auth.authenticate_user()
+
+import gspread
+from oauth2client.client import GoogleCredentials
+
+from IPython.display import display
+gc = gspread.authorize(GoogleCredentials.get_application_default())
+worksheet = gc.open('[worksheet name]').sheet1`
+
 
 ## Installing new packages
-
-What packages are installed by default? Can you install additional packages?
-
+A majority of the commonly used packages are installed. All major Python libraries are included including Matplotlib and many others. Bash commands are also supported. 
+New packages can be installed using the following command:
+`!pip install [package name]` 
 ## Limitations
 
-Any sticking points getting things running? How much computing power do you have access to? Is there a paid tier, and if so, what do you get from that?
+Due to the Google Colab providing resources for free, characteristics such as GPU types available, maximum VM lifetime, idle timeout periods, and other factors vary over time. In addition, users who use Colab for long-running computations may run into more issues surrounding usage limits and access to GPUs as compared to those that use Colab interactively. 
+Colab Pro is a paid tier option that offers faster GPUs, longer runtimes, and more memory. 
+
