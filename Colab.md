@@ -7,6 +7,7 @@ Colab notebooks are stored in Google Drive and are shared like a regular file on
 ## Making data available in a notebook
 
 Upload your spreadsheet into your Google Drive.
+
 `from google.colab import auth`
 `auth.authenticate_user()`
 
@@ -14,7 +15,9 @@ Upload your spreadsheet into your Google Drive.
 `from oauth2client.client import GoogleCredentials`
 
 `from IPython.display import display`
+
 `gc = gspread.authorize(GoogleCredentials.get_application_default())`
+
 `worksheet = gc.open('[worksheet name]').sheet1`
 
 
