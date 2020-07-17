@@ -73,7 +73,8 @@ UT Box comes with unlimited storage, which can be accessed using a desktop app, 
 * You need to set up a password first, as FTP doesn't support single sign on. This can be done in your UT Box account through the web interface.
 * Get a program that can run FTPS (not to be confused with FTP or SFTP). 
   * For transferring files from a desktop computer, you can use the free program FileZilla.
-  * For transferring files from a TACC account, can use [LFTP](http://lftp.yar.ru/desc.html).
+
+* For transferring files from a TACC account, can use [LFTP](http://lftp.yar.ru/desc.html).
 
 LFTP allows syncing a local directory with a remote directory:
 
@@ -82,3 +83,5 @@ lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirr
 ```
 
 Every time that command is run, it will check for updates to each file and push them to Box as needed.
+
+For LFTP transfers make sure that you tar and gzip your subject directories as higher numbers of files cause the transfer to be very slow. The max file size is 15GB so make sure that if your combined subject directory is larger than that, that you tar and gzip the subfolders.
