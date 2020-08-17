@@ -1,0 +1,24 @@
+## Creating a new user
+
+Get the user's TACC ID. Then SSH in as root, or use su to switch to root.
+
+```bash
+useradd -m -g users -G experimenters $newuser
+mkdir /var/www/html/experimenters/$newuser
+chown -R $newuser /var/www/html/experimenters/$newuser
+echo $newuser >> /etc/vsftpd/user_list
+```
+
+Sign into UT Stache and create a new entry. Call it something like 
+`Lab server $newuser`. In the description, put 
+`Login information for $newuser on neuro-survey.cns.utexas.edu`. Use
+the password generate to create a random password.
+
+On the server:
+
+```bash
+passwd $newuser
+```
+
+Then enter the password. Finally, give the user access to the password on Stache
+and let them know the account is ready.
