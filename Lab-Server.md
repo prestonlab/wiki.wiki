@@ -13,7 +13,7 @@ echo $newuser >> /etc/vsftpd/user_list
 Sign into UT Stache and create a new entry. Call it something like 
 `Lab server $newuser`. In the description, put 
 `Login information for $newuser on neuro-survey.cns.utexas.edu`. Use
-the password generate to create a random password.
+the password generator to create a random password.
 
 On the server:
 
