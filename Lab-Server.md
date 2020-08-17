@@ -20,5 +20,6 @@ On the server:
 passwd $newuser
 ```
 
-Then enter the password. Finally, give the user access to the password on Stache
-and let them know the account is ready.
+Then enter the password. SSH in as that user to make sure everything is working.
+Finally, give the user access to the password on Stache and let them know the 
+account is ready.
