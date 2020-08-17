@@ -34,6 +34,7 @@ Looking for information on a topic that doesn't have a page yet? Start one (clic
 * [*Individual Studies](https://github.com/prestonlab/wiki/wiki/Studies)
 * [Eye Tracking](https://github.com/prestonlab/wiki/wiki/Eye-Tracking)
 * [Backing up data](https://github.com/prestonlab/wiki/wiki/Data-Backup)
+* [Lab server](https://github.com/prestonlab/wiki/wiki/Lab-Server)
 
 # Presentations
 
