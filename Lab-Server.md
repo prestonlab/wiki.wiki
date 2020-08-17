@@ -1,6 +1,7 @@
 ## Creating a new user
 
-Get the user's TACC ID. Then SSH in as root, or use su to switch to root.
+Get the user's TACC ID, which you will use as their `$newuser` ID. 
+Then SSH in as root, or use su to switch to root.
 
 ```bash
 useradd -m -g users -G experimenters $newuser
