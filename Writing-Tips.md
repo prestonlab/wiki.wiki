@@ -1,4 +1,4 @@
-* Writing an annotated bibliography
+## Writing an annotated bibliography
 
 Creating an annotated bibiliography can be a useful tool for writing, for example when writing an introduction or discussion. The annotated bibliography is just a bulleted list, split by sections to indicate different subtopics, with a sentence or two about the conclusions of each paper. For each paper, write at least the first author, the last author, the year, and a summary of the relevant conclusions. The last author is generally considered the senior author, so that's helpful to see so it's apparent which lab the paper came from. For example, if the bibliography is organized around the topic of fast mapping, one entry might be:
 
