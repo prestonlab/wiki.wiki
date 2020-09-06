@@ -56,6 +56,12 @@ import matplotlib
 matplotlib.use('Agg')
 ```
 
+Alternatively, you can set Agg as the default backend by adding this line to your matplotlibrc file:
+
+```python
+backend : Agg
+```
+
 ### Seaborn
 Seaborn is a python package that is built on top of the matplotlib package. If you don't have either package installed in your python environment you can use the command `pip install seaborn matplotlib`  
 The easiest way to use seaborn is with pandas!  
