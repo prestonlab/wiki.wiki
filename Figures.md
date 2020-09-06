@@ -22,7 +22,11 @@ pdf.fonttype: 42
 ps.fonttype: 42
 ```
 
-These settings are designed to match the Preston Lab house style, and to play well with Illustrator (the fonttype=42 setting makes sure the fonts are editable in Illustrator). The way MPL sets font weights is a little wonky, so it doesn't play well with the many options available for Helvetica Neue LT Com. The easiest way to make sure the right one gets used is to only install HelveticaNeueLTCom-Lt.ttf using Font Book; to remove the other weights, right click on one of the fonts in Font Book, and select "Show in Finder". Then move the other fonts out of that directory. After installing the font, in the Terminal run:
+These settings are designed to match the Preston Lab house style, and to play well with Illustrator (the fonttype=42 setting makes sure the fonts are editable in Illustrator). The way MPL sets font weights is a little wonky, so it doesn't play well with the many options available for Helvetica Neue LT Com. 
+
+#### macOS
+
+On macOS, he easiest way to make sure the right one gets used is to only install HelveticaNeueLTCom-Lt.ttf using Font Book; to remove the other weights, right click on one of the fonts in Font Book, and select "Show in Finder". Then move the other fonts out of that directory. After installing the font, in the Terminal run:
 
 ```bash
 sudo fc-cache -fv
@@ -42,6 +46,15 @@ plt.savefig('test.pdf')
 If you open test.pdf in Illustrator, the text should be editable; that is, if you select one of the text labels it should be an actual text object rather than just a shape. The font should be Helvetica Neue Lt Com, 45 Light.
 
 Finally, move the other versions of Helvetica Neue LT Com back into the fonts directory. This should allow other programs to see all available weights, even though Matplotlib only sees one.
+
+#### Linux (TACC)
+
+Make a directory called `$HOME/.local/share/fonts/`. Then upload the .ttf font files you need to that directory. Run `fc-cache` to update your font list. Use `fc-list` to display all installed fonts. As on macOS, you can place the matplotlib options in a file at `$HOME/.matplotlib/matplotlibrc`. When saving plots using a job (rather than interactively in an idev session or on the virtual login node), configure matplotlib to make and save plots without displaying anything to the screen:
+
+```python
+import matplotlib
+matplotlib.use('Agg')
+```
 
 ### Seaborn
 Seaborn is a python package that is built on top of the matplotlib package. If you don't have either package installed in your python environment you can use the command `pip install seaborn matplotlib`  
