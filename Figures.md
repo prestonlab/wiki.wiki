@@ -49,7 +49,7 @@ Finally, move the other versions of Helvetica Neue LT Com back into the fonts di
 
 #### Linux (TACC)
 
-Make a directory called `$HOME/.local/share/fonts/`. Then upload the .ttf font files you need to that directory. Run `fc-cache` to update your font list. Use `fc-list` to display all installed fonts. As on macOS, you can place the matplotlib options in a file at `$HOME/.matplotlib/matplotlibrc`. When saving plots using a job (rather than interactively in an idev session or on the virtual login node), configure matplotlib to make and save plots without displaying anything to the screen:
+Make a directory called `$HOME/.local/share/fonts/`. Then upload the .ttf font files you need to that directory. Run `fc-cache` to update your system font list. Use `fc-list` to display all installed fonts. You can place custom matplotlib options in a file at `$HOME/.config/matplotlib/matplotlibrc`. When saving plots using a job (rather than interactively in an idev session or on the virtual login node), configure matplotlib to make and save plots without displaying anything to the screen:
 
 ```python
 import matplotlib
