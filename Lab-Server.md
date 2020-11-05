@@ -8,7 +8,7 @@ You can get commandline access using ssh. From the Terminal (on macOS):
 ssh [username]@neuro-survey.cns.utexas.edu
 ```
 
-You can also use a program like CyberDuck to access the server via FTP. You'll need to use SFTP (the secure version of FTP).
+You can also use a program like CyberDuck to access the server via FTP. You'll need to use SFTP (the secure version of FTP) and enter your username and password. The URL will be: `sftp://neuro-survey.cns.utexas.edu`.
 
 ## Serving files
 
