@@ -1,6 +1,6 @@
 ## Accessing the server
 
-First, you'll need an account on the server. Ask the system administrator to set up an account. To access the server, you will need to either be on UT campus to be connected to the UT VPN.
+First, you'll need an account on the server. Ask the system administrator to set up an account and give you FTP access. To access the server, you will need to either be on UT campus to be connected to the UT VPN.
 
 You can get commandline access using ssh. From the Terminal (on macOS):
 
@@ -9,6 +9,10 @@ ssh [username]@neuro-survey.cns.utexas.edu
 ```
 
 You can also use a program like CyberDuck to access the server via FTP. You'll need to use SFTP (the secure version of FTP).
+
+## Serving files
+
+Publicly accessible files are served from the `/var/www/html` directory. That directory has an `experimenters/$username` directory for every user. Make sure that any data you collect has permissions set so that "other" users cannot access it; otherwise, anyone online will be able to read those data.
 
 ## Creating a new user
 
