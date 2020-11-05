@@ -1,3 +1,15 @@
+## Accessing the server
+
+First, you'll need an account on the server. Ask the system administrator to set up an account. To access the server, you will need to either be on UT campus to be connected to the UT VPN.
+
+You can get commandline access using ssh. From the Terminal (on macOS):
+
+```bash
+ssh [username]@neuro-survey.cns.utexas.edu
+```
+
+You can also use a program like CyberDuck to access the server via FTP. You'll need to use SFTP (the secure version of FTP).
+
 ## Creating a new user
 
 This requires root access. Get the user's TACC ID, which you will use as their `$newuser` ID. 
