@@ -16,7 +16,20 @@ Todo:
 
 ## Behavioral data
 
-TBD
+You can use tar to create an archive of behavioral data. This can either be done separately for each subject, or in one archive for the whole dataset. For example:
+
+```bash
+tar -cvf flexo.tar.gz flexo
+```
+
+After the archive is finished, place the data on Corral in the standard location. If this is a purely behavioral study (or a pilot for an fMRI study with no fMRI data collected):
+
+```bash
+ssh [username]@data.tacc.utexas.edu "mkdir /corral-repl/utexas/prestonlab/raw/behav/flexo"
+scp flexo.tar.gz [username]@data.tacc.utexas.edu:/corral-repl/utexas/prestonlab/raw/behav/flexo
+```
+
+If this is behavior for a scanning study, instead place the archive under `/corral-repl/utexas/prestonlab/raw/fmri/[studyname]`.
 
 # Fundamentals
 
