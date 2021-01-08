@@ -38,13 +38,13 @@ There are different directories for raw, archive, or BIDS data. Backups of analy
 lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R $WORK/bender Preston_Lab_Data/archive/fmri/bender_archive"
 ```
 
-For syncing analysis results to UTBox, it's generally better to not archive the files first using tar. By syncing the files as they are, you can re-run the sync to send new files as needed. This would not be possible if the files are archived.
+For syncing analysis results to UTBox, it's generally better to not archive the files first using tar. By syncing the files as they are, you can re-run the sync to send new files as needed. This would not be possible if the files are archived. Also, keep in mind that UTBox has a file size limit of 15GB.
 
 Note that only people with active EIDs can use this service.
 
 #### After publication
 
-After results have been published, results files can be archived to both UTBox and Ranch. To archive on Ranch, you'll need an archive file or multiple archive files. Keep in mind that UTBox has a file size limit of 15GB. For example, to archive a directory called "batch" in your current directory:
+After results have been published, results files can be archived to Ranch. To archive on Ranch, you'll need an archive file or multiple archive files. For example, to archive a directory called "batch" in your current directory:
 
 ```bash
 tar -cvf batch.tar.gz batch
