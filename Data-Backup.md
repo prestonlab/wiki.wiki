@@ -63,6 +63,8 @@ Once a study has completed and the raw files are not currently needed for analys
 
 ## Analysis data
 
+### During ongoing analysis
+
 You can sync your analysis results to UTBox at any time (see the "UT Box" section below for instructions on setting up your account for this). You can "mirror" a directory on Corral, work, or scratch with UTBox using lftp:
 
 ```bash
@@ -75,7 +77,25 @@ There are different directories for raw, archive, or BIDS data. Backups of analy
 lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R $WORK/bender Preston_Lab_Data/archive/fmri/bender_archive"
 ```
 
+For syncing analysis results to UTBox, it's generally better to not archive the files first using tar. By syncing the files as they are, you can re-run the sync to send new files as needed. This would not be possible if the files are archived.
+
 Note that only people with active EIDs can use this service.
+
+### After publication
+
+After results have been published, results files can be archived to both UTBox and Ranch. To archive on Ranch, you'll need an archive file or multiple archive files. Keep in mind that UTBox has a file size limit of 15GB. For example, to archive a directory called "batch" in your current directory:
+
+```bash
+tar -cvf batch.tar.gz batch
+```
+
+Once you have .tar.gz files for all the directories you want to archive (here, in a directory called bender_archive), push to Ranch using scp:
+
+```bash
+scp -r bender_archive [username]@ranch.tacc.utexas.edu:stornext/archive/fmri
+```
+
+In this example, we're storing an archive of fmri data, so we place the directory under stornext/archive/fmri.
 
 # Backup Locations
 
