@@ -63,7 +63,7 @@ Once a study has completed and the raw files are not currently needed for analys
 
 ## Analysis data
 
-You can sync your analysis results to UTBox at any time. You can "mirror" a directory on Corral, work, or scratch with UTBox using lftp:
+You can sync your analysis results to UTBox at any time (see the "UT Box" section below for instructions on setting up your account for this). You can "mirror" a directory on Corral, work, or scratch with UTBox using lftp:
 
 ```bash
 lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R [local directory] Preston_Lab_Data/[data_type]/[study_type]/[study_name]"
@@ -74,6 +74,8 @@ There are different directories for raw, archive, or BIDS data. Backups of analy
 ```bash
 lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R $WORK/bender Preston_Lab_Data/archive/fmri/bender_archive"
 ```
+
+Note that only people with active EIDs can use this service.
 
 # Backup Locations
 
