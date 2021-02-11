@@ -141,4 +141,16 @@ lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirr
 
 Every time that command is run, it will check for updates to each file and push them to Box as needed.
 
-For LFTP transfers make sure that you tar and gzip your subject directories as higher numbers of files cause the transfer to be very slow. The max file size is 15GB so make sure that if your combined subject directory is larger than that, that you tar and gzip the subfolders.
+For LFTP transfers make sure that you tar and gzip your subject directories as higher numbers of files cause the transfer to be very slow. The max file size is 15GB so make sure that if your combined subject directory is larger than that, that you tar and gzip the subfolders. If you have large archive files that need to be transferred, you can split them using `split-files`:
+
+```bash
+split-files file1 file2 ...
+```
+
+or
+
+```bash
+split-files *.tar.gz
+```
+
+To split all archive files in the current directory.
