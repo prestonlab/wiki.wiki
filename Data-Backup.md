@@ -69,6 +69,15 @@ If you haven't already archived your files on Box, you can mirror the .tar.gz fi
 lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R $SCRATCH/bender_jneurosci Preston_Lab_Data/archive/fmri/bender_jneurosci"
 ```
 
+You now have two copies of the archived results. After you confirm that the transfers to Ranch and Box were successful, you may now delete the local copy of the archive. For example:
+
+```bash
+cd $SCRATCH
+rm -rf bender_jneurosci
+```
+
+If you no longer need the results files locally, you can also delete the original directory to save space.
+
 Finally, add an entry to the lab's data archive spreadsheet, indicating what type of archive it is, what project and paper it corresponds to, etc.
 
 ## Behavioral data
