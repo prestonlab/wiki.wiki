@@ -69,7 +69,7 @@ If you haven't already archived your files on Box, you can mirror the .tar.gz fi
 lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R $SCRATCH/bender_jneurosci Preston_Lab_Data/archive/fmri/bender_jneurosci"
 ```
 
-You now have two copies of the archived results. After you confirm that the transfers to Ranch and Box were successful, you may now delete the local copy of the archive. For example:
+You now have two remote copies of the archived results. After you confirm that the transfers to Ranch and Box were successful, you may now delete the local copy of the archive. For example:
 
 ```bash
 cd $SCRATCH
