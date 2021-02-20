@@ -38,25 +38,38 @@ There are different directories for raw, archive, or BIDS data. Backups of analy
 lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R $WORK/bender Preston_Lab_Data/archive/fmri/bender_archive"
 ```
 
-For syncing analysis results to UTBox, it's generally better to not archive the files first using tar. By syncing the files as they are, you can re-run the sync to send new files as needed. This would not be possible if the files are archived. Also, keep in mind that UTBox has a file size limit of 15GB.
+For syncing analysis results to UTBox, you may not want to archive the files first using tar. By syncing the files as they are, you can re-run the sync to send new files as needed. This would not be possible if the files are archived. Also, keep in mind that UTBox has a file size limit of 15GB.
 
 Note that only people with active EIDs can use this service.
 
 #### After publication
 
-After results have been published, results files can be archived to Ranch. To archive on Ranch, you'll need an archive file or multiple archive files. For example, to archive a directory called "batch" in your current directory:
+After results have been published, results files can be archived to Ranch. Give your archive a name with the project name followed by the name of the journal; for example, `bender_jneurosci`. To archive on Ranch, you'll need an archive file or multiple archive files. For example, to archive a directory called "bender" in your current directory:
 
 ```bash
-tar -cvf batch.tar.gz batch
+mkdir $SCRATCH/bender_jneurosci
+tar -cvf $SCRATCH/bender_jneurosci/bender_archive.tar.gz bender
 ```
 
-Once you have .tar.gz files for all the directories you want to archive (here, in a directory called bender_archive), push to Ranch using scp:
+This example temporarily stores the .tar.gz file in your `$SCRATCH` directory so it doesn't count against your quota.
+
+Once the archive has been created, check the file size of it using e.g., `ls -lh $SCRATCH/bender_jneurosci`. If the archive is larger than 15GB, you will have to split it up. To do this, run `split-files $SCRATCH/bender_jneurosci/bender_archive.tar.gz` to split the single archive into smaller chunks. 
+
+Finally, push the directory to Ranch using scp:
 
 ```bash
-scp -r bender_archive [username]@ranch.tacc.utexas.edu:stornext/archive/fmri
+scp -r $SCRATCH/bender_jneurosci [username]@ranch.tacc.utexas.edu:stornext/archive/fmri
 ```
 
-In this example, we're storing an archive of fmri data, so we place the directory under stornext/archive/fmri.
+In this example, we're storing an archive of fmri results, so we place the directory under stornext/archive/fmri.
+
+If you haven't already archived your files on Box, you can mirror the .tar.gz file(s) there:
+
+```bash
+lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R $SCRATCH/bender_jneurosci Preston_Lab_Data/archive/fmri/bender_jneurosci"
+```
+
+Finally, add an entry to the lab's data archive spreadsheet, indicating what type of archive it is, what project and paper it corresponds to, etc.
 
 ## Behavioral data
 
