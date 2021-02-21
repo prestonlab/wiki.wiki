@@ -55,9 +55,10 @@ This example temporarily stores the .tar.gz file in your `$SCRATCH` directory so
 
 Once the archive has been created, check the file size of it using e.g., `ls -lh $SCRATCH/bender_jneurosci`. If the archive is larger than 15GB, you will have to split it up. To do this, run `split-files $SCRATCH/bender_jneurosci/bender_archive.tar.gz` to split the single archive into smaller chunks. 
 
-Finally, push the directory to Ranch using scp:
+Finally, set permissions correctly and push the directory to Ranch using scp:
 
 ```bash
+chmod -R 775 $SCRATCH/bender_jneurosci
 scp -r $SCRATCH/bender_jneurosci [username]@ranch.tacc.utexas.edu:stornext/archive/fmri
 ```
 
