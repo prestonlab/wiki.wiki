@@ -1,3 +1,85 @@
+# Fundamentals
+
+This section explains the backup resources used in the lab and how they can be used generally. See the Instructions section for specific backup procedures.
+
+Data can be lost a few different ways:
+* drive failure
+* accidental deletion
+* being misplaced
+
+All of these can be avoided with the right organization. 
+
+At a minimum, there should always be two copies of raw data from a study. The standard backup in the lab is to have a copy on Ranch and a copy on UTBox. While data collection/analysis is ongoing, you may also have a copy of the raw data on Corral. This applies to all data, including behavior-only studies or behavioral pilots for fMRI studies. A standard organization and a corresponding spreadsheet with study information is used to help avoid data becoming lost as people leave the lab.
+
+# Standard Backup
+
+Ongoing studies should be backed up to Corral. From there, the lab's data manager will make archives to place on Ranch. These subdirectories hold data for different types of studies. This could include different datasets under a given project. For example, behavioral piloting for a scan study should go in the behav directory, while the scanned data (including behavior) should go in the fmri directory.
+
+```bash
+/corral-repl/utexas/prestonlab/raw/behav
+/corral-repl/utexas/prestonlab/raw/fmri
+/corral-repl/utexas/prestonlab/raw/ecog
+```
+
+In the future, we will transition to using BIDS format to store raw experiment data and metadata in a standard, comprehensive format. For now, fmri archives just consist of the DICOM file directories obtained from the scanner. The most important thing is to make sure you have enough copies of the data to avoid data loss, regardless of the format.
+
+# Backup Locations
+
+## BIC
+
+Raw data are backed up after a scan at the BIC, but this is only for a limited time. Data may be on the scanner computer for up to about a week; then data are moved to BIC servers for up to about 6 months, depending on usage. You can't rely on BIC copies for more than a few months, so make sure to backup your data before then.
+
+## Corral
+
+Archive files created on Corral in /corral-repl/utexas/prestonlab/raw are part of the Preston Lab data repository and will be kept backed up on Ranch. Files on Corral are mirrored, so there is protection from drive failure, but there is no protection from accidental file deletion. If a file on Corral is deleted, it will immediately also be deleted in the mirrored copy of Corral. Therefore, it is important to keep another copy of data on Ranch.
+
+An easy way to setup a data archive for a study is to make archive files of individual subject directories.
+
+```bash
+tar -czf archive_file.tar.gz dir_to_archive # make an archive from a directory
+tar -tf archive_file.tar.gz # list all files in an archive
+```
+
+## Ranch
+
+Ranch has a huge amount of storage, but is harder to use. To make backup up there easier, the lab has a designated data manager to handle copying data from Corral to Ranch. Only data in the `/corral-repl/utexas/prestonlab/raw` directory will be backed up.
+
+## Psychology Department Server
+
+The psychology department server is useful for sharing things like stimulus sets, experiment code not on GitHub, etc. However, as a long-term data storage solution, it has disadvantages compared to the Corral/Ranch setup, which stores all data in a single place that's easier to track. Going forward, make sure that all experiment data, including behavior-only experiments, is on Corral or UTBox.
+
+## UT Box
+
+UT Box comes with unlimited storage, which can be accessed using a desktop app, the website, or through FTP. Using FTP requires initial setup: see [instructions](https://wikis.utexas.edu/display/utbox/UTBox+FAQ#UTBoxFAQ-CanIuploadverylargefilesviaafastermechanism?). 
+
+* You need to set up a password first, as FTP doesn't support single sign on. This can be done in your UT Box account through the web interface.
+* Get a program that can run FTPS (not to be confused with FTP or SFTP). 
+  * For transferring files from a desktop computer, you can use the free program FileZilla.
+
+* For transferring files from a TACC account, can use [LFTP](http://lftp.yar.ru/desc.html).
+
+LFTP allows syncing a local directory with a remote directory:
+
+```bash
+lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R [local directory] [destination directory]"
+```
+
+Every time that command is run, it will check for updates to each file and push them to Box as needed.
+
+For LFTP transfers you may want to tar and gzip your subject directories as higher numbers of files cause the transfer to be very slow. The max file size is 15GB so make sure that if your combined subject directory is larger than that, that you tar and gzip the subfolders. Alternatively, if you have large archive files that need to be transferred, you can split them using `split-files`:
+
+```bash
+split-files file1 file2 ...
+```
+
+or
+
+```bash
+split-files *.tar.gz
+```
+
+To split all archive files in the current directory.
+
 # Instructions
 
 All raw data from all experiment types (behavioral, fMRI, ECoG) should be stored on Corral, unless it's already been archived on both Ranch and UTBox.
@@ -101,83 +183,3 @@ scp flexo.tar.gz [username]@data.tacc.utexas.edu:/corral-repl/utexas/prestonlab/
 ```
 
 If this is behavior for a scanning study, instead place the archive under `/corral-repl/utexas/prestonlab/raw/fmri/[studyname]`.
-
-# Fundamentals
-
-Data can be lost a few different ways:
-* drive failure
-* accidental deletion
-* being misplaced
-
-All of these can be avoided with the right organization. 
-
-At a minimum, there should always be two copies of raw data from a study. The standard backup in the lab is to have a copy on Ranch and a copy on UTBox. While data collection/analysis is ongoing, you may also have a copy of the raw data on Corral. This applies to all data, including behavior-only studies or behavioral pilots for fMRI studies. A standard organization and a corresponding spreadsheet with study information is used to help avoid data becoming lost as people leave the lab.
-
-# Standard Backup
-
-Ongoing studies should be backed up to Corral. From there, the lab's data manager will make archives to place on Ranch. These subdirectories hold data for different types of studies. This could include different datasets under a given project. For example, behavioral piloting for a scan study should go in the behav directory, while the scanned data (including behavior) should go in the fmri directory.
-
-```bash
-/corral-repl/utexas/prestonlab/raw/behav
-/corral-repl/utexas/prestonlab/raw/fmri
-/corral-repl/utexas/prestonlab/raw/ecog
-```
-
-In the future, we will transition to using BIDS format to store raw experiment data and metadata in a standard, comprehensive format. For now, fmri archives just consist of the DICOM file directories obtained from the scanner. The most important thing is to make sure you have enough copies of the data to avoid data loss, regardless of the format.
-
-# Backup Locations
-
-## BIC
-
-Raw data are backed up after a scan at the BIC, but this is only for a limited time. Data may be on the scanner computer for up to about a week; then data are moved to BIC servers for up to about 6 months, depending on usage. You can't rely on BIC copies for more than a few months, so make sure to backup your data before then.
-
-## Corral
-
-Archive files created on Corral in /corral-repl/utexas/prestonlab/raw are part of the Preston Lab data repository and will be kept backed up on Ranch. Files on Corral are mirrored, so there is protection from drive failure, but there is no protection from accidental file deletion. If a file on Corral is deleted, it will immediately also be deleted in the mirrored copy of Corral. Therefore, it is important to keep another copy of data on Ranch.
-
-An easy way to setup a data archive for a study is to make archive files of individual subject directories.
-
-```bash
-tar -czf archive_file.tar.gz dir_to_archive # make an archive from a directory
-tar -tf archive_file.tar.gz # list all files in an archive
-```
-
-## Ranch
-
-Ranch has a huge amount of storage, but is harder to use. To make backup up there easier, the lab has a designated data manager to handle copying data from Corral to Ranch. Only data in the `/corral-repl/utexas/prestonlab/raw` directory will be backed up.
-
-## Psychology Department Server
-
-The psychology department server is useful for sharing things like stimulus sets, experiment code not on GitHub, etc. However, as a long-term data storage solution, it has disadvantages compared to the Corral/Ranch setup, which stores all data in a single place that's easier to track. Going forward, make sure that all experiment data, including behavior-only experiments, is on Corral or UTBox.
-
-## UT Box
-
-UT Box comes with unlimited storage, which can be accessed using a desktop app, the website, or through FTP. Using FTP requires initial setup: see [instructions](https://wikis.utexas.edu/display/utbox/UTBox+FAQ#UTBoxFAQ-CanIuploadverylargefilesviaafastermechanism?). 
-
-* You need to set up a password first, as FTP doesn't support single sign on. This can be done in your UT Box account through the web interface.
-* Get a program that can run FTPS (not to be confused with FTP or SFTP). 
-  * For transferring files from a desktop computer, you can use the free program FileZilla.
-
-* For transferring files from a TACC account, can use [LFTP](http://lftp.yar.ru/desc.html).
-
-LFTP allows syncing a local directory with a remote directory:
-
-```bash
-lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R [local directory] [destination directory]"
-```
-
-Every time that command is run, it will check for updates to each file and push them to Box as needed.
-
-For LFTP transfers you may want to tar and gzip your subject directories as higher numbers of files cause the transfer to be very slow. The max file size is 15GB so make sure that if your combined subject directory is larger than that, that you tar and gzip the subfolders. Alternatively, if you have large archive files that need to be transferred, you can split them using `split-files`:
-
-```bash
-split-files file1 file2 ...
-```
-
-or
-
-```bash
-split-files *.tar.gz
-```
-
-To split all archive files in the current directory.
