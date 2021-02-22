@@ -32,15 +32,19 @@ You can sync your analysis results to UTBox at any time (see the "UT Box" sectio
 lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R [local directory] Preston_Lab_Data/[data_type]/[study_type]/[study_name]"
 ```
 
-There are different directories for raw, archive, or BIDS data. Backups of analysis results should be stored in the archive directory. For example, to backup analysis results from the fMRI study bender that are stored in your work directory, you might run:
+There are different directories for raw, archive, or BIDS data. Raw data archives should ideally only include the data and nothing else. Backups of analysis results should be stored in the archive directory, and may or may not include raw data. For example, to backup analysis results from the fMRI study bender that are stored in your work directory, you might run:
 
 ```bash
-lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R $WORK/bender Preston_Lab_Data/archive/fmri/bender_archive"
+lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R $WORK/bender Preston_Lab_Data/archive/fmri/bender"
 ```
 
-For syncing analysis results to UTBox, you may not want to archive the files first using tar. By syncing the files as they are, you can re-run the sync to send new files as needed. This would not be possible if the files are archived. Also, keep in mind that UTBox has a file size limit of 15GB.
+When syncing analysis results to UTBox, you might want to first archive the files using tar. This will make file transfers run faster, and this also means that you can copy the same archive to both UTBox and Ranch without changes (Ranch strongly discourages sending small files, so directories should be compressed into .tar.gz files). You can archive all files together in one file (see below for directions), or you can have a separate file for different parts, such as one file for each participant. Keep in mind that UTBox has a file size limit of 15GB, so if you have a large archive you will have to split it into chunks (see below).
 
-Note that only people with active EIDs can use this service.
+On the other hand, if you do not make tar archive files at this step and instead sync the files as they are, you can re-run the sync to send new files as needed. This would not be possible if the files are archived.
+
+Either way, add an entry to the lab data archive spreadsheet to record information about your archive and what is in it (ask the lab manager or TACC delegate if you don't have access to the spreadsheet). This step is critical for long-term management of the lab's data.
+
+Note that only people with active EIDs can use UTBox. The lab manager or TACC delegate can help you copy files if you need a dataset but do not have access to UTBox.
 
 #### After publication
 
@@ -70,7 +74,7 @@ If you haven't already archived your files on Box, you can mirror the .tar.gz fi
 lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R $SCRATCH/bender_jneurosci Preston_Lab_Data/archive/fmri/bender_jneurosci"
 ```
 
-You now have two remote copies of the archived results. After you confirm that the transfers to Ranch and Box were successful, you may now delete the local copy of the archive. For example:
+You now have two remote copies of the archived results. After you confirm that the transfers to Ranch and Box were successful (you can check the Box results by logging into your account on a web browser, while Ranch can be accessed via ssh), you may now delete the local copy of the archive. For example:
 
 ```bash
 cd $SCRATCH
@@ -107,11 +111,11 @@ Data can be lost a few different ways:
 
 All of these can be avoided with the right organization. 
 
-At a minimum, there should always be two copies of raw data from a study. The standard backup in the lab is to have a copy on Corral and a copy on Ranch. This applies to all data, including behavior-only studies or behavioral pilots for fMRI studies. A single location with standard organization is used to help avoid data becoming lost as people leave the lab.
+At a minimum, there should always be two copies of raw data from a study. The standard backup in the lab is to have a copy on Ranch and a copy on UTBox. While data collection/analysis is ongoing, you may also have a copy of the raw data on Corral. This applies to all data, including behavior-only studies or behavioral pilots for fMRI studies. A standard organization and a corresponding spreadsheet with study information is used to help avoid data becoming lost as people leave the lab.
 
 # Standard Backup
 
-All studies should be backed up to Corral. From there, the lab's data manager will make archives to place on Ranch. These subdirectories hold data for different types of studies. This could include different datasets under a given project. For example, behavioral piloting for a scan study should go in the behav directory, while the scanned data (including behavior) should go in the fmri directory.
+Ongoing studies should be backed up to Corral. From there, the lab's data manager will make archives to place on Ranch. These subdirectories hold data for different types of studies. This could include different datasets under a given project. For example, behavioral piloting for a scan study should go in the behav directory, while the scanned data (including behavior) should go in the fmri directory.
 
 ```bash
 /corral-repl/utexas/prestonlab/raw/behav
@@ -144,7 +148,7 @@ Ranch has a huge amount of storage, but is harder to use. To make backup up ther
 
 ## Psychology Department Server
 
-The psychology department server is useful for sharing things like stimulus sets, experiment code not on GitHub, etc. However, as a long-term data storage solution, it has disadvantages compared to the Corral/Ranch setup, which stores all data in a single place that's easier to track. Going forward, make sure that all experiment data, including behavior-only experiments, is on Corral.
+The psychology department server is useful for sharing things like stimulus sets, experiment code not on GitHub, etc. However, as a long-term data storage solution, it has disadvantages compared to the Corral/Ranch setup, which stores all data in a single place that's easier to track. Going forward, make sure that all experiment data, including behavior-only experiments, is on Corral or UTBox.
 
 ## UT Box
 
