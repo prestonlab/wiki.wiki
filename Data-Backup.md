@@ -52,7 +52,7 @@ The psychology department server is useful for sharing things like stimulus sets
 
 UT Box comes with unlimited storage, which can be accessed using a desktop app, the website, or through FTP. Using FTP requires initial setup: see [instructions](https://wikis.utexas.edu/display/utbox/UTBox+FAQ#UTBoxFAQ-CanIuploadverylargefilesviaafastermechanism?). 
 
-* You need to set up a password first, as FTP doesn't support single sign on. This can be done in your UT Box account through the web interface.
+* You need to set up a password first, as FTP doesn't support single sign on. This can be done in your UT Box account through the web interface. See Account Settings>Authentication.
 * Get a program that can run FTPS (not to be confused with FTP or SFTP). 
   * For transferring files from a desktop computer, you can use the free program FileZilla.
 
