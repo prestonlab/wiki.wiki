@@ -1,5 +1,3 @@
-* [Manuscripts](https://github.com/prestonlab/wiki/wiki/Manuscripts)
-
 * [Software](https://github.com/prestonlab/wiki/wiki/Software)
   * [MATLAB](https://github.com/prestonlab/wiki/wiki/MATLAB)
   * [Bash](https://github.com/prestonlab/wiki/wiki/Learning-Bash)
@@ -27,10 +25,11 @@
   * [Backing up data](https://github.com/prestonlab/wiki/wiki/Data-Backup)
   * [Lab server](https://github.com/prestonlab/wiki/wiki/Lab-Server)
 
-* Presentations
+* Publications
   * [Writing Tips](https://github.com/prestonlab/wiki/wiki/Writing-Tips)
   * [Color Selection](https://github.com/prestonlab/wiki/wiki/Color-Selection)
   * [Figures](https://github.com/prestonlab/wiki/wiki/Figures)
+  * [Manuscripts](https://github.com/prestonlab/wiki/wiki/Manuscripts)
 
 * Statistics and Analysis
 
