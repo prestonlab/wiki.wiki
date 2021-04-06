@@ -7,14 +7,14 @@
   * [*R](https://github.com/prestonlab/wiki/wiki/R)
   * [*Tensorflow](https://github.com/prestonlab/wiki/wiki/tensorflow)
 
-* [Online resources]
+* [Online resources](https://github.com/prestonlab/fat/wiki/TACC)
   * [TACC](https://github.com/prestonlab/fat/wiki/TACC)
   * [VPN](https://github.com/prestonlab/wiki/wiki/VPN)
   * [GitHub](https://github.com/prestonlab/fat/wiki/GitHub)
   * [Colab](https://github.com/prestonlab/wiki/wiki/Colab)
 
-* New RA 
-  * [FID and CITI Trainings](https://github.com/prestonlab/wiki/wiki/RAtrainings)
+* Administration(https://github.com/prestonlab/wiki/wiki/Administration)
+  * [RA Trainings](https://github.com/prestonlab/wiki/wiki/RAtrainings)
 
 * Running Experiments
   * [Developing fMRI scans](https://github.com/prestonlab/wiki/wiki/fMRI-Sequences)
