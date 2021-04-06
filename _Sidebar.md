@@ -14,6 +14,11 @@
   * [GitHub](https://github.com/prestonlab/wiki/wiki/GitHub)
   * [Colab](https://github.com/prestonlab/wiki/wiki/Colab)
 
+* Statistics and Analysis
+
+  * [*Basic Statistics](https://github.com/prestonlab/wiki/wiki/Basic-Statistics)
+  * [fMRI methods](https://github.com/prestonlab/wiki/wiki/fMRI-Methods)
+
 * [Administration](https://github.com/prestonlab/wiki/wiki/Administration)
   * [RA Trainings](https://github.com/prestonlab/wiki/wiki/RAtrainings)
 
@@ -26,11 +31,6 @@
   * [*Individual Studies](https://github.com/prestonlab/wiki/wiki/Studies)
   * [Eye Tracking](https://github.com/prestonlab/wiki/wiki/Eye-Tracking)
   * [Backing up data](https://github.com/prestonlab/wiki/wiki/Data-Backup)
-
-* Statistics and Analysis
-
-  * [*Basic Statistics](https://github.com/prestonlab/wiki/wiki/Basic-Statistics)
-  * [fMRI methods](https://github.com/prestonlab/wiki/wiki/fMRI-Methods)
 
 * Publications
   * [Writing Tips](https://github.com/prestonlab/wiki/wiki/Writing-Tips)
