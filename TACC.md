@@ -22,6 +22,8 @@ ls ~/data # same thing
 ls -l ~ # show all links in your home directory
 ```
 
+See also [backing up data](https://github.com/prestonlab/wiki/wiki/Data-Backup).
+
 # Software
 
 ## IRC Software
