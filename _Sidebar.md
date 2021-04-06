@@ -7,10 +7,10 @@
   * [*R](https://github.com/prestonlab/wiki/wiki/R)
   * [*Tensorflow](https://github.com/prestonlab/wiki/wiki/tensorflow)
 
-* [Online resources](https://github.com/prestonlab/fat/wiki/TACC)
-  * [TACC](https://github.com/prestonlab/fat/wiki/TACC)
+* [Online resources](https://github.com/prestonlab/wiki/wiki/TACC)
+  * [TACC](https://github.com/prestonlab/wiki/wiki/TACC)
   * [VPN](https://github.com/prestonlab/wiki/wiki/VPN)
-  * [GitHub](https://github.com/prestonlab/fat/wiki/GitHub)
+  * [GitHub](https://github.com/prestonlab/wiki/wiki/GitHub)
   * [Colab](https://github.com/prestonlab/wiki/wiki/Colab)
 
 * [Administration](https://github.com/prestonlab/wiki/wiki/Administration)
