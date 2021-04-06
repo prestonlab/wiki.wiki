@@ -25,13 +25,13 @@
   * [Backing up data](https://github.com/prestonlab/wiki/wiki/Data-Backup)
   * [Lab server](https://github.com/prestonlab/wiki/wiki/Lab-Server)
 
+* Statistics and Analysis
+
+  * [*Basic Statistics](https://github.com/prestonlab/wiki/wiki/Basic-Statistics)
+  * [fMRI methods](https://github.com/prestonlab/wiki/wiki/fMRI-Methods)
+
 * Publications
   * [Writing Tips](https://github.com/prestonlab/wiki/wiki/Writing-Tips)
   * [Color Selection](https://github.com/prestonlab/wiki/wiki/Color-Selection)
   * [Figures](https://github.com/prestonlab/wiki/wiki/Figures)
   * [Manuscripts](https://github.com/prestonlab/wiki/wiki/Manuscripts)
-
-* Statistics and Analysis
-
-  * [*Basic Statistics](https://github.com/prestonlab/wiki/wiki/Basic-Statistics)
-  * [fMRI methods](https://github.com/prestonlab/wiki/wiki/fMRI-Methods)
