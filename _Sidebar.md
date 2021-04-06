@@ -7,6 +7,7 @@
 
 * [Online resources](https://github.com/prestonlab/wiki/wiki/TACC)
   * [TACC](https://github.com/prestonlab/wiki/wiki/TACC)
+  * [Lab server](https://github.com/prestonlab/wiki/wiki/Lab-Server)
   * [VPN](https://github.com/prestonlab/wiki/wiki/VPN)
   * [GitHub](https://github.com/prestonlab/wiki/wiki/GitHub)
   * [Colab](https://github.com/prestonlab/wiki/wiki/Colab)
@@ -23,7 +24,6 @@
   * [*Individual Studies](https://github.com/prestonlab/wiki/wiki/Studies)
   * [Eye Tracking](https://github.com/prestonlab/wiki/wiki/Eye-Tracking)
   * [Backing up data](https://github.com/prestonlab/wiki/wiki/Data-Backup)
-  * [Lab server](https://github.com/prestonlab/wiki/wiki/Lab-Server)
 
 * Statistics and Analysis
 
