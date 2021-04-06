@@ -1,3 +1,5 @@
+* [Home](https://github.com/prestonlab/wiki/wiki)
+
 * [Software](https://github.com/prestonlab/wiki/wiki/Software)
   * [MATLAB](https://github.com/prestonlab/wiki/wiki/MATLAB)
   * [Bash](https://github.com/prestonlab/wiki/wiki/Learning-Bash)
