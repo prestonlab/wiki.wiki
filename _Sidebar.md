@@ -33,12 +33,3 @@
 
   * [*Basic Statistics](https://github.com/prestonlab/wiki/wiki/Basic-Statistics)
   * [fMRI methods](https://github.com/prestonlab/wiki/wiki/fMRI-Methods)
-
-* [TACC](https://github.com/prestonlab/wiki/wiki/TACC)
-  * [Lab TACC Policies](https://github.com/prestonlab/wiki/wiki/Lab-TACC-Policies)
-  * [Software on TACC](https://github.com/prestonlab/wiki/wiki/TACC-Software)
-  * [Python 2 to 3](https://github.com/prestonlab/wiki/wiki/Python3)
-  * [Lonestar 5 Update](https://github.com/prestonlab/wiki/wiki/LS5-Update)
-  * [Learning your way around TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup)
-  * [Installing lab software](https://github.com/prestonlab/fat/wiki/Installation)
-  * [Submitting jobs to the cluster](https://github.com/prestonlab/fat/wiki/Running-Scripts)
