@@ -5,7 +5,7 @@
   * [*R](https://github.com/prestonlab/wiki/wiki/R)
   * [*Tensorflow](https://github.com/prestonlab/wiki/wiki/tensorflow)
 
-* [Online resources](https://github.com/prestonlab/wiki/wiki/TACC)
+* [Online resources](https://github.com/prestonlab/wiki/wiki/Online-Resources)
   * [TACC](https://github.com/prestonlab/wiki/wiki/TACC)
   * [Lab server](https://github.com/prestonlab/wiki/wiki/Lab-Server)
   * [VPN](https://github.com/prestonlab/wiki/wiki/VPN)
