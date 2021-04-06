@@ -1,8 +1,6 @@
-# Information pages
+# Introduction
 
-* [Lab TACC Policies](https://github.com/prestonlab/wiki/wiki/Lab-TACC-Policies)
-* [Filesystems on TACC](https://github.com/prestonlab/wiki/wiki/Filesystems-on-TACC)
-* [Getting started on TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup)
+Before starting work on TACC, read through the [Lab TACC Policies](https://github.com/prestonlab/wiki/wiki/Lab-TACC-Policies). Also see [Getting started on TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup) for some tips on getting up to speed once you have access.
 
 # Lonestar 5
 
