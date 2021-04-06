@@ -2,6 +2,7 @@
 
 * [Lab TACC Policies](https://github.com/prestonlab/wiki/wiki/Lab-TACC-Policies)
 * [Filesystems on TACC](https://github.com/prestonlab/wiki/wiki/Filesystems-on-TACC)
+* [Getting started on TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup)
 
 # Lonestar 5
 
