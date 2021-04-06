@@ -18,7 +18,7 @@
 * Running Experiments
   * [Developing fMRI scans](https://github.com/prestonlab/wiki/wiki/fMRI-Sequences)
   * [*Recruitment](https://github.com/prestonlab/wiki/wiki/Recruitment)
-  * [*Participant Payment](https://github.com/prestonlab/wiki/wiki/Participant-Payment)
+  * [Participant Payment](https://github.com/prestonlab/wiki/wiki/Participant-Payment)
   * [*Scheduling](https://github.com/prestonlab/wiki/wiki/Scheduling)
   * [*Sona](https://github.com/prestonlab/wiki/wiki/Sona)
   * [*Individual Studies](https://github.com/prestonlab/wiki/wiki/Studies)
