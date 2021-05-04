@@ -4,6 +4,8 @@ Before starting work on TACC, read through the [Lab TACC Policies](https://githu
 
 # Basic set up on Stampede 2
 
+Note: unlike Lonestar 5, the Stampede 2 compute nodes cannot access Corral. To work with data stored on Corral using jobs on Stampede, you will have to make a copy on WORK or on SCRATCH. You can access Corral from the Stampede login nodes, just not from the compute nodes.
+
 Set up a basic environment
 * If you have made any changes to the `$HOME/.bashrc` file, comment them out for now.
 * Run `module use /work/IRC/ls5/opt/modules` to load BIC software
