@@ -14,8 +14,8 @@ The following commands can be either run at the terminal after you ssh into Stam
 
 If you have made any changes to the `$HOME/.bashrc` file, and are running into problems that you need to diagnose, you can get a clean configuration by moving your existing file (e.g., `mv .bashrc dot_bashrc_backup`), logging out, and then logging back in.
 
-* `module use /work/IRC/ls5/opt/modules` - load BIC software
-* `module use /work/IRC/ls5/opt/local/modules` - load the lab's software
+* `module use /work/IRC/ls5/opt/modules` - make BIC software modules accessible
+* `module use /work/IRC/ls5/opt/local/modules` - make the lab's software modules accessible
 * `module unload python2` - unload the old system python
 * `module load python3/3.7.0` - load a currently supported version of python
 * Optional: `unset PYTHONPATH` - this will avoid using any old python packages installed at the system level
