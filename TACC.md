@@ -23,7 +23,7 @@ Testing running a job
 * `launch 'echo "hello world"' -N 1 -n 1 -p development -r 00:05:00`
   * runs one command that prints "hello world" to output
   * will create a file starting with "launch.o" in your current directory with the output from the job
-* export BATCHDIR="mybatchdir"; `slaunch 'echo "{}"' 1:2:3 -N 1 -n 3 -p development -r 00:05:00`
+* `export BATCHDIR="mybatchdir"; slaunch 'echo "{}"' 1:2:3 -N 1 -n 3 -p development -r 00:05:00`
   * runs three commands in parallel on one node
   * the BATCHDIR variable determines where job output will be saved
 
