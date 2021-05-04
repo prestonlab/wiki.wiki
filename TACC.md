@@ -23,6 +23,7 @@ If you have made any changes to the `$HOME/.bashrc` file, and are running into p
 
 Recommended: set up a python environment
 * `python3 -m venv myenv` - create a new virtual environment in the myenv directory
+  * this command creates a directory containing a python environment. You can place it anywhere you want; usually WORK is a good place, as you can then access the same environment from either Lonestar or Stampede
 * `. myenv/bin/activate` - activate the environment so packages will be installed there
 * `pip install -U pip` - upgrade pip
 * `pip install ezlaunch` - installs the launch program and other utilities for launching jobs
