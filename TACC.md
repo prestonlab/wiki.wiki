@@ -19,6 +19,14 @@ Recommended: set up a python environment
 * `pip install -U pip` - upgrade pip
 * `pip install ezlaunch` - installs the launch program and other utilities for launching jobs
 
+Testing running a job
+* `launch 'echo "hello world"' -N 1 -n 1 -p development -r 00:05:00`
+  * runs one command that prints "hello world" to output
+  * will create a file starting with "launch.o" in your current directory with the output from the job
+* export BATCHDIR="mybatchdir"; `slaunch 'echo "{}"' 1:2:3 -N 1 -n 3 -p development -r 00:05:00`
+  * runs three commands in parallel on one node
+  * the BATCHDIR variable determines where job output will be saved
+
 # Lonestar 5
 
 All Lonestar 5 nodes run SuSE 11 and are managed with batch services through native Slurm 15.08. [Slurm](https://slurm.schedmd.com/overview.html) is an open source, fault-tolerant, and highly scalable cluster management and job scheduling system for large and small Linux clusters.
