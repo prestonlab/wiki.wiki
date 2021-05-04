@@ -31,6 +31,8 @@ Python virtual environments are a good way to isolate different projects. You ca
 * `pip install ezlaunch` - installs the launch program and other utilities for launching jobs
 * Use pip to install any other python packages you need
 
+Once the environment is set up, when logging into Stampede again, you only have to run the activate commands (e.g., `. myenv/bin/activate`) to set up your python environment again with all your installed packages. You can put the activate command in your `.bashrc` file to run it automatically when  you log in.
+
 Testing running a job
 * `launch 'echo "hello world"' -N 1 -n 1 -p development -r 00:05:00`
   * runs one command that prints "hello world" to output
