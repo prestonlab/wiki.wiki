@@ -6,14 +6,20 @@ Before starting work on TACC, read through the [Lab TACC Policies](https://githu
 
 Note: unlike Lonestar 5, the Stampede 2 compute nodes cannot access Corral. To work with data stored on Corral using jobs on Stampede, you will have to make a copy on WORK or on SCRATCH. You can access Corral from the Stampede login nodes, just not from the compute nodes.
 
-Set up a basic environment
-* If you have made any changes to the `$HOME/.bashrc` file, comment them out for now.
-* Run `module use /work/IRC/ls5/opt/modules` to load BIC software
-* Run `module use /work/IRC/ls5/opt/local/modules` to load the lab's software
-* Run `module unload python2` - unload the old system python
-* Run `module load python3/3.7.0` - load a currently supported version of python
+See the [User Guide](https://portal.tacc.utexas.edu/user-guides/stampede2) for general information about Stampede 2.
+
+## Set up a basic environment
+
+The following commands can be either run at the terminal after you ssh into Stampede, or placed in your `$HOME/.bashrc` file (you can edit it using a program like nano) so the commands will run automatically every time you ssh into Stampede.
+
+If you have made any changes to the `$HOME/.bashrc` file, and are running into problems that you need to diagnose, you can get a clean configuration by moving your existing file (e.g., `mv .bashrc dot_bashrc_backup`), logging out, and then logging back in.
+
+* `module use /work/IRC/ls5/opt/modules` - load BIC software
+* `module use /work/IRC/ls5/opt/local/modules` - load the lab's software
+* `module unload python2` - unload the old system python
+* `module load python3/3.7.0` - load a currently supported version of python
 * Optional: `unset PYTHONPATH` - this will avoid using any old python packages installed at the system level
-* Run `module load launcher/3.7` - load the launcher program
+* `module load launcher/3.7` - load the launcher program
 
 Recommended: set up a python environment
 * `python3 -m venv myenv` - create a new virtual environment in the myenv directory
