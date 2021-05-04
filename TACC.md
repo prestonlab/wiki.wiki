@@ -23,7 +23,7 @@ If you have made any changes to the `$HOME/.bashrc` file, and are running into p
 
 ## Recommended: setting up a python environment
 
-Python virtual environments are a good way to isolate different projects. You can create a virtual environment for each project, so it only has the packages you need. Each environment will be mostly isolated from changes to software installed on TACC, so this method is usually more reliable than trying to use globally installed python packages. It also helps avoid version conflicts between different python packages.
+Python virtual environments are a good way to isolate different projects. You can create a virtual environment for each project, so it only has the packages you need. Each environment will be mostly isolated from changes to software installed on TACC, so this method is usually more reliable than trying to use globally installed python packages. It also helps avoid version conflicts between different python packages. You can even share environments with collaborators on a project so everyone is using the same python environment.
 * `python3 -m venv myenv` - create a new virtual environment in the myenv directory
   * this command creates a directory containing a python environment. You can place it anywhere you want; usually WORK is a good place, as you can then access the same environment from either Lonestar or Stampede
 * `. myenv/bin/activate` - activate the environment so packages will be installed there
