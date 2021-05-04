@@ -8,7 +8,7 @@ Note: unlike Lonestar 5, the Stampede 2 compute nodes cannot access Corral. To w
 
 See the [User Guide](https://portal.tacc.utexas.edu/user-guides/stampede2) for general information about Stampede 2.
 
-## Set up a basic environment
+## Setting up a basic environment
 
 The following commands can be either run at the terminal after you ssh into Stampede, or placed in your `$HOME/.bashrc` file (you can edit it using a program like nano) so the commands will run automatically every time you ssh into Stampede.
 
@@ -21,12 +21,15 @@ If you have made any changes to the `$HOME/.bashrc` file, and are running into p
 * Optional: `unset PYTHONPATH` - this will avoid using any old python packages installed at the system level
 * `module load launcher/3.7` - load the launcher program
 
-Recommended: set up a python environment
+## Recommended: setting up a python environment
+
+Python virtual environments are a good way to isolate different projects. You can create a virtual environment for each project, so it only has the packages you need. Each environment will be mostly isolated from changes to software installed on TACC, so this method is usually more reliable than trying to use globally installed python packages. It also helps avoid version conflicts between different python packages.
 * `python3 -m venv myenv` - create a new virtual environment in the myenv directory
   * this command creates a directory containing a python environment. You can place it anywhere you want; usually WORK is a good place, as you can then access the same environment from either Lonestar or Stampede
 * `. myenv/bin/activate` - activate the environment so packages will be installed there
 * `pip install -U pip` - upgrade pip
 * `pip install ezlaunch` - installs the launch program and other utilities for launching jobs
+* Use pip to install any other python packages you need
 
 Testing running a job
 * `launch 'echo "hello world"' -N 1 -n 1 -p development -r 00:05:00`
