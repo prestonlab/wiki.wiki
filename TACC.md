@@ -15,6 +15,7 @@ Set up a basic environment
 
 Recommended: set up a python environment
 * `python3 -m venv myenv` - create a new virtual environment in the myenv directory
+* `. myenv/bin/activate` - activate the environment so packages will be installed there
 * `pip install -U pip` - upgrade pip
 * `pip install ezlaunch` - installs the launch program and other utilities for launching jobs
 
