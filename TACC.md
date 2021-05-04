@@ -2,6 +2,22 @@
 
 Before starting work on TACC, read through the [Lab TACC Policies](https://github.com/prestonlab/wiki/wiki/Lab-TACC-Policies). Also see [Getting started on TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup) for some tips on getting up to speed once you have access.
 
+# Basic set up on Stampede 2
+
+Set up a basic environment
+* If you have made any changes to the `$HOME/.bashrc` file, comment them out for now.
+* Run `module use /work/IRC/ls5/opt/modules` to load BIC software
+* Run `module use /work/IRC/ls5/opt/local/modules` to load the lab's software
+* Run `module unload python2` - unload the old system python
+* Run `module load python3/3.7.0` - load a currently supported version of python
+* Optional: `unset PYTHONPATH` - this will avoid using any old python packages installed at the system level
+* Run `module load launcher/3.7` - load the launcher program
+
+Recommended: set up a python environment
+* `python3 -m venv myenv` - create a new virtual environment in the myenv directory
+* `pip install -U pip` - upgrade pip
+* `pip install ezlaunch` - installs the launch program and other utilities for launching jobs
+
 # Lonestar 5
 
 All Lonestar 5 nodes run SuSE 11 and are managed with batch services through native Slurm 15.08. [Slurm](https://slurm.schedmd.com/overview.html) is an open source, fault-tolerant, and highly scalable cluster management and job scheduling system for large and small Linux clusters.
