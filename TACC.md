@@ -21,6 +21,8 @@ If you have made any changes to the `$HOME/.bashrc` file, and are running into p
 * Optional: `unset PYTHONPATH` - this will avoid using any old python packages installed at the system level
 * `module load launcher/3.7` - load the launcher program
 
+You will likely need other modules loaded also, such as fsl, freesurfer, ants, or afni. Run e.g., `module spider fsl` to see all versions of fsl that can be loaded. It's a good idea to always specify the version to load explictly; for example, `module load fsl/6.0.4`. Like other commands, you can add any module load commands you need to your `.bashrc` file to run them every time you log in.
+
 ## Recommended: setting up a python environment
 
 Python virtual environments are a good way to isolate different projects. You can create a virtual environment for each project, so it only has the packages you need. Each environment will be mostly isolated from changes to software installed on TACC, so this method is usually more reliable than trying to use globally installed python packages. It also helps avoid version conflicts between different python packages. You can even share environments with collaborators on a project so everyone is using the same python environment.
