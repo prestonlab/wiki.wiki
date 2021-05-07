@@ -43,6 +43,39 @@ Once the environment is set up, when logging into Stampede again, you only have 
   * runs three commands in parallel on one node
   * the BATCHDIR variable determines where job output will be saved
 
+## Copying data to and from work/scratch
+
+Stampede compute nodes cannot access Corral, so to work with data from Corral you will have to first copy your data to work or scratch. If working on scratch, you will then have to copy your results to Corral or work to save them for long term. The rsync program can make this easier by allowing you to copy just the files you need. Here's an example script:
+
+```bash
+#!/bin/bash
+#
+# Pull Tesser RSA results for local analysis.
+
+if [[ $# -lt 2 ]]; then
+    echo "Usage: pull_tesser_rsa.sh src dest [rsync flags]"
+    exit 1
+fi
+
+src=$1
+dest=$2
+shift 2
+
+rsync -azvu "$src" "$dest" \
+    --include="batch/" \
+    --include="batch/rsa/" \
+    --include="batch/rsa/*/" \
+    --include="batch/rsa/*/*/" \
+    --include="batch/prsa/" \
+    --include="batch/prsa/*/" \
+    --include="batch/prsa/*/*/" \
+    --include="*.npz" \
+    --include="*.csv" \
+    --exclude="*" "$@"
+```
+
+For example, if this script were on your path you could run `pull_tesser_rsa.sh $WORK/tesser/ $SCRATCH/tesser --dry-run` to see what files would be sent, and then remove the --dry-run flag to actually send the files. The `-azvu` flags indicate that you will only send files if they from the source to the destination if they don't exist at the destination, or if the source files have been modified more recently.
+
 # Lonestar 5
 
 All Lonestar 5 nodes run SuSE 11 and are managed with batch services through native Slurm 15.08. [Slurm](https://slurm.schedmd.com/overview.html) is an open source, fault-tolerant, and highly scalable cluster management and job scheduling system for large and small Linux clusters.
