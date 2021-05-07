@@ -66,13 +66,12 @@ rsync -azvu "$src" "$dest" \
     --include="batch/rsa/" \
     --include="batch/rsa/*/" \
     --include="batch/rsa/*/*/" \
-    --include="batch/prsa/" \
-    --include="batch/prsa/*/" \
-    --include="batch/prsa/*/*/" \
     --include="*.npz" \
     --include="*.csv" \
     --exclude="*" "$@"
 ```
+
+The `--include` flags explicitly specify which paths (relative to the main source and destination directories) should be included, followed by which file extensions should be included. Then the `--exclude="*"` flag excludes any files that haven't previously been explicitly included. The `\` characters make it so the code can be split over multiple lines (technically, the backslash "escapes" the following newline character so that Bash doesn't interpret it).
 
 For example, if this script were on your path you could run `pull_tesser_rsa.sh $WORK/tesser/ $SCRATCH/tesser --dry-run` to see what files would be sent, and then remove the --dry-run flag to actually send the files. The `-azvu` flags indicate that you will only send files if they from the source to the destination if they don't exist at the destination, or if the source files have been modified more recently.
 
