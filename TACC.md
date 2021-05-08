@@ -71,9 +71,9 @@ rsync -azvu "$src" "$dest" \
     --exclude="*" "$@"
 ```
 
-The `--include` flags explicitly specify which paths (relative to the main source and destination directories) should be included, followed by which file extensions should be included. Then the `--exclude="*"` flag excludes any files that haven't previously been explicitly included. The `\` characters make it so the code can be split over multiple lines (technically, the backslash "escapes" the following newline character so that Bash doesn't interpret it).
+The `--include` flags explicitly specify which paths (relative to the main source and destination directories) should be included, and which file patterns should be included. To include a nested directory, you also have to include each of its parent directories. The `*` is a wildcard character that matches any string; for example, `batch/rsa/*/` will match any directory under `batch/rsa`, and `*.csv` will match any CSV file. At the end, the `--exclude="*"` flag excludes any files that haven't previously been explicitly included. The `\` characters make it so the code can be split over multiple lines (technically, the backslash "escapes" the following newline character so that Bash doesn't interpret it).
 
-For example, if this script were on your path you could run `pull_tesser_rsa.sh $WORK/tesser/ $SCRATCH/tesser --dry-run` to see what files would be sent, and then remove the --dry-run flag to actually send the files. The `-azvu` flags indicate that you will only send files if they from the source to the destination if they don't exist at the destination, or if the source files have been modified more recently.
+For example, if this script were on your path you could run `pull_tesser_rsa.sh $WORK/tesser/ $SCRATCH/tesser --dry-run` to see what files would be sent, and then remove the `--dry-run` flag to actually send the files. The `-azvu` flags indicate that you will only send files if they from the source to the destination if they don't exist at the destination, or if the source files have been modified more recently.
 
 # Lonestar 5
 
