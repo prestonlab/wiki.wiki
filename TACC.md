@@ -2,7 +2,9 @@
 
 Before starting work on TACC, read through the [Lab TACC Policies](https://github.com/prestonlab/wiki/wiki/Lab-TACC-Policies). Also see [Getting started on TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup) for some tips on getting up to speed once you have access.
 
-# Basic set up on Stampede 2
+# Basic set up on Stampede 2/Frontera
+
+These directions haven't been tested on Frontera yet, but will likely work there too.
 
 Note: unlike Lonestar 5, the Stampede 2 compute nodes cannot access Corral. To work with data stored on Corral using jobs on Stampede, you will have to make a copy on WORK or on SCRATCH. You can access Corral from the Stampede login nodes, just not from the compute nodes.
 
