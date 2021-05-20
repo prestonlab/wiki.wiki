@@ -79,7 +79,7 @@ Host frontera
      User mortonne
 ```
 
-Now you can transfer files with much shorter commands. For example, to copy a directory to Corral:
+Now you can transfer files with much shorter commands. For example, to copy a directory from your local machine to Corral:
 
 ```bash
 scp -r mydir frontera:data
