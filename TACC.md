@@ -61,6 +61,30 @@ Python virtual environments are a good way to isolate different projects. You ca
 
 Once the environment is set up, when logging into Stampede again, you only have to run the activate command (e.g., `. myenv/bin/activate`) to set up your python environment again with all your installed packages. You can put the activate command in your `.bashrc` file to run it automatically when  you log in.
 
+## Optional: set up symlinks and ssh config
+
+There are a lot of filesystems available on TACC, so it can help to have links to simplify accessing them. You can create links using the `ln -s` command. For example:
+
+```bash
+ln -s $STOCKYARD2 ~/work  # a link to your main work directory in ~/work
+ln -s /corral-repl/utexas/prestonlab/ ~/data
+ln -s $SCRATCH ~/scratch
+```
+
+On your local machine, you can also save connection settings to make ssh and file transfers easier. Edit your `~/.ssh/config` file to add something like:
+
+```bash
+Host frontera
+     Hostname frontera.tacc.utexas.edu
+     User mortonne
+```
+
+Now you can transfer files with much shorter commands. For example, to copy a directory to Corral:
+
+```bash
+scp -r mydir frontera:data
+```
+
 ## Running a test job
 * `launch 'echo "hello world"' -N 1 -n 1 -p development -r 00:05:00`
   * runs one command that prints "hello world" to output
