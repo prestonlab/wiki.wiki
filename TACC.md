@@ -35,6 +35,19 @@ umask 002
 
 The first number is the user (yourself), second is all users in your group (the lab), and third is others. Note that this is a "mask", so 0 means no restriction on permissions. 7 means complete restrictions, i.e., no read, write or execute permissions for those users. If you set `umask 002`, then people in the lab will be able to move or delete your files; collaborators not in the lab will be able to read them but not modify or delete them.
 
+## Recommended: setting up passwordless GitHub access
+
+On the cluster, run this to get the ssh key for your account:
+```bash
+cat ~/.ssh/authorized_keys
+```
+
+On GitHub, go to your account settings, then "SSH and GPG keys". Click "New SSH key", then copy and paste your ssh key from the cluster. Now you should be able to clone projects from GitHub without having to enter a username and password. For example:
+
+```bash
+git clone git@github.com:prestonlab/tesser.git
+```
+
 ## Recommended: setting up a python environment
 
 Python virtual environments are a good way to isolate different projects. You can create a virtual environment for each project, so it only has the packages you need. Each environment will be mostly isolated from changes to software installed on TACC, so this method is usually more reliable than trying to use globally installed python packages. It also helps avoid version conflicts between different python packages. You can even share environments with collaborators on a project so everyone is using the same python environment.
