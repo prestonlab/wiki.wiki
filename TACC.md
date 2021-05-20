@@ -25,6 +25,14 @@ If you have made any changes to the `$HOME/.bashrc` file, and are running into p
 
 You will likely need other modules loaded also, such as fsl, freesurfer, ants, or afni. Run e.g., `module spider fsl` to see all versions of fsl that can be loaded. It's a good idea to always specify the version to load explictly; for example, `module load fsl/6.0.4`. Like other commands, you can add any module load commands you need to your `.bashrc` file to run them every time you log in.
 
+It's also a good idea to set your `umask`. The `umask` defines the default permissions that new files you create will have. One reasonable way to set this is so you and your group (i.e., other people in the lab) will have read/write/execute permissions, while others will have read-only access. Add this line to set up those permissions:
+
+```bash
+umask 002
+```
+
+The first number is the user (yourself), second is all users in your group (the lab), and third is others. Note that this is a "mask", so 0 means no restriction on permissions. 7 means complete restrictions, i.e., no read, write or execute permissions for those users. If you set `umask 002`, then people in the lab will be able to move or delete your files; collaborators not in the lab will be able to read them but not modify or delete them.
+
 ## Recommended: setting up a python environment
 
 Python virtual environments are a good way to isolate different projects. You can create a virtual environment for each project, so it only has the packages you need. Each environment will be mostly isolated from changes to software installed on TACC, so this method is usually more reliable than trying to use globally installed python packages. It also helps avoid version conflicts between different python packages. You can even share environments with collaborators on a project so everyone is using the same python environment.
