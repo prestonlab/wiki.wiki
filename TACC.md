@@ -33,6 +33,32 @@ umask 002
 
 The first number is the user (yourself), second is all users in your group (the lab), and third is others. Note that this is a "mask", so 0 means no restriction on permissions. 7 means complete restrictions, i.e., no read, write or execute permissions for those users. If you set `umask 002`, then people in the lab will be able to move or delete your files; collaborators not in the lab will be able to read them but not modify or delete them.
 
+### Running fsleyes
+
+You can run graphical applications on TACC, but it requires some configuration. First, when opening an ssh connection, you must enable X11 (this a graphics program that can be used to run graphical applications over a remote connection). You can add these lines to your `~/.ssh/config` file to enable it for all connections:
+
+```bash
+Host *
+     ForwardX11 yes
+     ForwardX11Trusted yes
+```
+
+On macOS, you'll need to install XQuartz to run X11. To run fsleyes, you must run (on your local machine)
+
+```bash
+defaults write org.xquartz.X11 enable_iglx -bool true
+```
+
+to enable OpenGL. Restart XQuartz to apply your changes. Finally, on TACC (tested on Frontera) run:
+
+```bash
+module load fsl/6.0.4
+module load swr
+swr fsleyes &
+```
+
+to launch fsleyes. You will see warnings, but it should open a window with fsleyes.
+
 ## Recommended: setting up passwordless GitHub access
 
 On the cluster, run this to get the ssh key for your account:
