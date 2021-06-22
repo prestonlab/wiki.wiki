@@ -35,7 +35,7 @@ The first number is the user (yourself), second is all users in your group (the 
 
 ### Running fsleyes
 
-You can run graphical applications on TACC, but it requires some configuration. First, when opening an ssh connection, you must enable X11 (this a graphics program that can be used to run graphical applications over a remote connection). You can add these lines to your `~/.ssh/config` file to enable it for all connections:
+You can run graphical applications on TACC, but it requires some configuration. First, you must install X11 on your computer (on macs, you can install XQuartz). XQuartz needs to be open before you start your ssh session. Then, when opening an ssh connection, you must enable X11 (this a graphics program that can be used to run graphical applications over a remote connection). You can add these lines to your `~/.ssh/config` file to enable it for all connections:
 
 ```bash
 Host *
@@ -43,13 +43,13 @@ Host *
      ForwardX11Trusted yes
 ```
 
-On macOS, you'll need to install XQuartz to run X11. To run fsleyes, you must run (on your local machine)
+To run fsleyes, you must run (on your local machine)
 
 ```bash
 defaults write org.xquartz.X11 enable_iglx -bool true
 ```
 
-to enable OpenGL. Restart XQuartz to apply your changes. Finally, on TACC (tested on Frontera) run:
+to enable OpenGL. Restart XQuartz to apply your changes. Finally, ssh onto TACC (tested on Frontera), open an idev session (just type `idev` to get 30 minutes on a development queue node), and run:
 
 ```bash
 module load fsl/6.0.4
