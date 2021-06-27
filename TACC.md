@@ -57,7 +57,7 @@ module load swr
 swr fsleyes &
 ```
 
-to launch fsleyes. You will see warnings, but it should open a window with fsleyes.
+to launch fsleyes. You will see warnings, but it should open a window with fsleyes. If that doesn't work (a fsleyes window never opens), it seems to sometimes help if you use the Terminal in XQuartz (in the drop-down menus, Applications>Terminal) instead of the main macOS Terminal program.
 
 ## Recommended: setting up passwordless GitHub access
 
