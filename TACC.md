@@ -8,6 +8,8 @@ Note: unlike Lonestar 5, the Stampede 2 and Frontera compute nodes cannot access
 
 See the [Stampede 2 User Guide](https://portal.tacc.utexas.edu/user-guides/stampede2) or the [Frontera User Guide](https://frontera-portal.tacc.utexas.edu/user-guide/) for general information.
 
+> Note: On Frontera, there is a separate `small` queue for jobs using only 1 or 2 nodes. When running launch or ezlaunch, use the `-p small` flag to select the `small` queue.
+
 ## Setting up a basic environment
 
 The following commands can be either run at the terminal after you ssh into Stampede, or placed in your `$HOME/.bashrc` file (you can edit it using a program like nano) so the commands will run automatically every time you ssh into Stampede.
