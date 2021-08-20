@@ -83,6 +83,7 @@ Python virtual environments are a good way to isolate different projects. You ca
 * `pip install ezlaunch` - installs the launch program and other utilities for launching jobs
 * `pip install mindstorm` - installs some tools for RSA and plotting. Also installs `lsvol`, which shows a quick view of all `.nii.gz` files in a directory with their size and resolution
 * Use pip to install any other python packages you need
+* See (PyMVPA)[https://github.com/prestonlab/wiki/wiki/Installing-PyMVPA] for instructions on installing PyMVPA
 
 Once the environment is set up, when logging into Stampede again, you only have to run the activate command (e.g., `. myenv/bin/activate`) to set up your python environment again with all your installed packages. You can put the activate command in your `.bashrc` file to run it automatically when  you log in.
 
