@@ -11,10 +11,7 @@ python3 -m venv my_env_dir
 When you activate the environment, the command prompt should change to show the environment name in parentheses. Once you have activated a Python 3 environment, install PyMVPA dependencies:
 
 ```bash
-pip install numpy
-pip install scipy
-pip install nibabel
-pip install scikit-learn
+pip install numpy scipy nibabel scikit-learn
 ```
 
 Finally, install PyMVPA:
