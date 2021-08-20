@@ -6,6 +6,7 @@ To install on TACC (tested on Frontera), first create a virtual environment for 
 module load python3
 python3 -m venv my_env_dir
 . my_env_dir/bin/activate
+pip install -U pip
 ```
 
 When you activate the environment, the command prompt should change to show the environment name in parentheses. Once you have activated a Python 3 environment, install PyMVPA dependencies:
