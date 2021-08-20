@@ -2,6 +2,7 @@
 
 Before starting work on TACC, read through the [Lab TACC Policies](https://github.com/prestonlab/wiki/wiki/Lab-TACC-Policies). Also see [Getting started on TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup) for some tips on getting up to speed once you have access.
 
+
 # Basic set up on Stampede 2/Frontera
 
 Note: unlike Lonestar 5, the Stampede 2 and Frontera compute nodes cannot access Corral. To work with data stored on Corral using jobs on Stampede, you will have to make a copy on WORK or on SCRATCH. You can access Corral from the Stampede login nodes, just not from the compute nodes.
@@ -9,6 +10,7 @@ Note: unlike Lonestar 5, the Stampede 2 and Frontera compute nodes cannot access
 See the [Stampede 2 User Guide](https://portal.tacc.utexas.edu/user-guides/stampede2) or the [Frontera User Guide](https://frontera-portal.tacc.utexas.edu/user-guide/) for general information.
 
 > Note: On Frontera, there is a separate `small` queue for jobs using only 1 or 2 nodes. When running launch or ezlaunch, use the `-p small` flag to select the `small` queue.
+
 
 ## Setting up a basic environment
 
@@ -24,6 +26,7 @@ The following commands can be either run at the terminal after you ssh into Stam
 
 You will likely need other modules loaded also, such as fsl, freesurfer, ants, or afni. Run e.g., `module spider fsl` to see all versions of fsl that can be loaded. It's a good idea to always specify the version to load explictly; for example, `module load fsl/6.0.4`. Like other commands, you can add any module load commands you need to your `.bashrc` file to run them every time you log in.
 
+
 ### Default file permissions
 
 It's also a good idea to set your `umask`. The `umask` defines the default permissions that new files you create will have. One reasonable way to set this is so you and your group (i.e., other people in the lab) will have read/write/execute permissions, while others will have read-only access. Add this line to set up those permissions:
@@ -33,6 +36,7 @@ umask 002
 ```
 
 The first number is the user (yourself), second is all users in your group (the lab), and third is others. Note that this is a "mask", so 0 means no restriction on permissions. 7 means complete restrictions, i.e., no read, write or execute permissions for those users. If you set `umask 002`, then people in the lab will be able to move or delete your files; collaborators not in the lab will be able to read them but not modify or delete them.
+
 
 ### Running fsleyes
 
@@ -60,18 +64,6 @@ swr fsleyes &
 
 to launch fsleyes. You will see warnings, but it should open a window with fsleyes. If that doesn't work (a fsleyes window never opens), it seems to sometimes help if you use the Terminal in XQuartz (in the drop-down menus, Applications>Terminal) instead of the main macOS Terminal program.
 
-## Recommended: setting up passwordless GitHub access
-
-On the cluster, run this to get the ssh key for your account:
-```bash
-cat ~/.ssh/authorized_keys
-```
-
-On GitHub, go to your account settings, then "SSH and GPG keys". Click "New SSH key", then copy and paste your ssh key from the cluster. Now you should be able to clone projects from GitHub without having to enter a username and password. For example:
-
-```bash
-git clone git@github.com:prestonlab/tesser.git
-```
 
 ## Recommended: setting up a python environment
 
@@ -86,6 +78,21 @@ Python virtual environments are a good way to isolate different projects. You ca
 * See (PyMVPA)[https://github.com/prestonlab/wiki/wiki/Installing-PyMVPA] for instructions on installing PyMVPA
 
 Once the environment is set up, when logging into Stampede again, you only have to run the activate command (e.g., `. myenv/bin/activate`) to set up your python environment again with all your installed packages. You can put the activate command in your `.bashrc` file to run it automatically when  you log in.
+
+
+## Recommended: setting up passwordless GitHub access
+
+On the cluster, run this to get the ssh key for your account:
+```bash
+cat ~/.ssh/authorized_keys
+```
+
+On GitHub, go to your account settings, then "SSH and GPG keys". Click "New SSH key", then copy and paste your ssh key from the cluster. Now you should be able to clone projects from GitHub without having to enter a username and password. For example:
+
+```bash
+git clone git@github.com:prestonlab/tesser.git
+```
+
 
 ## Optional: set up symlinks and ssh config
 
@@ -111,6 +118,7 @@ Now you can transfer files with much shorter commands. For example, to copy a di
 scp -r mydir frontera:data
 ```
 
+
 ## Running a test job
 * `launch 'echo "hello world"' -N 1 -n 1 -p development -r 00:05:00`
   * runs one command that prints "hello world" to output
@@ -118,6 +126,7 @@ scp -r mydir frontera:data
 * `export BATCHDIR="mybatchdir"; slaunch 'echo "{}"' 1:2:3 -N 1 -n 3 -p development -r 00:05:00`
   * runs three commands in parallel on one node
   * the BATCHDIR variable determines where job output will be saved
+
 
 ## Copying data to and from work/scratch
 
@@ -151,6 +160,7 @@ The `--include` flags explicitly specify which paths (relative to the main sourc
 
 For example, if this script were on your path you could run `pull_tesser_rsa.sh $WORK/tesser/ $SCRATCH/tesser --dry-run` to see what files would be sent, and then remove the `--dry-run` flag to actually send the files. The `-azvu` flags indicate that you will only send files if they from the source to the destination if they don't exist at the destination, or if the source files have been modified more recently.
 
+
 # Lonestar 5
 
 All Lonestar 5 nodes run SuSE 11 and are managed with batch services through native Slurm 15.08. [Slurm](https://slurm.schedmd.com/overview.html) is an open source, fault-tolerant, and highly scalable cluster management and job scheduling system for large and small Linux clusters.
@@ -171,7 +181,9 @@ ls -l ~ # show all links in your home directory
 
 See also [backing up data](https://github.com/prestonlab/wiki/wiki/Data-Backup).
 
+
 # Software
+
 
 ## IRC Software
 
@@ -186,6 +198,7 @@ To see available modules that you can load:
 ```bash
 module avail
 ```
+
 
 ## Lab Software
 
