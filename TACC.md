@@ -1,9 +1,28 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Introduction](#introduction)
+- [Setting up your account on a TACC cluster](#setting-up-your-account-on-a-tacc-cluster)
+  - [Setting up a basic environment](#setting-up-a-basic-environment)
+    - [Python environment](#python-environment)
+    - [Default file permissions](#default-file-permissions)
+    - [Running fsleyes](#running-fsleyes)
+  - [Other set up tips](#other-set-up-tips)
+    - [Setting up passwordless GitHub access](#setting-up-passwordless-github-access)
+    - [Seting up symlinks and ssh config](#seting-up-symlinks-and-ssh-config)
+- [Working on TACC](#working-on-tacc)
+  - [Running jobs](#running-jobs)
+  - [Copying data to and from work/scratch](#copying-data-to-and-from-workscratch)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Introduction
 
 Before starting work on TACC, read through the [Lab TACC Policies](https://github.com/prestonlab/wiki/wiki/Lab-TACC-Policies). Also see [Getting started on TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup) for some tips on getting up to speed once you have access.
 
 
-# Basic set up on Stampede 2/Frontera
+# Setting up your account on a TACC cluster
 
 Note: unlike Lonestar 5, the Stampede 2 and Frontera compute nodes cannot access Corral. To work with data stored on Corral using jobs on Stampede, you will have to make a copy on WORK or on SCRATCH. You can access Corral from the Stampede login nodes, just not from the compute nodes.
 
@@ -25,6 +44,22 @@ The following commands can be either run at the terminal after you ssh into Stam
 * `module load launcher/3.7` - load the launcher program
 
 You will likely need other modules loaded also, such as fsl, freesurfer, ants, or afni. Run e.g., `module spider fsl` to see all versions of fsl that can be loaded. It's a good idea to always specify the version to load explictly; for example, `module load fsl/6.0.4`. Like other commands, you can add any module load commands you need to your `.bashrc` file to run them every time you log in.
+
+
+### Python environment
+
+Python virtual environments are a good way to isolate different projects. You can create a virtual environment for each project, so it only has the packages you need. Each environment will be mostly isolated from changes to software installed on TACC, so this method is usually more reliable than trying to use globally installed python packages. It also helps avoid version conflicts between different python packages. You can even share environments with collaborators on a project so everyone is using the same python environment.
+* `python3 -m venv myenv` - create a new virtual environment in the myenv directory
+  * this command creates a directory containing a python environment. You can place it anywhere you want; usually WORK is a good place, as you can then access the same environment from Lonestar, Stampede, or Frontera
+* `. myenv/bin/activate` - activate the environment so packages will be installed there
+* `pip install -U pip` - upgrade pip
+* `pip install ezlaunch` - installs the launch program and other utilities for launching jobs
+* `pip install mindstorm` - installs some tools for RSA and plotting. Also installs `lsvol`, which shows a quick view of all `.nii.gz` files in a directory with their size and resolution
+* Use pip to install any other python packages you need
+* See [PyMVPA](https://github.com/prestonlab/wiki/wiki/Installing-PyMVPA) for instructions on installing PyMVPA
+
+Once the environment is set up, when logging into Stampede again, you only have to run the activate command (e.g., `. myenv/bin/activate`) to set up your python environment again with all your installed packages. You can put the activate command in your `.bashrc` file to run it automatically when  you log in.
+
 
 
 ### Default file permissions
@@ -64,23 +99,9 @@ swr fsleyes &
 
 to launch fsleyes. You will see warnings, but it should open a window with fsleyes. If that doesn't work (a fsleyes window never opens), it seems to sometimes help if you use the Terminal in XQuartz (in the drop-down menus, Applications>Terminal) instead of the main macOS Terminal program.
 
+## Other set up tips
 
-## Recommended: setting up a python environment
-
-Python virtual environments are a good way to isolate different projects. You can create a virtual environment for each project, so it only has the packages you need. Each environment will be mostly isolated from changes to software installed on TACC, so this method is usually more reliable than trying to use globally installed python packages. It also helps avoid version conflicts between different python packages. You can even share environments with collaborators on a project so everyone is using the same python environment.
-* `python3 -m venv myenv` - create a new virtual environment in the myenv directory
-  * this command creates a directory containing a python environment. You can place it anywhere you want; usually WORK is a good place, as you can then access the same environment from Lonestar, Stampede, or Frontera
-* `. myenv/bin/activate` - activate the environment so packages will be installed there
-* `pip install -U pip` - upgrade pip
-* `pip install ezlaunch` - installs the launch program and other utilities for launching jobs
-* `pip install mindstorm` - installs some tools for RSA and plotting. Also installs `lsvol`, which shows a quick view of all `.nii.gz` files in a directory with their size and resolution
-* Use pip to install any other python packages you need
-* See [PyMVPA](https://github.com/prestonlab/wiki/wiki/Installing-PyMVPA) for instructions on installing PyMVPA
-
-Once the environment is set up, when logging into Stampede again, you only have to run the activate command (e.g., `. myenv/bin/activate`) to set up your python environment again with all your installed packages. You can put the activate command in your `.bashrc` file to run it automatically when  you log in.
-
-
-## Recommended: setting up passwordless GitHub access
+### Setting up passwordless GitHub access
 
 On the cluster, run this to get the ssh key for your account:
 ```bash
@@ -94,7 +115,7 @@ git clone git@github.com:prestonlab/tesser.git
 ```
 
 
-## Optional: set up symlinks and ssh config
+### Seting up symlinks and ssh config
 
 There are a lot of filesystems available on TACC, so it can help to have links to simplify accessing them. You can create links using the `ln -s` command. For example:
 
@@ -119,7 +140,29 @@ scp -r mydir frontera:data
 ```
 
 
-## Running a test job
+# Working on TACC 
+
+## Running jobs
+
+There are a few ways to do things on TACC:
+* Run on a login node. This involves using ssh to access the cluster, and then running commands 
+  there. There aren't many login nodes, and they're a shared resource, so don't run any demanding 
+  programs on the login nodes. Things like moving or copying files (e.g., using the `mv` or `cp` 
+  commands) or running small python programs that don't require much memory or CPU power is fine 
+  to do on the login nodes.
+* Run commands using an interactive session. This can be as simple as just entering the command
+  `idev`, which is short for interactive development. After a delay, you will have access to a 
+  compute node, which will have multiple cores and a lot of RAM (the exact hardware varies by cluster). 
+  By default, this will give you 30 minutes on the development queue (run `idev -h` for options), which
+  can usually be accessed relatively quickly. Using `idev` lets you test out commands on a compute node 
+  interactively, without having to figure out the commands you want to run ahead of time.
+* Submit a job to run multiple commands. This allows you to take advantage of multiple nodes and/or
+  the multiple cores on each node.
+
+To do most things on TACC, you'll want to submit a job to run a command on a compute node. Here
+are some test jobs to get you started. This assumes that you have the launcher module loaded,
+and have installed the ezlaunch python package.
+
 * `launch 'echo "hello world"' -N 1 -n 1 -p development -r 00:05:00`
   * runs one command that prints "hello world" to output
   * will create a file starting with "launch.o" in your current directory with the output from the job
@@ -160,52 +203,4 @@ The `--include` flags explicitly specify which paths (relative to the main sourc
 
 For example, if this script were on your path you could run `pull_tesser_rsa.sh $WORK/tesser/ $SCRATCH/tesser --dry-run` to see what files would be sent, and then remove the `--dry-run` flag to actually send the files. The `-azvu` flags indicate that you will only send files if they from the source to the destination if they don't exist at the destination, or if the source files have been modified more recently.
 
-
-# Lonestar 5
-
-All Lonestar 5 nodes run SuSE 11 and are managed with batch services through native Slurm 15.08. [Slurm](https://slurm.schedmd.com/overview.html) is an open source, fault-tolerant, and highly scalable cluster management and job scheduling system for large and small Linux clusters.
-
-There are a number of different filesystems with different rules; read more about them on the various TACC manuals. From Lonestar5, here are the available filesystems:
-* home: $HOME or ~
-* work: $WORK environment variable points to where this is for you. Quota starts at 1 TB, but it's possible to get more if you ask nicely and give a good reason.
-* scratch: $SCRATCH environment variable. No quota. Can put a lot of data here, but it may get deleted without warning.
-* corral: /corral-repl/utexas/prestonlab/
-
-It can be useful to put links to help organize things. This puts a link to the lab's repository on Corral, in your home directory under "data".
-```bash
-ln -s /corral-repl/utexas/prestonlab $HOME/data
-ls /corral-repl/utexas/prestonlab # lists files and directories on Corral
-ls ~/data # same thing
-ls -l ~ # show all links in your home directory
-```
-
 See also [backing up data](https://github.com/prestonlab/wiki/wiki/Data-Backup).
-
-
-# Software
-
-
-## IRC Software
-
-To access software managed by the IRC:
-
-```bash
-module use /work/IRC/ls5/opt/modules
-```
-
-To see available modules that you can load:
-
-```bash
-module avail
-```
-
-
-## Lab Software
-
-There is a separate directory with modules that are managed by the lab:
-
-```bash
-module use /work/IRC/ls5/opt/local/modules
-```
-
-Newer versions of FSL use a new image viewer, fsleyes. This may require tweaks to get running remotely. On Macs, you'll need to first install XQuartz. Then follow these [directions](https://users.fmrib.ox.ac.uk/~paulmc/fsleyes/userdoc/latest/troubleshooting.html#xquartz-fsleyes-doesn-t-start-and-just-shows-an-error) to fix your X windowing configuration. When you ssh into Lonestar or Stampede, use the `-Y` flag to enable X11 forwarding (this allows remote programs to display windows on your screen).
