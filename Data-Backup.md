@@ -1,3 +1,25 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Fundamentals](#fundamentals)
+- [Standard Backup](#standard-backup)
+- [Backup Locations](#backup-locations)
+  - [BIC](#bic)
+  - [Corral](#corral)
+  - [Ranch](#ranch)
+  - [Psychology Department Server](#psychology-department-server)
+  - [UT Box](#ut-box)
+- [Instructions](#instructions)
+  - [fMRI data](#fmri-data)
+    - [Raw data](#raw-data)
+    - [Analysis data](#analysis-data)
+      - [During ongoing analysis](#during-ongoing-analysis)
+      - [After publication](#after-publication)
+  - [Behavioral data](#behavioral-data)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Fundamentals
 
 This section explains the backup resources used in the lab and how they can be used generally. See the Instructions section for specific backup procedures.
