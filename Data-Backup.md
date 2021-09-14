@@ -156,7 +156,7 @@ After results have been published, results files can be archived to Ranch. Give 
 
 ```bash
 mkdir $SCRATCH/bender_jneurosci
-tar -cvf $SCRATCH/bender_jneurosci/bender_archive.tar.gz bender
+tar -cvzf $SCRATCH/bender_jneurosci/bender_archive.tar.gz bender
 ```
 
 This example temporarily stores the .tar.gz file in your `$SCRATCH` directory so it doesn't count against your quota.
