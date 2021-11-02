@@ -28,7 +28,7 @@ Note: unlike Lonestar 5, the Stampede 2 and Frontera compute nodes cannot access
 
 See the [Stampede 2 User Guide](https://portal.tacc.utexas.edu/user-guides/stampede2) or the [Frontera User Guide](https://frontera-portal.tacc.utexas.edu/user-guide/) for general information.
 
-> Note: On Frontera, there is a separate `small` queue for jobs using only 1 or 2 nodes. When running launch or ezlaunch, use the `-p small` flag to select the `small` queue.
+> Note: On Frontera, there is a separate `small` queue for jobs using only 1 or 2 nodes. When running launch or ezlaunch, use the `-p small` flag to select the `small` queue. You must have ezlaunch 1.1.0 or greater installed to use this queue with launch.
 
 
 ## Setting up a basic environment
