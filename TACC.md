@@ -17,9 +17,13 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Introduction
+# Overview
 
 Before starting work on TACC, read through the [Lab TACC Policies](https://github.com/prestonlab/wiki/wiki/Lab-TACC-Policies). Also see [Getting started on TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup) for some tips on getting up to speed once you have access.
+
+Of the various TACC clusters, Lonestar is generally the best fit for work in the lab. It's dedicated for Texas researchers and generally has shorter wait times than Stampede. We sometimes use Stampede as a backup cluster when Lonestar is under maintenance; maintenance periods happen once or twice a year and may last up to about a week.
+
+The clusters all share the Stockyard filesystem, which is also referred to as WORK. Every user has a separate home directory on each cluster. There is also a separate scratch filesystem on each cluster. Software installed on WORK is available on each cluster, though note that the underlying libraries (e.g., the available Python versions) may differ between clusters; in some cases, this could change the behavior of software somewhat on different systems. The FreeSurfer maintainers recommend analyzing a group of participants in the same software environment to maintain consistency among them.
 
 
 # Setting up your account on a TACC cluster
@@ -33,7 +37,7 @@ See [Lonestar 6 User Guide](https://portal.tacc.utexas.edu/user-guides/lonestar6
 
 ## Setting up a basic environment
 
-The following commands can be either run at the terminal after you ssh into Stampede, or placed in your `$HOME/.bashrc` file (you can edit it using a program like nano) so the commands will run automatically every time you ssh into Stampede.
+The following commands can be either run at the terminal after you ssh into the cluster, or placed in your `$HOME/.bashrc` file (you can edit it using a program like nano) so the commands will run automatically every time you ssh into the cluster.
 
 > Note: If you have made any changes to the `$HOME/.bashrc` file, and are running into problems that you need to diagnose, you can get a clean configuration by moving your existing file (e.g., `mv .bashrc dot_bashrc_backup`), logging out, and then logging back in.
 
