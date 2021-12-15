@@ -65,7 +65,6 @@ Python virtual environments are a good way to isolate different projects. You ca
 Once the environment is set up, when logging into Stampede again, you only have to run the activate command (e.g., `. myenv/bin/activate`) to set up your python environment again with all your installed packages. You can put the activate command in your `.bashrc` file to run it automatically when  you log in.
 
 
-
 ### Default file permissions
 
 It's also a good idea to set your `umask`. The `umask` defines the default permissions that new files you create will have. One reasonable way to set this is so you and your group (i.e., other people in the lab) will have read/write/execute permissions, while others will have read-only access. Add this line to set up those permissions:
@@ -102,6 +101,8 @@ swr fsleyes &
 ```
 
 to launch fsleyes. You will see warnings, but it should open a window with fsleyes. If that doesn't work (a fsleyes window never opens), it seems to sometimes help if you use the Terminal in XQuartz (in the drop-down menus, Applications>Terminal) instead of the main macOS Terminal program.
+
+> As of 2021-12-14, this doesn't seem to work on Lonestar6. There is no swr module available, despite SWR being mentioned in the LS6 user guide. Attempting to run fsleyes directly throws a `GLXBadCurrentWindow` error.
 
 ## Other set up tips
 
