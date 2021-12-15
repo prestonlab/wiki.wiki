@@ -45,7 +45,7 @@ The following commands can be either run at the terminal after you ssh into the 
 * `module unload python2` - unload the old system python (not necessary for Frontera, as Python 3.7 is loaded by default)
 * `module load python3/3.7.0` - load a currently supported version of python (not currently needed for Frontera, but a good idea to run anyway in case the default version of python changes)
 * Optional: `unset PYTHONPATH` - this will avoid using any python packages installed at the system level, so only packages you install will be used
-* `module load launcher/3.7` - load the launcher program
+* `module load launcher/3.7` - load the launcher program. 
 
 You will likely need other modules loaded also, such as fsl, freesurfer, ants, or afni. Run e.g., `module spider fsl` to see all versions of fsl that can be loaded. It's a good idea to always specify the version to load explictly; for example, `module load fsl/6.0.4`. Like other commands, you can add any module load commands you need to your `.bashrc` file to run them every time you log in.
 
