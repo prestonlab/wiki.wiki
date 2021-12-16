@@ -7,7 +7,7 @@
   - [Setting up a basic environment](#setting-up-a-basic-environment)
     - [Python environment](#python-environment)
     - [Default file permissions](#default-file-permissions)
-    - [Using a remote desktop](#remote-desktop)
+    - [Using a remote desktop](#using-a-remote-desktop)
     - [Running fsleyes](#running-fsleyes)
   - [Other set up tips](#other-set-up-tips)
     - [Setting up passwordless GitHub access](#setting-up-passwordless-github-access)
