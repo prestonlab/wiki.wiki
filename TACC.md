@@ -85,7 +85,7 @@ You can easily get a remote desktop running on a compute node, which can be help
 sbatch /share/doc/slurm/job.dcv
 ```
 
-Wait for it to start, then check the output file. For example, `cat dcvserver.out`. It will show an IP address that you can visit in a web browser to connect to a remote desktop running on the compute node.
+Wait for it to start, then check the output file. For example, `cat dcvserver.out`. It will show an IP address that you can visit in a web browser to connect to a remote desktop running on the compute node. You should see a prompt to enter your TACC username and password.
 
 
 ### Running fsleyes
