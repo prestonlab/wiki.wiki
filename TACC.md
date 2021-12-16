@@ -7,6 +7,7 @@
   - [Setting up a basic environment](#setting-up-a-basic-environment)
     - [Python environment](#python-environment)
     - [Default file permissions](#default-file-permissions)
+    - [Using a remote desktop](#remote-desktop)
     - [Running fsleyes](#running-fsleyes)
   - [Other set up tips](#other-set-up-tips)
     - [Setting up passwordless GitHub access](#setting-up-passwordless-github-access)
@@ -76,9 +77,22 @@ umask 002
 The first number is the user (yourself), second is all users in your group (the lab), and third is others. Note that this is a "mask", so 0 means no restriction on permissions. 7 means complete restrictions, i.e., no read, write or execute permissions for those users. If you set `umask 002`, then people in the lab will be able to move or delete your files; collaborators not in the lab will be able to read them but not modify or delete them.
 
 
+### Using a remote desktop
+
+You can easily get a remote desktop running on a compute node, which can be helpful for running graphical applications like fsleyes. This is tested and works very well on Lonestar6, and may be supported on other clusters also (see their documentation for details). From a login node on LS6, run this command:
+
+```bash
+sbatch /share/doc/slurm/job.dcv
+```
+
+Wait for it to start, then check the output file. For example, `cat dcvserver.out`. It will show an IP address that you can visit in a web browser to connect to a remote desktop running on the compute node.
+
+
 ### Running fsleyes
 
-You can run graphical applications on TACC, but it requires some configuration. First, you must install X11 on your computer (on macs, you can install XQuartz). XQuartz needs to be open before you start your ssh session. Then, when opening an ssh connection, you must enable X11 (this a graphics program that can be used to run graphical applications over a remote connection). You can add these lines to your `~/.ssh/config` file to enable it for all connections:
+A good way to run graphical applications like fsleyes is using a remote desktop (see above). You can also try to run them using X11, though this tends to be finicky. Currently, the only known way to run fsleyes on LS6 is using a remote desktop. On other systems, the instructions below should work.
+
+You can run graphical applications through ssh sessions on TACC, but it requires some configuration. First, you must install X11 on your computer (on macs, you can install XQuartz). XQuartz needs to be open before you start your ssh session. Then, when opening an ssh connection, you must enable X11 (this a graphics program that can be used to run graphical applications over a remote connection). You can add these lines to your `~/.ssh/config` file to enable it for all connections:
 
 ```bash
 Host *
