@@ -20,8 +20,9 @@ Finally, install PyMVPA:
 ```bash
 mkdir -p ~/analysis
 cd ~/analysis
-git clone git@github.com:mortonne/PyMVPA.git
+git clone https://github.com/mortonne/PyMVPA.git
 cd PyMVPA
+module load swig # only necessary for building/installation
 python setup.py build_ext
 python setup.py install
 ```
