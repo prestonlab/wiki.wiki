@@ -3,8 +3,8 @@
 The lab uses multiple resources through [TACC](https://portal.tacc.utexas.edu/):
 
 * [Corral](https://portal.tacc.utexas.edu/user-guides/corral) - data storage
-* [Lonestar](https://portal.tacc.utexas.edu/user-guides/lonestar5) - computing cluster used for data analysis
-* [Stampede](https://portal.tacc.utexas.edu/user-guides/stampede2) - another computing cluster
+* [Lonestar 6](https://portal.tacc.utexas.edu/user-guides/lonestar6) - computing cluster used for data analysis
+* [Stampede 2](https://portal.tacc.utexas.edu/user-guides/stampede2) - another computing cluster
 * Stockyard - shorter-term data storage for running analyses on Lonestar or Stampede
 * [Ranch](https://portal.tacc.utexas.edu/user-guides/ranch) - data archiving
 
@@ -16,8 +16,8 @@ Every account comes with 1T storage on Stockyard, which is accessed in the $WORK
 
 ## Running jobs
 
-The lab has an allocation on TACC called ANTS. This allocation comes with access to service units (SUs). SUs are granted based on need for compute time. The lab's TACC Delegate (currently Neal Morton) can request additional SUs by submitting a ticket with a justification of what we'll do with those SUs. The Delegate periodically submits requests as needed to meet need.
+The lab has an allocation on TACC called ANTS, which applies to most TACC services, and a separate allocation, OTH21052, for Lonestar 6. These allocations come with access to service units (SUs). SUs are granted based on need for compute time. The lab's TACC Delegate (currently Neal Morton) can request additional SUs by submitting a ticket with a justification of what we'll do with those SUs. The Delegate periodically submits requests as needed to meet need.
 
 Information about SUs is displayed upon logging into a cluster. Before submitting a job, calculate the number of SUs it would require at maximum. This is the number of hours times the number of nodes requested. If a user submits a job that could take up all of the remaining SUs, this will block job submission for everyone else. Never submit a job with more SUs than are currently left on the allocation.
 
-The lab starts each year with 21000 SUs on Lonestar. If you will be using more than 1000 SUs in a given month, contact the Delegate to make sure we will have enough SUs (more can always be requested) and to check whether the your jobs can be made more efficient.
+The lab starts each year with about 21000 SUs on Lonestar 6. If you will be using more than 1000 SUs in a given month, contact the Delegate to make sure we will have enough SUs (more can always be requested) and to check whether the your jobs can be made more efficient.
