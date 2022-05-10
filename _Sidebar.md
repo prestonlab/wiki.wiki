@@ -17,6 +17,7 @@
 * Statistics and Analysis
 
   * [*Basic Statistics](https://github.com/prestonlab/wiki/wiki/Basic-Statistics)
+  * [fMRI preprocessing](https://github.com/prestonlab/wiki/wiki/Running-basic-fMRI-preprocessing-using-BIDS-and-fMRIprep)
   * [fMRI methods](https://github.com/prestonlab/wiki/wiki/fMRI-Methods)
 
 * [Administration](https://github.com/prestonlab/wiki/wiki/Administration)
