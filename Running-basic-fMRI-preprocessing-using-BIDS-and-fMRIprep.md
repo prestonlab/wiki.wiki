@@ -1,11 +1,11 @@
-** Background
+## Background
 
 Analysis of fMRI data has recently been improved in a few ways:
 * There is a standard data structure, BIDS, to organize whole fMRI studies, keep track of what scans have been run, the parameters of those scans, and any associated behavioral data.
 * A framework, Nipype, has been developed to bring all fMRI analysis toolboxes together under one roof. Nipype also helps to manage running tools using multiple cores and making sure they have enough memory to run. Nipype is often used together with a Docker or Singularity container. Containers make it easier to use hard-to-install software; instead of installing all dependencies (FSL, FreeSurfer, AFNI, etc.) yourself, you just install one container.
 * Using BIDS and Nipype, a community of fMRI researchers has put together "BIDS Apps" that work with any dataset in BIDS format. The most important one for our purposes is fMRIprep, which runs all the common preprocessing steps applied to fMRI data.
 
-** Resources
+## Resources
 
 General resources:
 * [HeuDiConv](https://heudiconv.readthedocs.io/en/latest/index.html) - flexibly converts data from any study to BIDS format. Uses a Python script to handle the complicated parts, so it's very flexible, but also somewhat complicated and a little confusing to use.
@@ -17,13 +17,13 @@ General resources:
 Examples:
 * [Tesser](https://github.com/prestonlab/tesser) - an example of a full analysis using BIDS fMRIprep. Includes examples of converting scan DICOMs to BIDS format using HeuDiConv and converting behavioral data to BIDS-formatted events files. Also includes examples of using fMRIprep output to run searchlight analyses.
 
-** Recommended workflow
+## Recommended workflow
 
-*** Overview
+### Overview
 
 Code is often much easier to develop and test locally, where you can install and run any software you want. This workflow sets things up so that you develop code locally and then run it on a TACC resource like Lonestar 6. By working locally, you can use an integrated development environment (IDE) to help you develop your code. It can make a lot of things easier with features like checking your code syntax and looking up documentation for you. Part of the workflow is setting up a Python package that can quickly be installed anywhere you want. All the code will be tracked on GitHub, so you'll always be able to look up what changes have been made and when; this can be really useful during analysis of an fMRI dataset, which can take a long time. This also makes code easy to share, so that you can invite other people to contribute code or give feedback.
 
-*** Initial setup
+### Initial setup
 
 * First, create a new repository on GitHub. This can be either under your personal account or under the lab's prestonlab organization. Choose to add a README file; this is a good place to put basic documentation for your project.
 * Download an IDE (integrated development environment) like PyCharm or Visual Studio to whatever local computer you're working on. These programs usually have free licenses for people who sign up with a .edu email address.
@@ -32,7 +32,7 @@ Code is often much easier to develop and test locally, where you can install and
 * Set up any dependencies by defining them in a `setup.cfg` file at the base of your repository. See [Tesser](https://github.com/prestonlab/tesser) for an example of this. You can copy the `pyproject.toml`, `setup.cfg`, and `setup.py` files from that to get started. See [Setuptools](https://setuptools.pypa.io/en/latest/userguide/index.html) for details. To get started, we can just add `heudiconv`.
 * Install your project by running `pip install -e .`. This will install any dependencies you listed in the `setup.cfg` file. You'll re-run this any time you add new package files or scripts.
 
-*** Running HeuDiConv locally
+### Running HeuDiConv locally
 
 * Make sure HeuDiConv is installed into your Python environment. You can do this by adding it to your `setup.cfg` file, and then running `pip install -e .` within your project directory.
 * Get a copy of the DICOM files for one example participant on your local computer.
