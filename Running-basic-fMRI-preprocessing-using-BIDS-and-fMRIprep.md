@@ -16,6 +16,7 @@ General resources:
 
 Examples:
 * [Tesser](https://github.com/prestonlab/tesser) - an example of a full analysis using BIDS fMRIprep. Includes examples of converting scan DICOMs to BIDS format using HeuDiConv and converting behavioral data to BIDS-formatted events files. Also includes examples of using fMRIprep output to run searchlight analyses.
+* [Bender](https://github.com/prestonlab/bender) - another example of BIDS conversion using HeuDiConv.
 
 ## Recommended workflow
 
