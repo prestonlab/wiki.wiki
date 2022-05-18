@@ -38,5 +38,5 @@ python -c 'import mvpa2'
 Finally, you may want to install pprocess. This package is used to run searchlights on multiple cores.
 
 ```bash
-pip install git+git://github.com/mortonne/pprocess.git
+pip install git+https://github.com/mortonne/pprocess.git
 ```
