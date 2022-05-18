@@ -34,3 +34,9 @@ A basic check that the install worked is to make sure you can import the package
 ```bash
 python -c 'import mvpa2'
 ```
+
+Finally, you may want to install pprocess. This package is used to run searchlights on multiple cores.
+
+```bash
+pip install git+git://github.com/mortonne/pprocess.git
+```
