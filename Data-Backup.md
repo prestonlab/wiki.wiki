@@ -142,7 +142,7 @@ There are different directories for raw, archive, or BIDS data. Raw data archive
 lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R $WORK/bender Preston_Lab_Data/archive/fmri/bender"
 ```
 
-When syncing analysis results to UTBox, you might want to first archive the files using tar. This will make file transfers run faster, and this also means that you can copy the same archive to both UTBox and Ranch without changes (Ranch strongly discourages sending small files, so directories should be compressed into .tar.gz files). You can archive all files together in one file (see below for directions), or you can have a separate file for different parts, such as one file for each participant. Keep in mind that UTBox has a file size limit of 15GB, so if you have a large archive you will have to split it into chunks (see below).
+When syncing analysis results to UTBox, you might want to first archive the files using tar. This will make file transfers run faster, and this also means that you can copy the same archive to both UTBox and Ranch without changes (Ranch strongly discourages sending small files, so directories should be compressed into .tar.gz files). You can archive all files together in one file (see below for directions), or you can have a separate file for different parts, such as one file for each participant. Keep in mind that UTBox has a file size limit of 50GB (as of 2022-05-20), so if you have a large archive you will have to split it into chunks (see below).
 
 On the other hand, if you do not make tar archive files at this step and instead sync the files as they are, you can re-run the sync to send new files as needed. This would not be possible if the files are archived.
 
@@ -161,7 +161,7 @@ tar -cvzf $SCRATCH/bender_jneurosci/bender_archive.tar.gz bender
 
 This example temporarily stores the .tar.gz file in your `$SCRATCH` directory so it doesn't count against your quota.
 
-Once the archive has been created, check the file size of it using e.g., `ls -lh $SCRATCH/bender_jneurosci`. If the archive is larger than 15GB, you will have to split it up. To do this, run `split-files $SCRATCH/bender_jneurosci/bender_archive.tar.gz` to split the single archive into smaller chunks. 
+Once the archive has been created, check the file size of it using e.g., `ls -lh $SCRATCH/bender_jneurosci`. If the archive is larger than 50GB, you will have to split it up. To do this, run `split-files $SCRATCH/bender_jneurosci/bender_archive.tar.gz` to split the single archive into smaller chunks. 
 
 Finally, set permissions correctly and push the directory to Ranch using scp:
 
