@@ -5,6 +5,8 @@ Analysis of fMRI data has recently been improved in a few ways:
 * A framework, Nipype, has been developed to bring all fMRI analysis toolboxes together under one roof. Nipype also helps to manage running tools using multiple cores and making sure they have enough memory to run. Nipype is often used together with a Docker or Singularity container. Containers make it easier to use hard-to-install software; instead of installing all dependencies (FSL, FreeSurfer, AFNI, etc.) yourself, you just install one container.
 * Using BIDS and Nipype, a community of fMRI researchers has put together "BIDS Apps" that work with any dataset in BIDS format. The most important one for our purposes is fMRIprep, which runs all the common preprocessing steps applied to fMRI data.
 
+This presentation gives an overview of preprocessing tools and how to use them: [Preprocessing fMRI data using BIDS and fMRIprep](https://github.com/prestonlab/wiki/blob/master/fMRIprep.pdf)
+
 ## Resources
 
 General resources:
