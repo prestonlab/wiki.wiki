@@ -43,10 +43,10 @@ The following commands can be either run at the terminal after you ssh into the 
 > Note: If you have made any changes to the `$HOME/.bashrc` file, and are running into problems that you need to diagnose, you can get a clean configuration by moving your existing file (e.g., `mv .bashrc dot_bashrc_backup`), logging out, and then logging back in.
 
 * `module use /work2/03206/mortonne/software/modules` - make the lab's software modules accessible
-* `module unload python2` - unload the old system python (not necessary for Frontera, as Python 3.7 is loaded by default)
-* `module load python3/3.7.0` - load a currently supported version of python (not currently needed for Frontera, but a good idea to run anyway in case the default version of python changes)
+* `module unload python2` - unload the old system python (not necessary for Lonestar 6, as Python 3 is loaded by default and there is no python2 module)
+* `module load python3/3.9.7` - load a currently supported version of python (run `module spider python` to see all available versions of python)
 * Optional: `unset PYTHONPATH` - this will avoid using any python packages installed at the system level, so only packages you install will be used
-* `module load launcher/3.7` - load the launcher program. 
+* `module load launcher/3.7` - load the launcher program that we use to submit jobs. This uses TACC's launch program with the Slurm job submission system to run commands in parallel across multiple nodes and cores.
 
 You will likely need other modules loaded also, such as fsl, freesurfer, ants, or afni. Run e.g., `module spider fsl` to see all versions of fsl that can be loaded. It's a good idea to always specify the version to load explictly; for example, `module load fsl/6.0.4`. Like other commands, you can add any module load commands you need to your `.bashrc` file to run them every time you log in.
 
@@ -68,7 +68,7 @@ Once the environment is set up, when logging into Stampede again, you only have 
 
 ### Default file permissions
 
-It's also a good idea to set your `umask`. The `umask` defines the default permissions that new files you create will have. One reasonable way to set this is so you and your group (i.e., other people in the lab) will have read/write/execute permissions, while others will have read-only access. Add this line to set up those permissions:
+It's also a good idea to set your `umask`. The `umask` defines the default permissions that new files you create will have. One reasonable way to set this is so you and your group (i.e., other people in the lab) will have read/write/execute permissions, while others will have read-only access. Add this line to your `~/.bashrc` file to set up those permissions:
 
 ```bash
 umask 002
@@ -147,15 +147,15 @@ ln -s $SCRATCH ~/scratch
 On your local machine, you can also save connection settings to make ssh and file transfers easier. Edit your `~/.ssh/config` file to add something like:
 
 ```bash
-Host frontera
-     Hostname frontera.tacc.utexas.edu
+Host lonestar6
+     Hostname ls6.tacc.utexas.edu
      User mortonne
 ```
 
 Now you can transfer files with much shorter commands. For example, to copy a directory from your local machine to Corral:
 
 ```bash
-scp -r mydir frontera:data
+scp -r mydir lonestar6:data
 ```
 
 
