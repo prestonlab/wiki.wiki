@@ -8,7 +8,7 @@ The lab uses multiple resources through [TACC](https://portal.tacc.utexas.edu/):
 * Stockyard - shorter-term data storage for running analyses on Lonestar or Stampede
 * [Ranch](https://portal.tacc.utexas.edu/user-guides/ranch) - data archiving
 
-Take a look at the user manual for whatever resources you will be using before you start (see above for links). For the computing clusters, there will be a lot of information you likely won't need, for example on compiling MPI jobs, but it's useful at take a quick look to know what's there. If you will be running analyses, make sure to read "Citizenship on Lonestar5" and the sections on managing data and submitting jobs.
+Take a look at the user manual for whatever resources you will be using before you start (see above for links). For the computing clusters, there will be a lot of information you likely won't need, for example on compiling MPI jobs, but it's useful at take a quick look to know what's there. If you will be running analyses, make sure to read the [Citizenship](https://portal.tacc.utexas.edu/user-guides/lonestar6#citizenship) section and the sections on managing data and submitting jobs.
 
 ## Data storage
 
