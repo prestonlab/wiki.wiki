@@ -2,7 +2,7 @@
 
 The lab uses multiple resources through [TACC](https://portal.tacc.utexas.edu/):
 
-* [Corral](https://portal.tacc.utexas.edu/user-guides/corral) - data storage
+* [Corral](https://portal.tacc.utexas.edu/user-guides/corral) - data storage; be especially careful with these files, which include raw data from imaging experiments
 * [Lonestar 6](https://portal.tacc.utexas.edu/user-guides/lonestar6) - computing cluster used for data analysis
 * [Stampede 2](https://portal.tacc.utexas.edu/user-guides/stampede2) - another computing cluster
 * Stockyard - shorter-term data storage for running analyses on Lonestar or Stampede
