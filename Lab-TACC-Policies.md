@@ -12,7 +12,9 @@ Take a look at the user manual for whatever resources you will be using before y
 
 ## Data storage
 
-Every account comes with 1T storage on Stockyard, which is accessed in the $WORK directory. Raw data should be stored on Corral in the raw directory, using this [script](https://github.com/prestonlab/fat/blob/master/utils/backup_raw.sh). Temporary files generated from data analysis may be stored in $SCRATCH if they aren't needed for long (files in this filesystem are deleted periodically to save space) or $WORK. If you have used up all of your space on $WORK and cannot use $SCRATCH, you may use Corral to store files generated from analyses, but try to limit using Corral for this purpose as much as possible. We have a lot of space on Corral, but with multiple people analyzing large neuroimaging studies this space can become filled quickly. The lab pays an annual fee for this space.
+Every account comes with 1T storage on Stockyard, which is accessed in the $WORK directory. Raw data should be stored on Corral in the raw directory, using this [script](https://github.com/prestonlab/fat/blob/master/utils/backup_raw.sh). On each cluster, the lab's directory on Corral is at `/corral-repl/utexas/prestonlab`. Be especially careful with data in this directory. 
+
+Temporary files generated from data analysis may be stored in $SCRATCH if they aren't needed for long (files in this filesystem are deleted periodically to save space) or $WORK. If you have used up all of your space on $WORK and cannot use $SCRATCH, you may use Corral to store files generated from analyses, but try to limit using Corral for this purpose as much as possible. We have a lot of space on Corral, but with multiple people analyzing large neuroimaging studies this space can become filled quickly. The lab pays an annual fee for this space.
 
 ## Running jobs
 
