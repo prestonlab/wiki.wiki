@@ -26,6 +26,8 @@ Examples:
 
 _This section is under construction._
 
+This [walkthrough](https://utexas.zoom.us/rec/share/sUdjxkh6lH6fMeTc4JAvWxn7FUQyiGdM9f1OIDcVI718rGDwdV4htqCGZJlpQtAv.0GT8hCNYTzLOLIr3) by Neal Morton shows an example of setting up conversion for a new study.
+
 ### Overview
 
 Code is often much easier to develop and test locally, where you can install and run any software you want. This workflow sets things up so that you develop code locally and then run it on a TACC resource like Lonestar 6. By working locally, you can use an integrated development environment (IDE) to help you develop your code. It can make a lot of things easier with features like checking your code syntax and looking up documentation for you. Part of the workflow is setting up a Python package that can quickly be installed anywhere you want. All the code will be tracked on GitHub, so you'll always be able to look up what changes have been made and when; this can be really useful during analysis of an fMRI dataset, which can take a long time. This also makes code easy to share, so that you can invite other people to contribute code or give feedback.
