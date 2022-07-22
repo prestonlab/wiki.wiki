@@ -24,6 +24,7 @@
   * [RA Trainings](https://github.com/prestonlab/wiki/wiki/RAtrainings)
 
 * Running Experiments
+  * [standard data format](https://github.com/prestonlab/wiki/wiki/Standard-Data-Format)
   * [Developing fMRI scans](https://github.com/prestonlab/wiki/wiki/fMRI-Sequences)
   * [*Recruitment](https://github.com/prestonlab/wiki/wiki/Recruitment)
   * [Participant Payment](https://github.com/prestonlab/wiki/wiki/Participant-Payment)
