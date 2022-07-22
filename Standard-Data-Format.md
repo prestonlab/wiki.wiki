@@ -49,6 +49,19 @@ Example of a `stimgroups.tsv` file:
 | 02         | ABC        | face_032  | object_014 | object_002 | n/a        | n/a        |
 | 03         | XY         | n/a       | n/a        | n/a        | object_142 | object_067 |
 
+An alternate "long" format:
+
+| group_id   | group_type | stim_type | stim_id    |
+| ---------- | ---------- | --------- | ---------- |
+| 01         | ABC        | A         | place_011  |
+| 01         | ABC        | B         | object_034 |
+| 01         | ABC        | C         | object_092 |
+| 02         | ABC        | A         | face_032   |
+| 02         | ABC        | B         | object_014 |
+| 02         | ABC        | C         | object_002 |
+| 03         | XY         | X         | object_142 |
+| 03         | XY         | Y         | object_067 |
+
 Example of a sidecar `stimgroups.json` file describing the columns:
 
 ```
