@@ -110,8 +110,8 @@ Example of a sidecar `stimgroups.json` file describing the columns:
         "LongName": "Group type",
         "Description": "Type of stimulus grouping",
         "Levels": {
-            "ABC": "Triad presented as AB and BC pairs",
-            "XY": "Pair presented along with BC pair learning"
+            "A-B-C": "Triad presented as AB and BC pairs",
+            "X-Y": "Pair presented along with BC pair learning"
         }
     },
     "A": {
