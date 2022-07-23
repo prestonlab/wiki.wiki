@@ -86,7 +86,7 @@ If every participant is assigned the same grouping of stimuli, then the stimulus
 | Column name | Requirement level | Data type | Description |
 | ----------- | ----------------- | --------- | ----------- |
 | group_id    | REQUIRED          | string    | Identifier for the group (e.g., a pair or triad of items). |
-| group_type  | OPTIONAL          | string    | The type of grouping (e.g., an ABC triad or XY pair). |
+| group_type  | REQUIRED          | string    | Item types within the group (e.g., an A-B-C triad or an X-Y pair). The group type MUST correspond to columns, separated by dashes (-), that indicate the `stim_id` of each stimulus in the group. For example, if a `group_type` is `A-B-C`, then there must be `A`, `B`, and `C` columns indicating the identifier of each of those stimuli in the group. |
 
 Additional columns may be added to describe other properties of the stimulus groups. These columns SHOULD be described in an accompanying JSON sidecar file.
 
@@ -94,9 +94,9 @@ Example of a `stimgroups.tsv` file:
 
 | group_id   | group_type | A         | B          | C          | X          | Y          |
 | ---------- | ---------- | --------- | ---------- | ---------- | ---------- | ---------- |
-| 01         | ABC        | place_011 | object_034 | object_092 | n/a        | n/a        |
-| 02         | ABC        | face_032  | object_014 | object_002 | n/a        | n/a        |
-| 03         | XY         | n/a       | n/a        | n/a        | object_142 | object_067 |
+| 01         | A-B-C      | place_011 | object_034 | object_092 | n/a        | n/a        |
+| 02         | A-B-C      | face_032  | object_014 | object_002 | n/a        | n/a        |
+| 03         | X-Y        | n/a       | n/a        | n/a        | object_142 | object_067 |
 
 Example of a sidecar `stimgroups.json` file describing the columns:
 
@@ -104,7 +104,7 @@ Example of a sidecar `stimgroups.json` file describing the columns:
 {
     "group_id": {
         "LongName": "Group identifier",
-        "Description": "ID of each triad or pair stimulus grouping."
+        "Description": "ID of each triad or pair stimulus grouping"
     },
     "group_type": {
         "LongName": "Group type",
@@ -115,9 +115,24 @@ Example of a sidecar `stimgroups.json` file describing the columns:
         }
     },
     "A": {
-        "LongName": "A item identifier"
-        "Description": "Stimulus ID for the A item in this group"
+        "LongName": "A item",
+        "Description": "Person or place presented in an AB pair"
     },
-    ...
+    "B": {
+        "LongName": "B item",
+        "Description": "Object presented with AB and BC pairs"
+    },
+    "C": {
+        "LongName": "C item",
+        "Description": "Object presented in a BC pair"
+    },
+    "X": {
+        "LongName": "X item",
+        "Description": "Object presented with an XY pair"
+    },
+    "Y": {
+        "LongName": "Y item",
+        "Description": "Object presented with an XY pair"
+    }
 }
 ```
