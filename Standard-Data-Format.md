@@ -92,11 +92,11 @@ Additional columns may be added to describe other properties of the stimulus gro
 
 Example of a `stimgroups.tsv` file:
 
-| group_id   | group_type | A         | B          | C          | X          | Y          |
-| ---------- | ---------- | --------- | ---------- | ---------- | ---------- | ---------- |
-| 01         | A-B-C      | place_011 | object_034 | object_092 | n/a        | n/a        |
-| 02         | A-B-C      | face_032  | object_014 | object_002 | n/a        | n/a        |
-| 03         | X-Y        | n/a       | n/a        | n/a        | object_142 | object_067 |
+| group_id   | group_type | A              | B         | C          | X          | Y          |
+| ---------- | ---------- | -------------- | --------- | ---------- | ---------- | ---------- |
+| 01         | A-B-C      | Eiffel Tower   | mug       | chair      | n/a        | n/a        |
+| 02         | A-B-C      | Angelina Jolie | paperclip | basketball | n/a        | n/a        |
+| 03         | X-Y        | n/a            | n/a       | n/a        | pail       | ladder     |
 
 Example of a sidecar `stimgroups.json` file describing the columns:
 
