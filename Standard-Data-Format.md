@@ -30,6 +30,8 @@ An example for an associative inference task with AB, BC, and XY pairs:
     └── sub-01_stimgroups.tsv
 ```
 
+The `_events.tsv` and `_events.json` files are defined by the BIDS specification. Here, we define files to provide information about stimuli and groups of stimuli learned by participants in the study (e.g., ABC triads and XY pairs).
+
 ### Stimuli
 
 | Column name | Requirement level | Data type | Description |
