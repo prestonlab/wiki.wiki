@@ -34,6 +34,10 @@ The `_events.tsv` and `_events.json` files are defined by the BIDS specification
 
 ### Stimuli
 
+The BIDS specification includes an optional `stim_file` column that may be included in task events files. However, in memory experiments, often more than one stimulus is presented at a time, and tasks often involve associating groups of stimuli. To help organize stimulus information, this extension to BIDS includes additional `stimuli.tsv` and `stimgroups.tsv` files.
+
+Stimuli that appear in stimulus groups (e.g., pairs or triads) presented in the study SHOULD be documented in a `stimulus.tsv` file. Other stimuli that were not included in a stimulus group (documented in a `stimgroups.tsv` file; see below) MAY be included in the file also. For example, stimuli presented during a category localizer task don't need to be in the `stimulus.tsv` file.
+
 | Column name | Requirement level | Data type | Description |
 | ----------- | ----------------- | --------- | ----------- |
 | stim_id     | REQUIRED          | string    | Identifier for the stimulus (must be unique among stimuli used in the study). |
