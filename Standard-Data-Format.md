@@ -30,6 +30,49 @@ An example for an associative inference task with AB, BC, and XY pairs:
     └── sub-01_stimgroups.tsv
 ```
 
+### Stimuli
+
+| Column name | Requirement level | Data type | Description |
+| ----------- | ----------------- | --------- | ----------- |
+| stim_id     | REQUIRED          | string    | Identifier for the stimulus (must be unique among stimuli used in the study). |
+| stim_file   | OPTIONAL          | string    | Represents the location of the stimulus file (such as an image, video, or audio file) presented at the given onset time. There are no restrictions on the file formats of the stimuli files, but they should be stored in the /stimuli folder (under the root folder of the dataset; with optional subfolders). The values under the stim_file column correspond to a path relative to /stimuli. For example images/cat03.jpg will be translated to /stimuli/images/cat03.jpg. |
+
+Other columns can be added to indicate information about each stimulus, such as its category. Additional columns SHOULD be documented in an accompanying JSON sidecar file.
+
+An example `stimuli.tsv` file:
+
+| stim_id        | stim_file                 | category | subcategory |
+| -------------- | ------------------------- | -------- | ----------- |
+| Angelina Jolie | female/Angelina_Jolie.jpg | person   | female      |
+| Barack Obama   | male/Barack_Obama.jpg     | person   | male        |
+| Yosemite       | natural/Yosemite.jpg      | place    | natural     |
+| Eiffel Tower   | manmade/Eiffel_Tower.jpg  | place    | manmade     |
+
+A corresponding `stimuli.json` sidecar file:
+
+```
+{
+    "category": {
+        "LongName": "Stimulus category",
+        "Description": "Stimulus category",
+        "Levels": {
+            "person": "Famous person",
+            "place": "Famous place"
+        }
+    },
+    "subcategory": {
+        "LongName": "Stimulus subcategory",
+        "Description": "Stimulus subcategory",
+        "Levels": {
+            "female": "Female famous person",
+            "male": "Male famous person",
+            "manmade": "Landmark created by humans",
+            "natural": "Natural landmark"
+        }
+    }
+}
+```
+
 ### Stimulus groups
 
 If every participant is assigned the same grouping of stimuli, then the stimulus groups can be defined at the root directory in a single `stimgroups.tsv` file. If the stimulus groups vary by participant, then each participant can have a separate file (e.g., `sub-01/sub-01_stimgroups.tsv`).
