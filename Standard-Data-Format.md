@@ -136,3 +136,14 @@ Example of a sidecar `stimgroups.json` file describing the columns:
     }
 }
 ```
+
+### Passing BIDS validation
+
+The BIDS validator will raise an error if it finds the extra files specified in this extension. To indicate that BIDS validator should allow these files, add them to a `.bidsignore` file in the base of the BIDS directory with the following contents:
+
+```
+*stimuli.json
+*stimuli.tsv
+*stimgroups.json
+*stimgroups.tsv
+```
