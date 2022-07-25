@@ -86,7 +86,7 @@ If every participant is assigned the same grouping of stimuli, then the stimulus
 | Column name | Requirement level | Data type | Description |
 | ----------- | ----------------- | --------- | ----------- |
 | group_id    | REQUIRED          | string    | Identifier for the group (e.g., a pair or triad of items). |
-| group_type  | REQUIRED          | string    | Item types within the group (e.g., an A-B-C triad or an X-Y pair). The group type MUST correspond to columns, separated by dashes (-), that indicate the `stim_id` of each stimulus in the group. For example, if a `group_type` is `A-B-C`, then there must be `A`, `B`, and `C` columns indicating the identifier of each of those stimuli in the group. |
+| group_type  | REQUIRED          | string    | Item types within the group (e.g., an A-B-C triad or an X-Y pair). The group type MUST correspond to columns, separated by dashes (-), that indicate the `stim_id` of each stimulus in the group. For example, if a `group_type` is `A-B-C`, then there MUST be `A`, `B`, and `C` columns indicating the identifier of each of those stimuli in the group. |
 
 Additional columns may be added to describe other properties of the stimulus groups. These columns SHOULD be described in an accompanying JSON sidecar file.
 
