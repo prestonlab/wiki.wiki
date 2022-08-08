@@ -35,7 +35,9 @@ At a minimum, there should always be two copies of raw data from a study. The st
 
 # Standard Backup
 
-Ongoing studies should be backed up to Corral. From there, the lab's data manager will make archives to place on Ranch. These subdirectories hold data for different types of studies. This could include different datasets under a given project. For example, behavioral piloting for a scan study should go in the behav directory, while the scanned data (including behavior) should go in the fmri directory.
+Ongoing studies should be backed up to Corral. Completed studies should be moved to Ranch and UT Box. Each system has the same organization.
+
+These subdirectories hold data for different types of studies. This could include different datasets under a given project. For example, behavioral piloting for a scan study should go in the behav directory, while the scanned data (including behavior) should go in the fmri directory.
 
 ```bash
 /corral-repl/utexas/prestonlab/raw/behav
@@ -43,7 +45,9 @@ Ongoing studies should be backed up to Corral. From there, the lab's data manage
 /corral-repl/utexas/prestonlab/raw/ecog
 ```
 
-In the future, we will transition to using BIDS format to store raw experiment data and metadata in a standard, comprehensive format. For now, fmri archives just consist of the DICOM file directories obtained from the scanner. The most important thing is to make sure you have enough copies of the data to avoid data loss, regardless of the format.
+The `raw` directory is intended for raw data, including raw DICOM files and behavioral logs. The `archive` directory can be used for other types of data, such as analysis results. The `bids` directory is reserved for [BIDS-compliant datasets](https://bids-specification.readthedocs.io/en/stable/). 
+
+All archived data must be logged in the [Data archive spreadsheet](https://docs.google.com/spreadsheets/d/1x0lBbnmFq2cjXkGLybKbd7Ykoo-wKtT1shgpXsm71aY/edit?usp=sharing). Ask the lab manager if you need access to edit that spreadsheet.
 
 # Backup Locations
 
