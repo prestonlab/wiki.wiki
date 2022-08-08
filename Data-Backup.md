@@ -35,7 +35,7 @@ At a minimum, there should always be two copies of raw data from a study. The st
 
 # Standard Backup
 
-Ongoing studies should be backed up to Corral. Completed studies should be moved to Ranch and UT Box. Each system has the same organization.
+Ongoing studies should be backed up to Corral. Completed studies should be moved to Ranch and UT Box. Each system has the same organization, with `raw`, `archive`, and `bids` top-level directories.
 
 These subdirectories hold data for different types of studies. This could include different datasets under a given project. For example, behavioral piloting for a scan study should go in the behav directory, while the scanned data (including behavior) should go in the fmri directory.
 
