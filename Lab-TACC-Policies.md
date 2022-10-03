@@ -5,9 +5,11 @@ The lab uses multiple resources through [TACC](https://portal.tacc.utexas.edu/):
 * [Corral](https://portal.tacc.utexas.edu/user-guides/corral) - data storage; be especially careful with these files, which include raw data from imaging experiments. Also known as the Stockyard file system. This same file system is available from each of TACC's clusters.
 * [Lonestar 6](https://portal.tacc.utexas.edu/user-guides/lonestar6) - computing cluster used for data analysis
 * [Stampede 2](https://portal.tacc.utexas.edu/user-guides/stampede2) - another computing cluster, mostly used by the lab when Lonestar 6 is under maintenance
-* [Ranch](https://portal.tacc.utexas.edu/user-guides/ranch) - data archiving
+* [Ranch](https://portal.tacc.utexas.edu/user-guides/ranch) - data archiving. See [data backup](https://github.com/prestonlab/wiki/wiki/Data-Backup) for details.
 
 Take a look at the user manual for whatever resources you will be using before you start (see above for links). For the computing clusters, there will be a lot of information you likely won't need, for example on compiling MPI jobs, but it's useful at take a quick look to know what's there. If you will be running analyses, make sure to read the [Citizenship](https://portal.tacc.utexas.edu/user-guides/lonestar6#citizenship) section and the sections on managing data and submitting jobs.
+
+This page gives a brief overview of the resources we have access to. See the [TACC](https://github.com/prestonlab/wiki/wiki/TACC) and [data backup](https://github.com/prestonlab/wiki/wiki/Data-Backup) pages for more details.
 
 ## Data storage
 
