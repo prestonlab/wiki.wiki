@@ -170,7 +170,7 @@ Once the archive has been created, check the file size of it using e.g., `ls -lh
 Finally, set permissions correctly and push the directory to Ranch using scp:
 
 ```bash
-chmod -R 775 $SCRATCH/bender_jneurosci
+chmod -R 770 $SCRATCH/bender_jneurosci  # give access to users in our group, but not others
 scp -r $SCRATCH/bender_jneurosci [username]@ranch.tacc.utexas.edu:stornext/archive/fmri
 ```
 
