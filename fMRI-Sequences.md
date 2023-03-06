@@ -1,6 +1,6 @@
 
-* [Siemens MR reference handbook](https://github.com/prestonlab/wiki/blob/master/MRReferenceHandbook.pdf)
-* [Tips on functional imaging of the medial temporal lobe](https://github.com/prestonlab/wiki/blob/master/epi_guide.pdf)
+* [Siemens MR reference handbook](https://github.com/prestonlab/wiki/blob/master/MRReferenceHandbook.pdf) (pdf)
+* [Tips on functional imaging of the medial temporal lobe](https://github.com/prestonlab/wiki/blob/master/epi_guide.pdf) (pdf)
 * [pratiCal fMRI blog](https://practicalfmri.blogspot.com/)
 * [Questions and Answers in fMRI](https://mriquestions.com/index.html)
 * [Simultaneous multi-band BOLD imaging](https://www.cmrr.umn.edu/multiband/)
