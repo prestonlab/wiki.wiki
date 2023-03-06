@@ -1,13 +1,13 @@
 * [Home](https://github.com/prestonlab/wiki/wiki)
 
-* [Software](https://github.com/prestonlab/wiki/wiki/Software)
+* Software
   * [MATLAB](https://github.com/prestonlab/wiki/wiki/MATLAB)
   * [Bash](https://github.com/prestonlab/wiki/wiki/Learning-Bash)
   * [Python](https://github.com/prestonlab/wiki/wiki/Python)
   * [R](https://github.com/prestonlab/wiki/wiki/R)
   * [Tensorflow](https://github.com/prestonlab/wiki/wiki/tensorflow)
 
-* [Online resources](https://github.com/prestonlab/wiki/wiki/Online-Resources)
+* Online resources
   * [TACC](https://github.com/prestonlab/wiki/wiki/TACC)
   * [Lab server](https://github.com/prestonlab/wiki/wiki/Lab-Server)
   * [VPN](https://github.com/prestonlab/wiki/wiki/VPN)
