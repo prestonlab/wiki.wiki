@@ -2,3 +2,4 @@
 * [TACC overview](https://github.com/prestonlab/wiki/wiki/TACC)
 * [Data Backup](https://github.com/prestonlab/wiki/wiki/Data-Backup)
 * [Lab Virtual Server](https://github.com/prestonlab/wiki/wiki/Lab-Server)
+* [fMRI scan development](https://github.com/prestonlab/wiki/wiki/fMRI-Sequences)
