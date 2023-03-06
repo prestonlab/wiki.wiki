@@ -182,6 +182,11 @@ If you haven't already archived your files on Box, you can mirror the .tar.gz fi
 lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; mirror -R $SCRATCH/bender_jneurosci Preston_Lab_Data/archive/fmri/bender_jneurosci"
 ```
 
+To send an individual file to a directory:
+```bash
+lftp -c "open -u [your eid]@eid.utexas.edu,[your Box password] ftp.box.com; put -O Preston_Lab_Data/[destination directory] [file to send]"
+```
+
 You now have two remote copies of the archived results. After you confirm that the transfers to Ranch and Box were successful (you can check the Box results by logging into your account on a web browser, while Ranch can be accessed via ssh), you may now delete the local copy of the archive. For example:
 
 ```bash
