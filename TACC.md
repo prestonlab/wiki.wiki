@@ -26,6 +26,8 @@ Of the various TACC clusters, Lonestar is generally the best fit for work in the
 
 The clusters all share the Stockyard filesystem, which is also referred to as WORK. Every user has a separate home directory on each cluster. There is also a separate scratch filesystem on each cluster. Software installed on WORK is available on each cluster, though note that the underlying libraries (e.g., the available Python versions) may differ between clusters; in some cases, this could change the behavior of software somewhat on different systems. The FreeSurfer maintainers recommend analyzing a group of participants in the same software environment to maintain consistency among them.
 
+The clusters use the [Lmod system](https://www.tacc.utexas.edu/research-development/tacc-projects/lmod) to manage access to software. It allows many software packages to be loaded using simple `module` commands (see below for some examples).
+
 
 # Setting up your account on a TACC cluster
 
