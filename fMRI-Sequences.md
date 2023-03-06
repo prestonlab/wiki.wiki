@@ -1,3 +1,4 @@
+Previously used sequences are documented on the lab server under `PrestonLab/BIC/Preston Protocols`.
 
 * [Siemens fMRI user guide](https://github.com/prestonlab/wiki/blob/master/fMRI_UserGuide.pdf) (pdf)
 * [Siemens MR reference handbook](https://github.com/prestonlab/wiki/blob/master/MRReferenceHandbook.pdf) (pdf)
