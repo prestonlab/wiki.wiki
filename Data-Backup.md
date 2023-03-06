@@ -196,7 +196,7 @@ rm -rf bender_jneurosci
 
 If you no longer need the results files locally, you can also delete the original directory to save space.
 
-Finally, add an entry to the lab's data archive spreadsheet, indicating what type of archive it is, what project and paper it corresponds to, etc.
+Finally, add an entry to the lab's [data archive spreadsheet](https://docs.google.com/spreadsheets/d/1x0lBbnmFq2cjXkGLybKbd7Ykoo-wKtT1shgpXsm71aY/edit?usp=sharing), indicating what type of archive it is, what project and paper it corresponds to, etc.
 
 ## Behavioral data
 
