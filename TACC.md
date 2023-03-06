@@ -20,7 +20,7 @@
 
 # Overview
 
-Before starting work on TACC, read through the [Lab TACC Policies](https://github.com/prestonlab/wiki/wiki/Lab-TACC-Policies). Also see [Getting started on TACC](https://github.com/prestonlab/wiki/wiki/TACC-startup) for some tips on getting up to speed once you have access.
+Before starting work on TACC, read through the [Lab TACC Policies](https://github.com/prestonlab/wiki/wiki/Lab-TACC-Policies). See below for tips on setting up your account on a TACC cluster.
 
 Of the various TACC clusters, Lonestar is generally the best fit for work in the lab. It's dedicated for Texas researchers and generally has shorter wait times than Stampede. We sometimes use Stampede as a backup cluster when Lonestar is under maintenance; maintenance periods happen once or twice a year and may last up to about a week.
 
