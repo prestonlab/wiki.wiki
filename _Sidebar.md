@@ -22,7 +22,7 @@
 
 * [Administration](https://github.com/prestonlab/wiki/wiki/Administration)
   * [RA Trainings](https://github.com/prestonlab/wiki/wiki/RAtrainings)
-  * [Lab technology administration](https://github.com/prestonlab/wiki/wiki/Administering-lab-technology)
+  * [Lab technology](https://github.com/prestonlab/wiki/wiki/Administering-lab-technology)
 
 * Running Experiments
   * [Standard Data Format](https://github.com/prestonlab/wiki/wiki/Standard-Data-Format)
