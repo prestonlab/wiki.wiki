@@ -1,4 +1,10 @@
+# Existing protocols
+
 Previously used sequences are documented on the lab server under `PrestonLab/BIC/Preston Protocols`.
+
+A subset of these protocols has been tested using a benchmark task (viewing of famous and non-famous faces during a one-back task) on the Skyra in NHB and the Vida in HDB, scanning the same person. These datasets are available on Corral under `/corral/utexas/prestonlab/scanner_qc`.
+
+# Documentation
 
 * [Siemens fMRI user guide](https://github.com/prestonlab/wiki/blob/master/fMRI_UserGuide.pdf) (pdf)
 * [Siemens MR reference handbook](https://github.com/prestonlab/wiki/blob/master/MRReferenceHandbook.pdf) (pdf)
