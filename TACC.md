@@ -162,7 +162,7 @@ scp -r mydir lonestar6:data
 
 instead of
 
-``bash
+```bash
 scp -r mydir mortonne@ls6.tacc.utexas.edu:/corral/utexas/prestonlab
 ```
 
