@@ -14,7 +14,6 @@
 
 * Statistics and Analysis
 
-  * [*Basic Statistics](https://github.com/prestonlab/wiki/wiki/Basic-Statistics)
   * [fMRI preprocessing](https://github.com/prestonlab/wiki/wiki/Running-basic-fMRI-preprocessing-using-BIDS-and-fMRIprep)
   * [fMRI methods](https://github.com/prestonlab/wiki/wiki/fMRI-Methods)
 
@@ -25,11 +24,7 @@
 * Running Experiments
   * [Standard Data Format](https://github.com/prestonlab/wiki/wiki/Standard-Data-Format)
   * [Developing fMRI scans](https://github.com/prestonlab/wiki/wiki/fMRI-Sequences)
-  * [*Recruitment](https://github.com/prestonlab/wiki/wiki/Recruitment)
   * [Participant Payment](https://github.com/prestonlab/wiki/wiki/Participant-Payment)
-  * [*Scheduling](https://github.com/prestonlab/wiki/wiki/Scheduling)
-  * [*Sona](https://github.com/prestonlab/wiki/wiki/Sona)
-  * [*Individual Studies](https://github.com/prestonlab/wiki/wiki/Studies)
   * [Eye Tracking](https://github.com/prestonlab/wiki/wiki/Eye-Tracking)
   * [Backing up data](https://github.com/prestonlab/wiki/wiki/Data-Backup)
 
