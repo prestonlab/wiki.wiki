@@ -20,7 +20,7 @@
   * [fMRI preprocessing](https://github.com/prestonlab/wiki/wiki/Running-basic-fMRI-preprocessing-using-BIDS-and-fMRIprep)
   * [fMRI methods](https://github.com/prestonlab/wiki/wiki/fMRI-Methods)
 
-* [Administration](https://github.com/prestonlab/wiki/wiki/Administration)
+* Administration
   * [RA Trainings](https://github.com/prestonlab/wiki/wiki/RAtrainings)
   * [Lab technology](https://github.com/prestonlab/wiki/wiki/Administering-lab-technology)
 
