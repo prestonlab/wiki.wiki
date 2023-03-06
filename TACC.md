@@ -65,15 +65,15 @@ Python virtual environments are a good way to isolate different projects. You ca
 * Use pip to install any other python packages you need
 * See [PyMVPA](https://github.com/prestonlab/wiki/wiki/Installing-PyMVPA) for instructions on installing PyMVPA
 
-Once the environment is set up, when logging into Stampede again, you only have to run the activate command (e.g., `. myenv/bin/activate`) to set up your python environment again with all your installed packages. You can put the activate command in your `.bashrc` file to run it automatically when  you log in.
+Once the environment is set up, when logging in again, you only have to run the activate command (e.g., `. myenv/bin/activate`) to set up your python environment again with all your installed packages. You can put the activate command in your `.bashrc` file to run it automatically when  you log in.
 
 
 ### Default file permissions
 
-It's also a good idea to set your `umask`. The `umask` defines the default permissions that new files you create will have. One reasonable way to set this is so you and your group (i.e., other people in the lab) will have read/write/execute permissions, while others will have read-only access. Add this line to your `~/.bashrc` file to set up those permissions:
+It's also a good idea to set your `umask`. The `umask` defines the default permissions that new files you create will have. One reasonable way to set this is so you and your group (i.e., other people in the lab) will have read/write/execute permissions, but others will not have access. Add this line to your `~/.bashrc` file to set up those permissions:
 
 ```bash
-umask 002
+umask 007
 ```
 
 The first number is the user (yourself), second is all users in your group (the lab), and third is others. Note that this is a "mask", so 0 means no restriction on permissions. 7 means complete restrictions, i.e., no read, write or execute permissions for those users. If you set `umask 002`, then people in the lab will be able to move or delete your files; collaborators not in the lab will be able to read them but not modify or delete them.
@@ -160,6 +160,12 @@ Now you can transfer files with much shorter commands. For example, to copy a di
 scp -r mydir lonestar6:data
 ```
 
+instead of
+
+``bash
+scp -r mydir mortonne@ls6.tacc.utexas.edu:/corral/utexas/prestonlab
+```
+
 
 # Working on TACC 
 
@@ -194,7 +200,7 @@ and have installed the ezlaunch python package.
 
 ## Copying data to and from work/scratch
 
-Stampede compute nodes cannot access Corral, so to work with data from Corral you will have to first copy your data to work or scratch. If working on scratch, you will then have to copy your results to Corral or work to save them for long term. The rsync program can make this easier by allowing you to copy just the files you need. Here's an example script:
+On some clusters, compute nodes cannot access Corral, so to work with data from Corral you will have to first copy your data to work or scratch. If working on scratch, you will then have to copy your results to Corral or work to save them for long term. The rsync program can make this easier by allowing you to copy just the files you need. Here's an example script:
 
 ```bash
 #!/bin/bash
