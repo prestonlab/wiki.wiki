@@ -4,6 +4,7 @@
   * [VPN](https://github.com/prestonlab/wiki/wiki/VPN)
   * [GitHub](https://github.com/prestonlab/wiki/wiki/GitHub)
   * [Colab](https://github.com/prestonlab/wiki/wiki/Colab)
+  * [Travel authorization](https://github.com/prestonlab/wiki/wiki/Travel-authorization)
 
 * Software
   * [MATLAB](https://github.com/prestonlab/wiki/wiki/MATLAB)
