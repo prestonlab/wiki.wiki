@@ -18,3 +18,4 @@ A subset of these protocols has been tested using a benchmark task (viewing of f
 * [Simultaneous multi-band BOLD imaging](https://www.cmrr.umn.edu/multiband/) (advanced BOLD scanning protocol from the Minnesota Center for Magnetic Resonance Research)
 * [Human connectome project recommendations](https://humanconnectome.org/hcp-protocols-ya-3t-imaging)
 * [Human connectome project scan details](https://humanconnectome.org/storage/app/media/documentation/s1200/HCP_S1200_Release_Appendix_I.pdf) (pdf)
+* [Multi-echo fMRI](https://tedana.readthedocs.io/en/stable/multi-echo.html)
