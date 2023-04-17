@@ -1,1 +1,1 @@
-The server is at: `smb://psyc-disk-p02.austin.utexas.edu`. The login is your EID and corresponding password.
+We use the Psychology Department Server mainly to store experiment documentation, code, and data. There is no set quota as far as I (NWM) know. The server uses the SMB protocol to serve files. It is located at: `smb://psyc-disk-p02.austin.utexas.edu`. The login is your EID and corresponding password.
