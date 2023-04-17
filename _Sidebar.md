@@ -1,6 +1,7 @@
 * Online resources
   * [TACC](https://github.com/prestonlab/wiki/wiki/TACC)
   * [Lab server](https://github.com/prestonlab/wiki/wiki/Lab-Server)
+  * [Psyc Department File Server](https://github.com/prestonlab/wiki/wiki/Psychology-Department-Server)
   * [MTurk](https://github.com/prestonlab/wiki/wiki/Mechanical-Turk)
   * [VPN](https://github.com/prestonlab/wiki/wiki/VPN)
   * [GitHub](https://github.com/prestonlab/wiki/wiki/GitHub)
