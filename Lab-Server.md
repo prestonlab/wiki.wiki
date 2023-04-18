@@ -16,6 +16,10 @@ You can also use a program like CyberDuck to access the server via FTP. You'll n
 
 Publicly accessible files are served from the `/var/www/html` directory. That directory has an `experimenters/$username` directory for every user. Make sure that any data you collect has permissions set so that "other" users cannot access it; otherwise, anyone online will be able to read those data.
 
+## Accessing external file servers
+
+SMB protocol access is supported by `samba-client`.
+
 ## Support
 
 While the lab admin can make many changes on the server, some support (such as server downtime) may require contacting UT IT services. Contact sysadmin@cns.utexas.edu.
