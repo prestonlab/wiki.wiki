@@ -12,5 +12,9 @@
 * Group-level statistics
   * Cluster correction
 
+Packages
+* [PyMVPA installation](https://github.com/prestonlab/wiki/wiki/Installing-PyMVPA)
+* [GLMsingle](https://github.com/cvnlab/GLMsingle)
+
 Resources
 * [Princeton Brainhack](https://brainhack-princeton.github.io/handbook/)
