@@ -5,7 +5,8 @@
 * Functional coupling analysis - FSL, Nilearn
   * Seed-based
   * PPI
-  * Betaseries
+  * Betaseries - Python scripts
+    * [Mindstorm](https://github.com/mortonne/mindstorm). `betaseries` (generic), `betaseries-bids` (for fMRIPrep output)
 * Multivariate analysis - Nilearn, PyMVPA2 (this is deprecated though)
   * Pattern classification
   * Representational similarity analysis
