@@ -2,7 +2,10 @@
   * Condition contrasts
   * Betaseries estimation
   * Parametric modulation
+* Functional coupling analysis
+  * Seed-based
   * PPI
+  * Betaseries
 * Multivariate analysis
   * Pattern classification
   * Representational similarity analysis
