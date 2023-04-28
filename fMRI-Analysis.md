@@ -6,3 +6,5 @@
 * Multivariate analysis
   * Pattern classification
   * Representational similarity analysis
+* Group-level statistics
+  * Cluster correction
