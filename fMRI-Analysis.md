@@ -16,5 +16,8 @@ Packages
 * [PyMVPA installation](https://github.com/prestonlab/wiki/wiki/Installing-PyMVPA)
 * [GLMsingle](https://github.com/cvnlab/GLMsingle)
 
+Example projects
+* [Tesser multivariate analysis of fMRIPrep preprocessed data](https://github.com/prestonlab/tesser/wiki/Analysis-protocol)
+
 Resources
 * [Princeton Brainhack](https://brainhack-princeton.github.io/handbook/)
