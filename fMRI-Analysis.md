@@ -11,3 +11,6 @@
   * Representational similarity analysis
 * Group-level statistics
   * Cluster correction
+
+Resources
+* [Princeton Brainhack](https://brainhack-princeton.github.io/handbook/)
