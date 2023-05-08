@@ -40,6 +40,8 @@ See [Lonestar 6 User Guide](https://portal.tacc.utexas.edu/user-guides/lonestar6
 
 ## Setting up a basic environment
 
+See [TACC's Bash Guide](https://docs.tacc.utexas.edu/tutorials/bashstartup/) for an overview of setting up a Bash environment.
+
 The following commands can be either run at the terminal after you ssh into the cluster, or placed in your `$HOME/.bashrc` file (you can edit it using a program like nano) so the commands will run automatically every time you ssh into the cluster.
 
 > Note: If you have made any changes to the `$HOME/.bashrc` file, and are running into problems that you need to diagnose, you can get a clean configuration by moving your existing file (e.g., `mv .bashrc dot_bashrc_backup`), logging out, and then logging back in.
