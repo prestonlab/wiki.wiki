@@ -1,3 +1,9 @@
+## Lab software
+
+Currently (as of 2023-05-08), lab software modules on TACC are stored in `/work/03206/mortonne/software/modules`.
+
+The lab's launch program (developed by Russell Poldrack and Neal Morton) is maintained on the [launch](https://github.com/prestonlab/launch) GitHub repository.
+
 ## Example of archiving data
 
 - `data/tofu_hr` to `archive/fmri/tofu_hr`
