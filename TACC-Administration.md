@@ -1,10 +1,12 @@
 ## Lab software
 
-Currently (as of 2023-05-08), lab software modules on TACC are stored in `/work/03206/mortonne/software/modules`.
+Currently (as of 2023-05-08), lab software modules on TACC are stored in `/work/03206/mortonne/software/modules`. These modules are designed to use TACC's [Lmod](https://www.tacc.utexas.edu/research/tacc-research/lmod/) system for managing dependencies.
 
 The lab's launch program (developed by Russell Poldrack and Neal Morton) is maintained on the [launch](https://github.com/prestonlab/launch) GitHub repository.
 
-Neal Morton's [MindStorm](https://github.com/mortonne/mindstorm) project contains some useful tools for estimating beta series images (see the `betaseries` and `betaseries-bids` scripts) and running representational similarity analysis (see the `mindstorm.prsa` module).
+The [archive](https://github.com/prestonlab/archive) project by Neal Morton and Ata Karagoz contains some scripts to help with archiving data. See [data backup](https://github.com/prestonlab/wiki/wiki/Data-Backup) for examples of using `backup_raw.sh` and `split-files`.
+
+Neal Morton's [MindStorm](https://github.com/mortonne/mindstorm) project contains some useful tools for estimating beta series images (see the `betaseries` and `betaseries-bids` scripts) and running representational similarity analysis (see the `mindstorm.prsa` module). Please cite the [repository](https://doi.org/10.5281/zenodo.4248135) if you use it.
 
 ## Example of archiving data
 
