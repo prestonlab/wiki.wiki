@@ -4,6 +4,8 @@ Currently (as of 2023-05-08), lab software modules on TACC are stored in `/work/
 
 The lab's launch program (developed by Russell Poldrack and Neal Morton) is maintained on the [launch](https://github.com/prestonlab/launch) GitHub repository.
 
+Neal Morton's [MindStorm](https://github.com/mortonne/mindstorm) project contains some useful tools for estimating beta series images (see the `betaseries` and `betaseries-bids` scripts) and running representational similarity analysis (see the `mindstorm.prsa` module).
+
 ## Example of archiving data
 
 - `data/tofu_hr` to `archive/fmri/tofu_hr`
