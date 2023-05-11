@@ -48,8 +48,8 @@ Developed based on the CMRR multiband sequences. Has multiband EPI scans with 3 
 Conclusions from initial analysis of test data using the slice task:
 * T1 MPRAGE 0.8 mm iso: looks great; should improve FreeSurfer reconstruction accuracy, especially in separating gray matter and dura matter. 
   * Recommended for adults, but probably not for kids given that they are more likely to move during the scan and cause artifacts.
-* T2 SPACE 0.8 mm iso: looks good for the most part, but has ghosting in the X direction. May need to make changes to the field of view to fix this, or may have just been an issue with that one scan. May need further development, but if used in a study, can always fall back to just using the T1 MPRAGE if quality is poor. 
-  * Not necessarily recommended, but worth considering.
+* T2 SPACE 0.8 mm iso: looks good for the most part, but has ghosting in the X direction. May need to make changes to the field of view to fix this, or may have just been an issue with that one scan. May need further development, but if used in a study, can always fall back to just using the T1 MPRAGE if quality is poor. Will improve FreeSurfer reconstruction somewhat if available.
+  * Provisionally recommended, but may need development.
 * Spin-echo EPI fieldmap: looks great, with less noise outside of the brain compared to phase difference fieldmaps. Unwarping using fMRIPrep appears to be accurate. Will have a better sense of this after running secondary analysis. 
   * Provisionally recommended.
 * Multi-echo EPI BOLD: single-band images look great, but the multi-band scans are very poor SNR. It looks like signal is good in areas nearer to the head coils; I believe that is consistent with problems with GRAPPA, which has a higher factor than we've used before (3 compared to 2). Multi-echo is likely untenable on the Vida. 
