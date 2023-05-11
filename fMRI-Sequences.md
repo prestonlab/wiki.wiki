@@ -31,16 +31,16 @@ Specific protocols
 
 USER/Preston Lab/Skyra port
 
-Done by Neal Morton before the Vida had support for CMRR sequences.
+Done by Neal Morton before the Vida had support for CMRR sequences, in an attempt to recreate them using Siemens product scans. Not recommended to use, as we now can run the native CMRR sequences, which may have some improvements. Also, CMRR scans can save out single-band reference images, which the product scans do not save out. QC scans using the slice task have been run, and similar SNR to the Vida with CMRR scans was verified.
 
 ### Automatic import of Skyra scans
 
 USER/Preston Lab/kidrep_*.
 
-Done by Julie DiCarlo after installing the CMRR multiband sequences.
+Done by Julie DiCarlo after installing the CMRR multiband sequences. The import seemed to work without problems. QC scans using the slice task have been run, and similar SNR to the Vida with CMRR scans was verified.
 
 ### Multiecho scans
 
 USER/Preston Lab/fMRI/Multiecho
 
-Developed by Neal Morton based on the CMRR multiband sequences.
+Developed by Neal Morton based on the CMRR multiband sequences. Has multiband EPI scans with 3 echoes. Also includes spin-echo based fieldmap scans for unwarping of EPI scans. Also includes higher resolution anatomical scans (T1 MPRAGE and T2 SPACE) with 0.8 mm isometric resolution.
