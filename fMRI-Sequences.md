@@ -22,3 +22,25 @@ Specific protocols
 * [Human connectome project recommendations](https://humanconnectome.org/hcp-protocols-ya-3t-imaging)
 * [Human connectome project scan details](https://humanconnectome.org/storage/app/media/documentation/s1200/HCP_S1200_Release_Appendix_I.pdf) (pdf)
 * [Multi-echo fMRI](https://tedana.readthedocs.io/en/stable/multi-echo.html)
+
+# Scan development log
+
+## Vida scan development
+
+### Manual port of Skyra scans
+
+USER/Preston Lab/Skyra port
+
+Done by Neal Morton before the Vida had support for CMRR sequences.
+
+### Automatic import of Skyra scans
+
+USER/Preston Lab/kidrep_*.
+
+Done by Julie DiCarlo after installing the CMRR multiband sequences.
+
+### Multiecho scans
+
+USER/Preston Lab/fMRI/Multiecho
+
+Developed by Neal Morton based on the CMRR multiband sequences.
