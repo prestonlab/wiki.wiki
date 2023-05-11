@@ -44,3 +44,13 @@ Done after installing the CMRR multiband sequences. The import seemed to work wi
 USER/Preston Lab/fMRI/Multiecho
 
 Developed based on the CMRR multiband sequences. Has multiband EPI scans with 3 echoes. Also includes spin-echo based fieldmap scans for unwarping of EPI scans. Also includes higher resolution anatomical scans (T1 MPRAGE and T2 SPACE) with 0.8 mm isometric resolution.
+
+Conclusions from initial analysis of test data using the slice task:
+* T1 MPRAGE 0.8 mm iso: looks great; should improve FreeSurfer reconstruction accuracy, especially in separating gray matter and dura matter. 
+  * Recommended for adults, but probably not for kids given that they are more likely to move during the scan and cause artifacts.
+* T2 SPACE 0.8 mm iso: looks good for the most part, but has ghosting in the X direction. May need to make changes to the field of view to fix this, or may have just been an issue with that one scan. May need further development, but if used in a study, can always fall back to just using the T1 MPRAGE if quality is poor. 
+  * Not necessarily recommended, but worth considering.
+* Spin-echo EPI fieldmap: looks great, with less noise outside of the brain compared to phase difference fieldmaps. Unwarping using fMRIPrep appears to be accurate. Will have a better sense of this after running secondary analysis. 
+  * Provisionally recommended.
+* Multi-echo EPI BOLD: single-band images look great, but the multi-band scans are very poor SNR. It looks like signal is good in areas nearer to the head coils; I believe that is consistent with problems with GRAPPA, which has a higher factor than we've used before (3 compared to 2). Multi-echo is likely untenable on the Vida. 
+  * Not recommended for use. A similar protocol with a lower GRAPPA factor will likely be workable on the Prisma.
