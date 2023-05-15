@@ -18,6 +18,7 @@ Neal Morton's [MindStorm](https://github.com/mortonne/mindstorm) project contain
 	- split files into 10G chunks - done
 		- `cd ~/scratch/transfer/tofu_hr`
 		- `split-files -b 10G *.tar.gz`
+        - sha256sum * > sha256sum.txt
 	- copy to Ranch - done
 		- `scp -r $SCRATCH/transfer/tofu_hr mortonne@ranch.tacc.utexas.edu:stornext/archive/fmri`
 		- (on Ranch) `chmod -R 770 stornext/archive/fmri/tofu_hr`
