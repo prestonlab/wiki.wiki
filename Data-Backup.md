@@ -68,7 +68,7 @@ tar -tf archive_file.tar.gz # list all files in an archive
 
 ## Ranch
 
-Ranch has a huge amount of storage, but is harder to use. To make backup up there easier, the lab has a designated data manager to handle copying data from Corral to Ranch. Only data in the `/corral-repl/utexas/prestonlab/raw` directory will be backed up.
+Ranch has a huge amount of storage, but is harder to use. To make backup up there easier, the lab has a designated data manager to handle copying data from Corral to Ranch. Data on Corral should be staged in the `/corral-repl/utexas/prestonlab/raw` directory and can be uploaded using the [backup-raw](https://github.com/prestonlab/archive/blob/main/bin/backup_raw.sh) scripts. This is not currently configured to run automatically so you're responsible for running this backup script. There are plans to implement an automated system for scheduling these backups in the future.
 
 ## Psychology Department Server
 
