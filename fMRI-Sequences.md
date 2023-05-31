@@ -27,11 +27,15 @@ Specific protocols
 
 ## Vida scan development
 
+### Test of existing Skyra scans
+
+Scan QC data were collected using the famous faces task on the Skyra using our existing 1.7 mm iso 2 s TR BOLD scans. QC data are on corral: `scanner_qc/rawdata/sub-01S`.
+
 ### Manual port of Skyra scans (2023-04, Neal Morton)
 
 USER/Preston Lab/fMRI/Skyra port
 
-Done before the Vida had support for CMRR sequences, in an attempt to recreate them using Siemens product scans. Not recommended to use, as we now can run the native CMRR sequences, which may have some improvements. Also, CMRR scans can save out single-band reference images, which the product scans do not save out. QC scans using the slice task have been run, and similar SNR to the Vida with CMRR scans was verified. QC data are on Corral: `scanner_qc/rawdata/sub-01V`.
+Done before the Vida had support for CMRR sequences, in an attempt to recreate them using Siemens product scans. Not recommended to use, as we now can run the native CMRR sequences, which may have some improvements. Also, CMRR scans can save out single-band reference images, which the product scans do not save out. QC scans using the famous faces task have been run, and similar SNR to the Vida with CMRR scans was verified. QC data are on Corral: `scanner_qc/rawdata/sub-01V`.
 
 ### Automatic import of Skyra scans (2023-04, Julie DiCarlo)
 
