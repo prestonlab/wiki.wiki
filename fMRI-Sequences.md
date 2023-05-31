@@ -51,9 +51,9 @@ Developed based on the CMRR multiband sequences. Has multiband EPI scans with 3 
 
 Conclusions from initial analysis of test data using the slice task:
 * T1 MPRAGE 0.8 mm iso: looks great; should improve FreeSurfer reconstruction accuracy, especially in separating gray matter and dura matter. 
-  * Recommended for adults, but probably not for kids given that they are more likely to move during the scan and cause artifacts.
-* T2 SPACE 0.8 mm iso: looks good for the most part, but has ghosting in the X direction. May need to make changes to the field of view to fix this, or may have just been an issue with that one scan. May need further development, but if used in a study, can always fall back to just using the T1 MPRAGE if quality is poor. Will improve FreeSurfer reconstruction somewhat if available.
-  * Provisionally recommended, but may need development.
+  * Recommended for adults, but maybe not for kids given that they are more likely to move during the scan and cause artifacts. Huth's lab uses a MEMPRAGE protocol instead; that might be worth looking into as an alternative. But this is a solid scan for cortical segmentation and anatomical registration.
+* T2 SPACE 0.8 mm iso: looks good for the most part, but looks a bit noisier than the 1 mm version. May need further development, but if used in a study, can always fall back to just using the T1 MPRAGE if quality is poor. May improve FreeSurfer reconstruction somewhat if available, but test results were mixed. For some reason, FreeSurfer cuts the cortical boundaries very close when using the highres T2 images, resulting in unrealistically thin cortical ribbons.
+  * Optional (if time is available); may need development to optimize it. The highres T1 MPRAGE is probably enough by itself.
 * Spin-echo EPI fieldmap: looks great, with less noise outside of the brain compared to phase difference fieldmaps. Unwarping using fMRIPrep appears to be accurate. Will have a better sense of this after running secondary analysis. 
   * Provisionally recommended.
 * Multi-echo EPI BOLD: single-band images look great, but the multi-band scans are very poor SNR. It looks like signal is good in areas nearer to the head coils; I believe that is consistent with problems with GRAPPA, which has a higher factor than we've used before (3 compared to 2). Multi-echo is likely untenable on the Vida. 
@@ -61,3 +61,18 @@ Conclusions from initial analysis of test data using the slice task:
 
 QC data are on Corral: `scanner_qc/rawdata/sub-01E`.
 
+### Zoo task scan development (2023-05, Neal Morton and Omer Ashmaig)
+
+This set of scans are a combination of the lab's 1.7 mm iso EPI protocol and recently developed anatomical scans. It includes:
+
+* T1 MPRAGE 0.8 mm iso (recently developed)
+* T2 coronal (ported from Skyra)
+* Phase-difference fieldmap (ported from Skyra; included while still evaluating the spin-echo protocol)
+* Spin-echo EPI fieldmap (recently developed)
+* EPI BOLD (ported from Skyra)
+
+3D distortion correction is enabled for all scans.
+
+### Plans for Prisma scan optimization (2023-06)
+
+The main plan is to run different versions of EPI scans, including multi-echo EPI scans. It may also be worthwhile to look into using a MEMPRAGE scan instead of an MPRAGE. The Huth lab may have advice on this last point. Multiple labs at UT may be interested in multi-echo EPI development; the Dunsmoor lab in particular has expressed interest in the results of our development work.
