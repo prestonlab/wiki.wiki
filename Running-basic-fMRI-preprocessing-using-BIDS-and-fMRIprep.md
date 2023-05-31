@@ -19,6 +19,7 @@ General resources:
 * [Singularity](https://containers-at-tacc.readthedocs.io/en/latest/singularity/01.singularity_basics.html) - helpful for running complex software like fMRIprep. Instead of installing the programs it needs manually, download a "container" that includes all dependencies. Singularity can be used on TACC to run these containers, and containers are available for many programs like fMRIprep, MRIqc, and BIDS-Validator. Images for some programs are available at `/work/03206/mortonne/software/images`.
 
 Examples:
+* [Sardonyx](https://github.com/prestonlab/sardonyx) - an example of converting two studies to BIDS and running fMRIPrep.
 * [Tesser](https://github.com/prestonlab/tesser) - an example of a full analysis using BIDS fMRIprep. Includes examples of converting scan DICOMs to BIDS format using HeuDiConv and converting behavioral data to BIDS-formatted events files. Also includes examples of using fMRIprep output to run searchlight analyses.
 * [Bender](https://github.com/prestonlab/bender) - another example of BIDS conversion using HeuDiConv.
 
