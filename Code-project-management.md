@@ -181,7 +181,7 @@ In this way, you can use the best tools available for local code development (e.
 
 ## Publishing code
 
-Publishing code alongside published papers can dramatically increase the reproducibility of your work, by making the exact calculations available. Planning from the beginning to publish code can also encourage using best coding practices and making sure to test and document your code properly. Using best practices helps build confidence in your research, both for yourself and among other members of the scientific community, and makes things much easier when it comes time to revise a paper or plan a follow-up project.
+Publishing code alongside published papers can dramatically increase the reproducibility of your work, by making the exact calculations available. Planning from the beginning to publish code can also encourage using best coding practices and making sure to test and document your code properly. Using best practices helps build confidence in your research, both for yourself and among other members of the scientific community. Having a well-organized and documented project can also make things much easier for you when it comes time to revise a paper or plan a follow-up project.
 
 The simplest method of publishing is to just change the GitHub project's visibility from private to public in Settings, and share the GitHub project URL in your paper.
 
