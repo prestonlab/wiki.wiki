@@ -126,3 +126,31 @@ garnet-rename-subjects --help
 That should print out information about how to call the script.
 
 Once you've installed your package, scripts and notebooks can call functions defined in your modules, using the same syntax as for third-party packages. For example, the Sardonyx function `get_subjects` can be called by installing Sardonyx using pip, importing the module (e.g., `from sardonyx import task`), and then calling the function (e.g., `subjects = task.get_subjects("garnet")`). It's generally best to place function definitions in a module, rather than in a notebook or a standalone script, so that you can easily call the functions from anywhere by importing your module.
+
+## Running code on TACC (or anywhere)
+
+First, get a clone of your project on Lonestar or whichever cluster you're using. You can place the project anywhere, but we have had some problems with running git on the WORK filesystem. It's a specialized distributed filesystem designed to work well on a cluster, and it hasn't always played well with git. Cloning to your home directory should work well.
+
+For example:
+
+```bash
+mkdir -p ~/analysis
+cd ~/analysis
+git clone git@github.com:prestonlab/sardonyx.git
+```
+
+There are multiple ways to clone projects, depending on what your authentication settings are on GitHub. One nice option is to set up passwordless authentication using ssh keys. First, get your key on the computer/cluster you want to clone to using `cat ~/.ssh/id_rsa.pub`. Then go to your account settings on GitHub and add that key in the "SSH and GPG Keys" section. After it's been added, you should be able to clone a project using the SSH method (e.g., `git clone git@github.com:prestonlab/sardonyx.git`) without signing in.
+
+Next, activate the version of Python you want to use. If possible, make this close to the local development environment that you set up previously. For example, run `module load python3/3.9.7` on Lonestar6 to load version 3.9.7. Use this version of Python to set up a virtual environment, this time on the cluster, for example `python -m venv venv`. The virtual environment is just a directory, which can be placed anywhere and moved around. Place it wherever is convenient for your project. If you're collaborating on a project, one option is to place it on work so that your collaborators can also activate it and you can use the same Python setup. As with your local virtual environment, activate the environment using `. venv/bin/activate` and deactivate using `deactivate`.
+
+Finally, you can install your project and its dependencies using pip.
+
+```bash
+pip install -e [path to my cloned project]
+```
+
+You should now be ready to run your libraries and scripts the cluster. 
+
+To continue developing code, make changes on your local computer and test them out there. Copying sample data from TACC is often helpful for this; for example, you can copy one participant's imaging data to your computer and test out analyses on that. Then commit and push them to GitHub (your IDE should have features for doing this). Then, on the cluster, change directory to your cloned project and run `git pull` to get your latest changes. If you've added any new modules or scripts, you'll need to run `pip install -e [path to project]` again. If the dependencies haven't changed, you can add the `--no-deps` flag to just install the new code without checking on the dependencies, which takes a little time.
+
+In this way, you always use the best environment available for code development (e.g., an IDE like PyCharm or VS Code), and you never run any code that isn't tracked on GitHub. This can give you confidence knowing exactly how each analysis was run. If you later discover a bug in your code, you'll be able to tell exactly when that bug was introduced and when it was fixed.
