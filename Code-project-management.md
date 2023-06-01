@@ -168,10 +168,12 @@ To continue developing code, make changes on your local computer and test them o
 #
 # myscript.sh
 
+# data_dir=/corral/utexas/prestonlab/sardonyx
 data_dir=$1
+...
 ```
 
-Then you can run the script with something like `myscript.sh /corral/utexas/prestonlab/sardonyx` on TACC and something like `myscript.sh ~/data/sardonyx` on your local computer, so that it works in either location without having to modify the script. This also makes code much easier to share, because the person you're sharing with can just indicate where the data are stored on their system when running each of your scripts instead of having to edit each script.
+This indicates that the `data_dir` variable will be set to the first input argument supplied when calling the script. You can run the script with something like `myscript.sh /corral/utexas/prestonlab/sardonyx` on TACC and something like `myscript.sh ~/data/sardonyx` on your local computer, so that it works in either location without having to modify the script. This also makes code much easier to share, because the person you're sharing with can just indicate where the data are stored on their system when running each of your scripts instead of having to edit each script individually.
 
 After testing out your code changes locally, commit and push code changes to GitHub (your IDE should have features for doing this). Then, on the cluster, change directory to your cloned project and run `git pull` to get your latest changes. If you've added any new modules or scripts, you'll need to run `pip install -e [path to project]` again. If the dependencies haven't changed, you can add the `--no-deps` flag to just install the new code without checking on the dependencies, so it will run faster.
 
