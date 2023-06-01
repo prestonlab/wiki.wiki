@@ -2,7 +2,9 @@
 
 Code is often much easier to develop and test locally, where you can install and run any software you want. This workflow sets things up so that you develop code locally and then run it on a TACC resource like Lonestar 6. By working locally, you can use an integrated development environment (IDE) to help you develop your code. It can make a lot of things easier with features like checking your code syntax and looking up documentation for you. 
 
-Part of the workflow is setting up a Python package that can quickly be installed anywhere you want. All the code will be tracked on GitHub, so you'll always be able to look up what changes have been made and when; this can be really useful during large analysis projects like fMRI data analysis, which can take a long time. This also makes code easy to share, so that you can invite other people to contribute code or give feedback.
+Part of the workflow is setting up a Python package that can quickly be installed anywhere you want. All the code will be tracked on GitHub, so you'll always be able to look up what changes have been made and when; this can be really useful during large analysis projects like fMRI data analysis, which can take a long time. This also makes code easy to share, so that you can invite other people to contribute code or give feedback. And it makes transferring work between clusters (sometimes necessary when there is downtime for maintenance or cluster decommissioning) much easier.
+
+This workflow was developed by Neal Morton on 2023-06-01 based on experience with many complex Python analysis packages and work on multiple clusters, along with recommendations from various Python development experts. Python development best practices are still evolving, but this procedure should remain sensible for some time.
 
 ## Initial setup
 
@@ -18,7 +20,7 @@ Part of the workflow is setting up a Python package that can quickly be installe
 There are three general ways to write Python code:
 * Scripts to be called from the command line. You probably already use some scripts that are written in Python (for example, launch is a Python program). If you're running some analysis on a cluster like Lonestar 6, you probably need to write a script.
 * Notebooks that are run using Jupyter/Jupyter Lab. This is a good way to explore and visualize data. It's also a great way to handle the "last mile" of analysis, where you've already done most of the computation necessary and just want to do things like run statistical tests and make figures for presenting your results.
-* Libraries that contain Python functions and classes. A good rule of thumb is that any code that's used multiple times should be in a function, and generally functions should be placed in libraries for easy reuse. This allows you to write a function once and call it from multiple scripts or notebooks. Once you set up a package, you can call functions in your library just like you do from third-party libraries, using commands like `from mypackage import library; result = library.myfunction(x, y, z)`.
+* Modules that contain Python functions and classes. A good rule of thumb is that any code that's used multiple times should be in a function, and generally functions should be placed in modules for easy reuse. This allows you to write a function once and call it from multiple scripts or notebooks. Once you set up a package, you can call functions in your module just like you do from third-party libraries, using commands like `from mypackage import module; result = module.myfunction(x, y, z)`.
 
 Here's a structure that has worked well for multiple projects:
 
@@ -40,7 +42,7 @@ Here's a structure that has worked well for multiple projects:
 ├── venv
 ```
 
-The `pyproject.toml` file gives metadata about the project and specifies how to install it. For example:
+The `pyproject.toml` file gives metadata about the project and specifies how to install it. See [SetupTools documentation](https://setuptools.pypa.io/en/latest/userguide/pyproject_config.html) for details. For example:
 
 ```bash
 [project]
@@ -69,6 +71,8 @@ dependencies = [
 requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
 ```
+
+There are multiple tools for installing Python packages. The most common is called SetupTools, and it's what we'll use here. The `[build-system]` section in the example above tells Python how to take code for a package and install it into a Python environment.
 
 Once your build system and dependencies are specified in `pyproject.toml`, you can install your project by running `pip install -e .`. This will install a package, if you've created one, and any dependencies you listed in the `pyproject.toml` file. You'll re-run this any time you add new package files or scripts. There isn't really anything to install yet, but we'll get to that next. The `-e` flag stands for `editable`. It's really useful when developing code, because it makes it so you can make edits to the code and have them be "installed" automatically without you having to rerun `pip install`. You still need to rerun `pip install`, however, when you add a new script or module.
 
