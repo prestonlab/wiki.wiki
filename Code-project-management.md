@@ -27,6 +27,7 @@ There are three general ways to write Python code:
 Here's a structure that has worked well for multiple projects:
 
 ```bash
+myproject
 ├── LICENSE
 ├── README.md
 ├── bin [optional]
