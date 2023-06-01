@@ -125,13 +125,13 @@ As shown in this example, the location of the function to use is given through `
 pip install -e .
 ```
 
-When that runs, you should be able to see the script:
+After installation, you should be able to run the script:
 
 ```bash
 garnet-rename-subjects --help
 ```
 
-That should print out information about how to call the script.
+All scripts set up using click support the `--help` option. That should print out information about how to call the script.
 
 Once you've installed your package, scripts and notebooks can call functions defined in your modules, using the same syntax as for third-party packages. For example, the Sardonyx function `get_subjects` can be called by installing Sardonyx using pip, importing the module (e.g., `from sardonyx import task`), and then calling the function (e.g., `subjects = task.get_subjects("garnet")`). It's generally best to place function definitions in a module, rather than in a notebook or a standalone script, so that you can easily call the functions from anywhere by importing your module.
 
