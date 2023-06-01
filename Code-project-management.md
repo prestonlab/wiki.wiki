@@ -119,7 +119,7 @@ To make this script work, we need to also specify in the `pyproject.toml` file t
 garnet-rename-subjects = "sardonyx.raw:garnet_rename_subjects"
 ```
 
-Now, we need to reinstall the package by running:
+As shown in this example, the location of the function to use is given through `package.module:function` syntax. On the left side is the name that we want the installed script to have. Now, we need to reinstall the package by running:
 
 ```bash
 pip install -e .
