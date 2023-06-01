@@ -159,6 +159,8 @@ pip install -e [path to my cloned project]
 
 You should now be ready to run your libraries and scripts on the cluster. 
 
+## Making code changes
+
 To continue developing code, make changes on your local computer and test them out there. Copying sample data to you local computer is often helpful for this; for example, you can copy one participant's imaging data to your computer and test out analyses on that. 
 
 After testing out your code changes locally, commit and push code changes to GitHub (your IDE should have features for doing this). Then, on the cluster, change directory to your cloned project and run `git pull` to get your latest changes. If you've added any new modules or scripts, you'll need to run `pip install -e [path to project]` again. If the dependencies haven't changed, you can add the `--no-deps` flag to just install the new code without checking on the dependencies, so it will run faster.
