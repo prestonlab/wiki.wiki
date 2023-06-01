@@ -27,8 +27,8 @@ Here's a structure that has worked well for multiple projects:
 ├── LICENSE
 ├── README.md
 ├── bin [optional]
-│   myproject-script1
-│   myproject-script2
+│   └── myproject-script1
+│   └── myproject-script2
 ├── jupyter
 │   └── mynotebook1.ipynb
 ├── pyproject.toml
@@ -36,8 +36,8 @@ Here's a structure that has worked well for multiple projects:
 ├── src
 │   ├── myproject
 │   │   ├── __init__.py
-│   │   ├── mymodule1
-│   │   ├── mymodule2
+│   │   ├── mymodule1.py
+│   │   ├── mymodule2.py
 ├── venv
 ```
 
@@ -71,7 +71,7 @@ requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
 ```
 
-If you will be writing Bash scripts also, you may need to include a `bin` subdirectory and a `setup.py` file. This example file will install any scripts starting with `myproject` found in the `bin` directory, including shell scripts:
+If you will be writing Bash scripts also, you can include a `bin` subdirectory to hold the scripts and a `setup.py` file to indicate how to install them. This example file will install any scripts starting with `myproject` found in the `bin` directory, including shell scripts:
 
 ```bash
 import setuptools
@@ -80,3 +80,49 @@ import glob
 scripts = glob.glob('bin/myproject-*')
 setuptools.setup(scripts=scripts)
 ```
+
+Library code goes in the `src/myproject` directory. This can be split up into multiple modules. For example, you might have a `raw.py` module that contains functions to help with reading raw data and converting it to BIDS format, and a `task.py` module with functions to load and analyze behavioral data.
+
+Python scripts can be placed in any of these modules. The [click](https://click.palletsprojects.com) package is really useful for setting up Python command line scripts. Take this script from the Sardonyx project for example:
+
+```python
+# sardonyx/src/sardonyx/raw.py
+from pathlib import Path
+import click
+
+@click.command()
+@click.argument("raw_dir", type=click.Path())
+def garnet_rename_subjects(raw_dir):
+    """Rename garnet participants."""
+    raw_dir = Path(raw_dir)
+    for old_path in raw_dir.iterdir():
+        old_name = str(old_path.name)
+        new_name = "_".join(old_name.split("_")[:2])
+        new_path = old_path.parent / new_name
+        old_path.rename(new_path)
+```
+
+This simple function takes in a directory and renames the subdirectories to remove subject initials. The `@click` statements at the top indicate that this function should also be callable as a command line script, and specify what arguments the user needs to specify.
+
+To make this script work, we need to also specify in the `pyproject.toml` file that it should be installed as a script, by adding/editing a section called `[project.scripts]`:
+
+```bash
+[project.scripts]
+garnet-rename-subjects = "sardonyx.raw:garnet_rename_subjects"
+```
+
+Now, we need to reinstall the package by running:
+
+```bash
+pip install -e .
+```
+
+When that runs, you should be able to see the script:
+
+```bash
+garnet-rename-subjects --help
+```
+
+That should print out information about how to call the script.
+
+Once you've installed your package, scripts and notebooks can call functions defined in your modules, using the same syntax as for third-party packages. For example, the Sardonyx function `get_subjects` can be called by installing Sardonyx using pip, importing the module (e.g., `from sardonyx import task`), and then calling the function (e.g., `subjects = task.get_subjects("garnet")`). It's generally best to place function definitions in a module, rather than in a notebook or a standalone script, so that you can easily call the functions from anywhere by importing your module.
