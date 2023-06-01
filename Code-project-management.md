@@ -1,8 +1,10 @@
 # Managing Python and Bash code projects for data analysis
 
-Code is often much easier to develop and test locally, where you can install and run any software you want. This workflow sets things up so that you develop code locally and then run it on a TACC resource like Lonestar 6. By working locally, you can use an integrated development environment (IDE) to help you develop your code. It can make a lot of things easier with features like checking your code syntax and looking up documentation for you. 
+Code is often much easier to develop and test locally, where you can install and run any software you want. This workflow sets things up so that you develop code locally and then run it on a cluster Lonestar 6. By working locally, you can use an integrated development environment (IDE) to help you develop your code. It can make a lot of things easier with features like checking your code syntax and looking up documentation for you. 
 
 Part of the workflow is setting up a Python package that can quickly be installed anywhere you want. All the code will be tracked on GitHub, so you'll always be able to look up what changes have been made and when; this can be really useful during large analysis projects like fMRI data analysis, which can take a long time. This also makes code easy to share, so that you can invite other people to contribute code or give feedback. And it makes transferring work between clusters (sometimes necessary when there is downtime for maintenance or cluster decommissioning) much easier.
+
+These instructions assume basic familiarity with Bash, Git, and GitHub.
 
 This workflow was developed by Neal Morton on 2023-06-01 based on experience with many complex Python analysis packages and work on multiple clusters, along with recommendations from various Python development experts. Python development best practices are still evolving, but this procedure should remain sensible for some time.
 
@@ -42,7 +44,7 @@ Here's a structure that has worked well for multiple projects:
 ├── venv
 ```
 
-The `pyproject.toml` file gives metadata about the project and specifies how to install it. See [SetupTools documentation](https://setuptools.pypa.io/en/latest/userguide/pyproject_config.html) for details. For example:
+The `__init__.py` can be just an empty file; it marks `myproject` as a Python package. The `pyproject.toml` file gives metadata about the project and specifies how to install it. See [SetupTools documentation](https://setuptools.pypa.io/en/latest/userguide/pyproject_config.html) for details. For example:
 
 ```bash
 [project]
@@ -134,7 +136,7 @@ Once you've installed your package, scripts and notebooks can call functions def
 
 ## Running code on TACC (or anywhere)
 
-First, get a clone of your project on Lonestar or whichever cluster you're using. You can place the project anywhere, but we have had some problems with running git on the WORK filesystem. It's a specialized distributed filesystem designed to work well on a cluster, and it hasn't always played well with git. Cloning to your home directory should work well.
+First, get a clone of your project on Lonestar or whichever cluster you're using. You can place the project anywhere, but we have had some problems with running git on the WORK filesystem. It's a specialized distributed filesystem designed to work well on a cluster, and it hasn't always played well with git. Cloning to your home directory should work well, and Corral will probably also work without issues.
 
 For example:
 
@@ -154,9 +156,9 @@ Finally, you can install your project and its dependencies using pip.
 pip install -e [path to my cloned project]
 ```
 
-You should now be ready to run your libraries and scripts the cluster. 
+You should now be ready to run your libraries and scripts on the cluster. 
 
-To continue developing code, make changes on your local computer and test them out there. Copying sample data from TACC is often helpful for this; for example, you can copy one participant's imaging data to your computer and test out analyses on that. Then commit and push them to GitHub (your IDE should have features for doing this). Then, on the cluster, change directory to your cloned project and run `git pull` to get your latest changes. If you've added any new modules or scripts, you'll need to run `pip install -e [path to project]` again. If the dependencies haven't changed, you can add the `--no-deps` flag to just install the new code without checking on the dependencies, which takes a little time.
+To continue developing code, make changes on your local computer and test them out there. Copying sample data to you local computer is often helpful for this; for example, you can copy one participant's imaging data to your computer and test out analyses on that. Then commit and push them to GitHub (your IDE should have features for doing this). Then, on the cluster, change directory to your cloned project and run `git pull` to get your latest changes. If you've added any new modules or scripts, you'll need to run `pip install -e [path to project]` again. If the dependencies haven't changed, you can add the `--no-deps` flag to just install the new code without checking on the dependencies, so it will run faster.
 
 In this way, you always use the best environment available for code development (e.g., an IDE like PyCharm or VS Code), and you never run any code that isn't tracked on GitHub. This can give you confidence knowing exactly how each analysis was run. If you later discover a bug in your code, you'll be able to tell exactly when that bug was introduced and when it was fixed.
 
