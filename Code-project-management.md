@@ -161,10 +161,20 @@ You should now be ready to run your libraries and scripts on the cluster.
 
 ## Making code changes
 
-To continue developing code, make changes on your local computer and test them out there. Copying sample data to you local computer is often helpful for this; for example, you can copy one participant's imaging data to your computer and test out analyses on that. 
+To continue developing code, make changes on your local computer and test them out there. Copying sample data to you local computer is often helpful for this; for example, you can copy one participant's imaging data to your computer and test out analyses on that. It's a good idea to write your scripts to avoid "hard coding". For example, if you have a shell script that hard-codes the location of the data (e.g., `/corral/utexas/prestonlab/sardonyx`), then this script will need to be edited before you can test it out locally. For flexibility, you can instead write the script so it takes the data directory as an input. For example:
+
+```bash
+#!/bin/bash
+#
+# myscript.sh
+
+data_dir=$1
+```
+
+Then you can run the script with something like `myscript.sh /corral/utexas/prestonlab/sardonyx` on TACC and something like `myscript.sh ~/data/sardonyx` on your local computer, so that it works in either location without having to modify the script. This also makes code much easier to share, because the person you're sharing with can just indicate where the data are stored on their system when running each of your scripts instead of having to edit each script.
 
 After testing out your code changes locally, commit and push code changes to GitHub (your IDE should have features for doing this). Then, on the cluster, change directory to your cloned project and run `git pull` to get your latest changes. If you've added any new modules or scripts, you'll need to run `pip install -e [path to project]` again. If the dependencies haven't changed, you can add the `--no-deps` flag to just install the new code without checking on the dependencies, so it will run faster.
 
-In this way, you can use the best tools available for local code development (e.g., an IDE like PyCharm or VS Code), and you never run any code that isn't tracked on GitHub. This can give you confidence knowing exactly how each analysis was run. If you later discover a bug in your code, you'll be able to tell exactly when that bug was introduced and when it was fixed.
+In this way, you can use the best tools available for local code development (e.g., an IDE like PyCharm or VS Code), and you never run any code that isn't tracked on GitHub. This can give you confidence knowing exactly how each analysis was run. If you later discover a bug in your code, you'll be able to tell exactly when that bug was introduced and when it was fixed. You'll also be in good position to publish your code alongside any papers you publish for the project. The simplest method is to just change the GitHub project's visibility from private to public in Settings, and share the GitHub project URL in your paper.
 
  <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/prestonlab/wiki/wiki/Code-project-management">Managing Python and Bash code projects for data analysis</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://github.com/mortonne">Neal W Morton</a> is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"></a></p>
