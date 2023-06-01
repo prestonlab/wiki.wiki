@@ -27,7 +27,7 @@ Examples:
 
 _This section is under construction._
 
-This [walkthrough](https://utexas.zoom.us/rec/share/sUdjxkh6lH6fMeTc4JAvWxn7FUQyiGdM9f1OIDcVI718rGDwdV4htqCGZJlpQtAv.0GT8hCNYTzLOLIr3) by Neal Morton shows an example of setting up conversion for a new study.
+This [walkthrough](https://utexas.zoom.us/rec/share/sUdjxkh6lH6fMeTc4JAvWxn7FUQyiGdM9f1OIDcVI718rGDwdV4htqCGZJlpQtAv.0GT8hCNYTzLOLIr3) by Neal Morton shows an example of setting up conversion for a new study. Also see the (Stanford HeuDiConv Walkthrough)[https://reproducibility.stanford.edu/bids-tutorial-series-part-2a/], which runs things a little differently, but goes over the same basic steps.
 
 ### Overview
 
@@ -50,7 +50,7 @@ See [Code project management](https://github.com/prestonlab/wiki/wiki/Code-proje
 * Get a copy of the DICOM files for one example participant on your local computer.
 * Run HeuDiConv without any heuristic file, using something like this: `heudiconv -o heudiconv_test -f convertall -s 01 -c none --overwrite`. This should generate a TSV file with information about the scans, in a subdirectory of the `.heudiconv` directory. Get a copy of that using something like: `cp heudiconv_test/.heudiconv/01/info/dicominfo.tsv heudiconv_test/`. Open that TSV file using a program like Excel. This will show you all the scan properties that HeuDiConv has scraped from the DICOM files, which can be used to organize them.
 
-Next, your goal is to set up a heuristic file. A heuristic file is a Python script that takes scan properties and uses them to organize output NIfTI files however you specify. There are a few examples from the lab you can look at the get started:
+Next, your goal is to set up a heuristic file that is customized for your study. A heuristic file is a Python script that takes scan properties and uses them to organize output NIfTI files however you specify. There are a few examples from the lab you can look at the get started:
 * (Sardonyx)[https://github.com/prestonlab/sardonyx/blob/main/bin/sardonyx_heuristic.py]
 * (Quality assurance test scans)[https://github.com/prestonlab/slice/blob/master/bin/slice_heuristic.py]
 
