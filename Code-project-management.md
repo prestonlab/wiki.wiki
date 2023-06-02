@@ -75,7 +75,7 @@ requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
 ```
 
-Much of the metadata isn't necessary for running your code. But it's a good idea to establish at the beginning what the project is for, who is writing it, what other people are licensed to do with your code, etc. This information will be especially important if you publish your code later on. See the Publishing code section below.
+Much of the metadata isn't necessary for running your code. But it's a good idea to establish at the beginning what the project is for, who is writing it, what other people are licensed to do with your code, etc. If you selected a license when setting up your GitHub project, the `pyproject.toml` code shown above will point to that license file. Authorship and licensing information will be especially important if you publish your code later on. See the Publishing code section below.
 
 There are multiple tools for installing Python packages. The most common is called SetupTools, and it's what we'll use here. The `[build-system]` section in the example above tells Python how to take code for a package and install it into a Python environment.
 
