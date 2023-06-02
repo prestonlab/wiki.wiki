@@ -75,6 +75,8 @@ requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
 ```
 
+Much of the metadata isn't necessary for running your code. But it's a good idea to establish at the beginning what the project is for, who is writing it, what other people are licensed to do with your code, etc. This information will be especially important if you publish your code later on. See the Publishing code section below.
+
 There are multiple tools for installing Python packages. The most common is called SetupTools, and it's what we'll use here. The `[build-system]` section in the example above tells Python how to take code for a package and install it into a Python environment.
 
 Once your build system and dependencies are specified in `pyproject.toml`, you can install your project by running `pip install -e .`. This will install a package, if you've created one, and any dependencies you listed in the `pyproject.toml` file. You'll re-run this any time you add new package files or scripts. There isn't really anything to install yet, but we'll get to that next. The `-e` flag stands for `editable`. It's really useful when developing code, because it makes it so you can make edits to the code and have them be "installed" automatically without you having to rerun `pip install`. You still need to rerun `pip install`, however, when you add a new script or module.
