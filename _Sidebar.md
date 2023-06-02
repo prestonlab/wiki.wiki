@@ -24,6 +24,7 @@
 
 * Statistics and Analysis
 
+  * [Code project management](https://github.com/prestonlab/wiki/wiki/Code-project-management)
   * [fMRI preprocessing](https://github.com/prestonlab/wiki/wiki/Running-basic-fMRI-preprocessing-using-BIDS-and-fMRIprep)
   * [fMRI methods](https://github.com/prestonlab/wiki/wiki/fMRI-Methods)
   * [fMRI analysis](https://github.com/prestonlab/wiki/wiki/fMRI-Analysis)
