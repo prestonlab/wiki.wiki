@@ -181,6 +181,19 @@ After testing out your code changes locally, commit and push code changes to Git
 
 In this way, you can use the best tools available for local code development (e.g., an IDE like PyCharm or VS Code), and you never run any code that isn't tracked on GitHub. This can give you confidence knowing exactly how each analysis was run. If you later discover a bug in your code, you'll be able to tell exactly when that bug was introduced and when it was fixed. You'll also be in good position to publish your code alongside any papers you publish for the project. 
 
+## Using Jupyter notebooks for final statistics and plots
+
+Notebooks are really useful for the "last mile" of analysis, after the computationally demanding processing has already been done on a cluster. If you followed the directions above, you should already have a Python virtual environment set up locally. We can use that environment to run Jupyter notebooks. First, however, we must install that environment as a kernel:
+
+```bash
+pip install -U jupyterlab  # make sure Jupyter is installed
+python -m ipykernel install --user --name myproject
+```
+
+To launch Jupyter Lab, run `jupyter lab &`. You should see a Jupyter window pop up in your browser. When you create a new notebook, you should be able to select your Python environment as the kernel. This will make it so you can import modules from your Python package. 
+
+I recommend keeping code in each notebook to a minimum, and putting more complex code in a module within your Python package. That will make it easier to read the notebook, while also making the complicated code easier to test. It's also worth keeping in mind that it's harder to keep track of changes to notebooks, as they're in a more complicated format than Python source code. If most of your code is stored in modules, it will be easier to go back later and see what changes you've made. When developing an analysis, often I'll make a test notebook first to explore the data and develop code. Then I'll move most of the code to a module within my Python package, and make a new notebook that is more streamlined because most of the work is done by the module code.
+
 ## Publishing code
 
 Publishing code alongside published papers can dramatically increase the reproducibility of your work, by making the exact calculations available. Planning from the beginning to publish code can also encourage using best coding practices and making sure to test and document your code properly. Using best practices helps build confidence in your research, both for yourself and among other members of the scientific community. Having a well-organized and documented project can also make things much easier for you when it comes time to revise a paper or plan a follow-up project.
