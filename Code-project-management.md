@@ -183,7 +183,9 @@ In this way, you can use the best tools available for local code development (e.
 
 ## Using Jupyter notebooks for final statistics and plots
 
-Notebooks are really useful for the "last mile" of analysis, after the computationally demanding processing has already been done on a cluster. If you followed the directions above, you should already have a Python virtual environment set up locally. We can use that environment to run Jupyter notebooks. First, however, we must install that environment as a kernel:
+Notebooks are really useful for the "last mile" of analysis, after the computationally demanding processing has already been done on a cluster. They make it easier to organize results such as statistics and figures, along with the code used to create them. They can be committed to your GitHub project alongside your other code, and GitHub will render your notebooks so that others can see them right from the project page.
+
+If you followed the directions above, you should already have a Python virtual environment set up locally. We can use that environment to run Jupyter notebooks. First, however, we must install that environment as a kernel:
 
 ```bash
 pip install -U jupyterlab  # make sure Jupyter is installed
