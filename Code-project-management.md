@@ -99,7 +99,7 @@ setuptools.setup(scripts=scripts)
 
 ### Python modules and scripts
 
-Library code goes in the `src/myproject` directory. This can be split up into multiple modules. For example, you might have a `raw.py` module that contains functions to help with reading raw data and converting it to BIDS format, and a `task.py` module with functions to load and analyze behavioral data.
+Python modules contain code that may be reused in multiple scripts or notebooks. Modules go in the `src/myproject` directory. This can be split up into multiple modules. For example, you might have a `raw.py` module that contains functions to help with reading raw data and converting it to BIDS format, and a `task.py` module with functions to load and analyze behavioral data.
 
 Python scripts can be placed in any of these modules. The [click](https://click.palletsprojects.com) package is really useful for setting up Python command line scripts. Take this script from the Sardonyx project for example:
 
