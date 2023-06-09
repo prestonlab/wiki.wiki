@@ -81,7 +81,7 @@ There are multiple tools for installing Python packages. The most common is call
 
 Once your build system and dependencies are specified in `pyproject.toml`, you can install your project by running `pip install -e .`. This will install a package, if you've created one, and any dependencies you listed in the `pyproject.toml` file. You'll re-run this any time you add new package files or scripts. There isn't really anything to install yet, but we'll get to that next. The `-e` flag stands for `editable`. It's really useful when developing code, because it makes it so you can make edits to the code and have them be "installed" automatically without you having to rerun `pip install`. You still need to rerun `pip install`, however, when you add a new script or module.
 
-If you will be writing Bash scripts also, you can include a `bin` subdirectory to hold the scripts and a `setup.py` file to indicate how to install them. This example file will install any scripts starting with `myproject` found in the `bin` directory, including shell scripts:
+If you will be writing Bash scripts also, you can include a `bin` subdirectory to hold the scripts and a `setup.py` file to indicate how to install them. The `setup.py` script is an older standard used by SetupTools. Because it contains Python code, can be used to do things that aren't supported by the `pyproject.toml` configuration. This example file will install any scripts starting with `myproject` found in the `bin` directory, including shell scripts:
 
 ```bash
 import setuptools
