@@ -4,6 +4,8 @@ Code is often much easier to develop and test locally, where you can install and
 
 Part of the workflow is setting up a Python package that can quickly be installed anywhere you want. All the code will be tracked on GitHub, so you'll always be able to look up what changes have been made and when; this can be really useful during large analysis projects like fMRI data analysis, which can take a long time. This also makes code easy to share, so that you can invite other people to contribute code or give feedback. And it makes transferring work between clusters (sometimes necessary when there is downtime for maintenance or cluster decommissioning) much easier.
 
+See the [test project](https://github.com/mortonne/test_project) for a simple example of a project following the organization outlined in this workflow.
+
 These instructions assume basic familiarity with Bash, Git, and GitHub.
 
 This workflow was developed by Neal Morton on 2023-06-01 based on experience with many complex Python analysis packages and work on multiple clusters, along with recommendations from various Python development experts. Python development best practices are still evolving, but this procedure should remain sensible for some time.
