@@ -23,7 +23,7 @@ Specific protocols
 * [Human connectome project scan details](https://humanconnectome.org/storage/app/media/documentation/s1200/HCP_S1200_Release_Appendix_I.pdf) (pdf)
 * [Multi-echo fMRI](https://tedana.readthedocs.io/en/stable/multi-echo.html)
 
-BOLD EPI tips from partiCal fMRI
+BOLD EPI tips from practiCal fMRI
 * [Starting points for SMS EPI I](https://practicalfmri.blogspot.com/2016/02/starting-points-for-sms-epi-at-3-t.html)
 * [Starting points for SMS EPI II](https://practicalfmri.blogspot.com/2016/06/starting-points-for-sms-epi-at-3-t-part.html)
 * [Multi-echo EPI](https://practicalfmri.blogspot.com/2012/12/review-differentiating-bold-from-non.html)
