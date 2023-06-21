@@ -6,7 +6,7 @@ A subset of these protocols has been tested using a benchmark task (viewing of f
 
 # Modifying existing protocols
 
-* [Recording of protocol development at the Vida](https://utexas.box.com/s/q1i25h7acchuw48pwdgfhutzyth0aeth)
+* [Recording of protocol development at the Vida](https://utexas.box.com/s/tbiw5m0kt0m8kzkhnl6h7ehnvdbrtjh5)
 
 # Documentation
 
