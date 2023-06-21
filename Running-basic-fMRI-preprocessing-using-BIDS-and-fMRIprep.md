@@ -27,7 +27,7 @@ Examples:
 
 _This section is under construction._
 
-This [walkthrough](https://utexas.zoom.us/rec/share/sUdjxkh6lH6fMeTc4JAvWxn7FUQyiGdM9f1OIDcVI718rGDwdV4htqCGZJlpQtAv.0GT8hCNYTzLOLIr3) by Neal Morton shows an example of setting up conversion for a new study. Also see the (Stanford HeuDiConv Walkthrough)[https://reproducibility.stanford.edu/bids-tutorial-series-part-2a/], which runs things a little differently, but goes over the same basic steps.
+This [walkthrough](https://utexas.zoom.us/rec/share/sUdjxkh6lH6fMeTc4JAvWxn7FUQyiGdM9f1OIDcVI718rGDwdV4htqCGZJlpQtAv.0GT8hCNYTzLOLIr3) by Neal Morton shows an example of setting up conversion for a new study. Also see the [Stanford HeuDiConv Walkthrough](https://reproducibility.stanford.edu/bids-tutorial-series-part-2a/), which runs things a little differently, but goes over the same basic steps.
 
 ### Overview
 
