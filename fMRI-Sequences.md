@@ -4,7 +4,7 @@ Previously used sequences are documented on the lab server under `PrestonLab/BIC
 
 A subset of these protocols has been tested using a benchmark task (viewing of famous and non-famous faces during a one-back task) on the Skyra in NHB and the Vida in HDB, scanning the same person. These datasets are available in standard BIDS format on Corral under `/corral/utexas/prestonlab/scanner_qc`.
 
-# Modifying existing protocols
+# Training Videos
 
 * [Recording of protocol development at the Vida](https://utexas.box.com/s/tbiw5m0kt0m8kzkhnl6h7ehnvdbrtjh5)
 
