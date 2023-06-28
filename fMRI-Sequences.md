@@ -21,7 +21,7 @@ Specific protocols
 * [Simultaneous multi-band BOLD imaging](https://www.cmrr.umn.edu/multiband/) (advanced BOLD scanning protocol from the Minnesota Center for Magnetic Resonance Research)
 * [Human connectome project recommendations](https://humanconnectome.org/hcp-protocols-ya-3t-imaging)
 * [Human connectome project scan details](https://humanconnectome.org/storage/app/media/documentation/s1200/HCP_S1200_Release_Appendix_I.pdf) (pdf)
-* [Multi-echo fMRI](https://tedana.readthedocs.io/en/stable/multi-echo.html)
+* [Multi-echo fMRI](https://tedana.readthedocs.io/en/stable/multi-echo.html) (includes information about parameters of prior multi-echo studies)
 
 BOLD EPI tips from practiCal fMRI
 * [Starting points for SMS EPI I](https://practicalfmri.blogspot.com/2016/02/starting-points-for-sms-epi-at-3-t.html)
