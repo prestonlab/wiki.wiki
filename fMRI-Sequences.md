@@ -80,4 +80,14 @@ This set of scans are a combination of the lab's 1.7 mm iso EPI protocol and rec
 
 ### Plans for Prisma scan optimization (2023-06)
 
-The main plan is to run different versions of EPI scans, including multi-echo EPI scans. It may also be worthwhile to look into using a MEMPRAGE scan instead of an MPRAGE. The Huth lab may have advice on this last point. Multiple labs at UT may be interested in multi-echo EPI development; the Dunsmoor lab in particular has expressed interest in the results of our development work.
+The main plan is to run different versions of EPI scans, including multi-echo EPI scans. It may also be worthwhile to look into using a MEMPRAGE scan instead of an MPRAGE. The Huth lab may have advice on this last point. The FreeSurfer developers publish a protocol that we could use, but it requires signing some agreement. Multiple labs at UT may be interested in multi-echo EPI development; the Dunsmoor lab in particular has expressed interest in the results of our development work.
+
+Scan parameters to consider varying:
+* GRAPPA - speeds up within-slice acquisition time, but can cause strange artifacts. Alex Huth advises against using this.
+* Phase partial Fourier - also speeds up within-slice acquisition time, at the expense of SNR.
+* Multiband factor - advice on this varies. The HCP project says up to 6 is probably fine. Others recommend lower factors (Huth uses MB=2)
+* Multiecho - it may be possible to add an initial early echo without much tradeoff. Adding a third late echo may involve more tradeoffs. Hopefully the Prisma's gradients will allow for an early echo and low echo spacing.
+
+These parameters will jointly determine possible spatial and temporal resolution.
+* If you need hippocampal subfields, use 1.7 mm scans. If you won't be looking into subfields, consider using lower spatial resolution (2 mm or 2.5 mm)
+* Higher temporal resolution makes it cleaner to regress out confound signals, but it requires tradeoffs in SNR. May not be worth it.
