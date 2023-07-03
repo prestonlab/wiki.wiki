@@ -28,6 +28,9 @@ BOLD EPI tips from practiCal fMRI
 * [Starting points for SMS EPI II](https://practicalfmri.blogspot.com/2016/06/starting-points-for-sms-epi-at-3-t-part.html)
 * [Multi-echo EPI](https://practicalfmri.blogspot.com/2012/12/review-differentiating-bold-from-non.html)
 
+Gradient nonlinearity distortion correction
+![Distortion correction examples showing "bulging" and correction.](https://github.com/prestonlab/wiki/blob/master/distortion_correction.png)
+
 # Scan development log
 
 ## Vida scan development
